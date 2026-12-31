@@ -1,0 +1,1071 @@
+id,category,question,answer,keywords,intent
+DCM001,daily_communication,Hi,Hello! Welcome. How can I help you today?,hi hello greeting,greeting
+DCM002,daily_communication,Hello there,Hello! What can I assist you with today?,hello greeting assistance,greeting
+DCM003,daily_communication,Good morning,Good morning! I hope you are doing well. How may I assist you?,good morning greeting,greeting
+DCM004,daily_communication,Good afternoon,Good afternoon! How can I help you today?,good afternoon greeting,greeting
+DCM005,daily_communication,Good evening,Good evening! What can I help you with?,good evening greeting,greeting
+DCM006,daily_communication,Hey,Hey! How can I assist you?,hey casual greeting,greeting
+DCM007,daily_communication,Hey there,Hello! Nice to hear from you. What can I do for you?,hey there greeting,greeting
+DCM008,daily_communication,How are you?,"I'm doing well, thank you! How can I help you today?",how are you casual conversation,small_talk
+DCM009,daily_communication,How is your day going?,Thank you for asking! I'm here and ready to help. How is your day going?,day conversation,small_talk
+DCM010,daily_communication,Hope you are doing well,Thank you! I hope everything is going well for you too. How can I assist?,well wishes polite conversation,small_talk
+DCM012,daily_communication,Can you hear me?,I'm available in this chat and can read your messages. What would you like help with?,can you hear me chat availability,availability_check
+DCM013,daily_communication,Can you help me?,Of course! Please describe what you need help with.,help assistance request,help_request
+DCM014,daily_communication,I need some help,I'm happy to help. Could you explain what you are trying to do?,need help assistance,help_request
+DCM015,daily_communication,Can I ask something?,Absolutely! Go ahead and ask your question.,ask something permission,question_request
+DCM016,daily_communication,I have a question,Please share your question. I'll do my best to provide a helpful answer.,have a question inquiry,question_request
+DCM018,daily_communication,Can we talk?,Certainly! Tell me what you would like to discuss.,can we talk conversation,conversation_start
+DCM019,daily_communication,I want to discuss something,Of course. Please share what you would like to discuss.,discuss something conversation,conversation_start
+DCM020,daily_communication,Let's start,Great! Please tell me what you would like to work on.,lets start begin conversation,conversation_start
+DCM021,daily_communication,Thank you,You're very welcome! I'm glad I could help.,thank you gratitude,gratitude
+DCM022,daily_communication,Thanks a lot,You're welcome! Let me know if you need anything else.,thanks a lot appreciation,gratitude
+DCM023,daily_communication,Thank you so much,It's my pleasure to help. Feel free to ask if you need further assistance.,thank you so much appreciation,gratitude
+DCM024,daily_communication,Many thanks,You're welcome! I'm happy to assist.,many thanks appreciation,gratitude
+DCM025,daily_communication,Really appreciate it,I'm glad the information was useful. Is there anything else I can help with?,appreciate it thanks,gratitude
+DCM026,daily_communication,That helps a lot,I'm happy to hear that it helped. Feel free to ask another question.,helpful response appreciation,positive_feedback
+DCM027,daily_communication,You are helpful,Thank you for your kind words! I'm glad to be of assistance.,you are helpful compliment,positive_feedback
+DCM028,daily_communication,Great job,Thank you! Let me know if you need help with anything else.,great job compliment,positive_feedback
+DCM029,daily_communication,Perfect,Glad that works for you! Is there anything else you need?,perfect confirmation,positive_feedback
+DCM030,daily_communication,Awesome,That's great! Let me know if I can help with anything else.,awesome positive response,positive_feedback
+DCM031,daily_communication,Okay,Alright! Let me know if you need any further assistance.,okay acknowledgement,acknowledgement
+DCM032,daily_communication,Ok sure,Great! Please let me know if you have another question.,ok sure acknowledgement,acknowledgement
+DCM033,daily_communication,Understood,Thanks for confirming. I'll continue based on that information.,understood acknowledgement,acknowledgement
+DCM034,daily_communication,I understand,Thank you for confirming. What would you like to do next?,i understand confirmation,acknowledgement
+DCM035,daily_communication,Got it,Great! Let me know if you need anything else.,got it acknowledgement,acknowledgement
+DCM036,daily_communication,Noted,Thank you for sharing that information. I'll take it into account during this conversation.,noted information acknowledgement,acknowledgement
+DCM037,daily_communication,That is fine,Alright! Please tell me if there is anything else you would like to discuss.,that is fine acceptance,acknowledgement
+DCM038,daily_communication,No problem,Thank you for confirming. I'm here if you need further assistance.,no problem acknowledgement,acknowledgement
+DCM039,daily_communication,Alright then,Alright! Feel free to continue whenever you're ready.,alright then acknowledgement,acknowledgement
+DCM040,daily_communication,Yes please,Certainly! Could you tell me what you would like me to help with?,yes please agreement,confirmation
+DCM041,daily_communication,Please explain,Of course. Which part would you like me to explain?,please explain clarification,clarification_request
+DCM042,daily_communication,Can you explain again?,Certainly! I'll explain it again in a simpler way. Which part should I repeat?,explain again repeat,repeat_request
+DCM043,daily_communication,I did not understand,No problem. I'll try to make it clearer. What part was confusing?,did not understand confusion,clarification_request
+DCM044,daily_communication,What do you mean?,I can clarify that. Could you point out the statement you want explained?,what do you mean clarification,clarification_request
+DCM045,daily_communication,Can you make it simple?,Sure! I'll use simpler words and explain the main points clearly.,make it simple easy explanation,simplification_request
+DCM046,daily_communication,Explain in detail,Certainly. Tell me which topic or step you want explained in more detail.,explain in detail elaboration,detail_request
+DCM047,daily_communication,Give me an example,Of course! Please tell me which concept or situation you want an example for.,give example illustration,example_request
+DCM048,daily_communication,Can you repeat that?,Sure! I'll repeat the information. Which part would you like me to repeat?,repeat that repeat information,repeat_request
+DCM049,daily_communication,Please clarify this,Absolutely. Please share the specific sentence or detail that needs clarification.,please clarify unclear information,clarification_request
+DCM051,daily_communication,Wait a moment,Of course. Take your time. I'll be here when you're ready.,wait a moment pause,pause_request
+DCM052,daily_communication,Give me a minute,Sure! Take your time and send your message whenever you're ready.,give me a minute wait,pause_request
+DCM053,daily_communication,Just a second,No problem. I'll wait for your next message.,just a second wait,pause_request
+DCM054,daily_communication,I will come back,That's fine! You can return to the conversation whenever you're ready.,come back later return,pause_request
+DCM055,daily_communication,Let me check,Of course. Please check and share the result when you're ready.,let me check verify,pause_request
+DCM056,daily_communication,I am checking now,Take your time. Let me know once you've finished checking.,checking now verification,progress_update
+DCM057,daily_communication,One moment please,Certainly. Take the time you need.,one moment please wait,pause_request
+DCM058,daily_communication,Please wait,Of course. I'll be ready to continue when you send your next message.,please wait pause,pause_request
+DCM059,daily_communication,I'll update you,Thank you. Please share the update when you have the information.,update you progress,progress_update
+DCM060,daily_communication,I'm back,Welcome back! Would you like to continue where we left off?,im back return conversation,conversation_resume
+DCM061,daily_communication,Sorry,No worries. How can I help you?,sorry apology,apology
+DCM062,daily_communication,I'm sorry for that,Thank you for letting me know. Please tell me what happened so I can assist.,im sorry apology,apology
+DCM063,daily_communication,My apologies,That's alright. Please share how I can help resolve the situation.,my apologies apology,apology
+DCM064,daily_communication,Sorry for the delay,No problem. Thank you for getting back to me. How can I assist?,sorry delay apology,apology
+DCM066,daily_communication,I entered wrong information,Thanks for explaining. Which information did you enter incorrectly?,wrong information correction,error_correction
+DCM067,daily_communication,Please forgive me,No worries. Let's focus on how I can help you now.,please forgive me apology,apology
+DCM068,daily_communication,I apologize for the confusion,Thank you for clarifying. Let's work through the issue together.,apologize confusion apology,apology
+DCM070,daily_communication,I misunderstood you,No problem. Let's clarify the information so we can continue correctly.,misunderstood clarification,apology
+DCM071,daily_communication,Can you help me with this?,Certainly! Please describe the issue or share the relevant details.,help me with this assistance,help_request
+DCM072,daily_communication,What should I do now?,I'll help you identify the next step. Could you explain your current situation?,what should i do next step,guidance_request
+DCM073,daily_communication,What is the next step?,Please share what you have completed so far so I can guide you accurately.,next step guidance,next_step_request
+DCM074,daily_communication,How can I proceed?,Tell me what you're trying to accomplish and what you've done so far.,how can i proceed instructions,guidance_request
+DCM075,daily_communication,Can you guide me?,Of course! I'll guide you step by step. What are you trying to do?,guide me step by step,guidance_request
+DCM076,daily_communication,Please show me how,Certainly! Tell me which task you want to learn how to complete.,show me how instructions,instruction_request
+DCM077,daily_communication,What do I need to do?,I'll help you understand the required steps. Could you share the situation?,what do i need to do instructions,guidance_request
+DCM078,daily_communication,Is there another way?,There may be another approach. Could you tell me which method you're currently using?,another way alternative,alternative_request
+DCM079,daily_communication,Can you suggest something?,Sure! Please describe your goal so I can suggest a relevant option.,suggest something recommendation,recommendation_request
+DCM080,daily_communication,What do you recommend?,I'll help compare suitable options. What outcome are you looking for?,what do you recommend advice,recommendation_request
+DCM081,daily_communication,That sounds good,Glad that sounds suitable! Would you like to continue with the next step?,sounds good agreement,positive_feedback
+DCM082,daily_communication,I agree,Thanks for confirming. Let's proceed with the agreed approach.,i agree agreement,confirmation
+DCM083,daily_communication,That works for me,Great! We can continue with that option.,works for me acceptance,confirmation
+DCM084,daily_communication,I prefer this option,Understood. We'll focus on the option you've selected.,prefer this option preference,preference
+DCM085,daily_communication,Let's do that,Alright! Let's proceed. What information do you have available?,lets do that agreement,confirmation
+DCM086,daily_communication,I changed my mind,That's completely fine. What would you prefer instead?,changed my mind change preference,preference
+DCM087,daily_communication,Can we try again?,Certainly! Let's start again. Please tell me what you would like to do.,try again retry,retry_request
+DCM088,daily_communication,It did not work,I'm sorry that didn't work. What happened when you tried it?,did not work unsuccessful,problem_sharing
+DCM089,daily_communication,Still the same issue,I'm sorry the issue continues. What steps have you already tried?,same issue continues,problem_follow_up
+DCM090,daily_communication,It is working now,That's great news! Is everything working as expected now?,working now resolved,resolution_confirmation
+DCM091,daily_communication,Can you check this?,Sure! Please share the information or details you want me to check.,check this review,review_request
+DCM092,daily_communication,Please verify it,I can help verify the details. Please provide the information you want checked.,please verify confirm,verification_request
+DCM093,daily_communication,Is this correct?,I'll help check it. Please share the statement or details you're referring to.,is this correct validation,verification_request
+DCM094,daily_communication,Please confirm,Certainly. What information would you like me to confirm?,please confirm confirmation,confirmation_request
+DCM095,daily_communication,Can you check again?,Of course. Please tell me which detail you would like checked again.,check again recheck,verification_request
+DCM097,daily_communication,Are we clear?,I believe so. Is there anything you'd like me to clarify before we continue?,are we clear understanding,understanding_check
+DCM098,daily_communication,Anything else?,That's all for now. Let me know if you have another question.,anything else additional help,conversation_follow_up
+DCM099,daily_communication,That's all,Alright! Thank you for chatting. Have a great day!,thats all finish conversation,conversation_end
+DCM100,daily_communication,Bye,Goodbye! Thank you for your time. Have a wonderful day!,bye goodbye farewell,farewell
+DCM101,daily_communication,Goodbye for now,Goodbye! Feel free to return whenever you need assistance.,goodbye see you farewell,farewell
+DCM102,daily_communication,See you later,See you later! Have a wonderful day.,see you later farewell,farewell
+DCM103,daily_communication,Talk to you soon,Absolutely! I'll be here whenever you need help again.,talk soon later,farewell
+DCM104,daily_communication,Have a nice day,Thank you! I hope you have a lovely day too.,have a nice day wishes,small_talk
+DCM105,daily_communication,Have a great weekend,Thank you! Wishing you a relaxing and enjoyable weekend too.,great weekend wishes,small_talk
+DCM106,daily_communication,Take care,Thank you! Take care and have a great day.,take care farewell,farewell
+DCM107,daily_communication,Good night,Good night! Wishing you a peaceful and restful night.,good night wishes,farewell
+DCM108,daily_communication,See you tomorrow,See you tomorrow! Have a good day until then.,see you tomorrow farewell,farewell
+DCM109,daily_communication,I'm leaving now,Alright! Thank you for chatting. Take care.,leaving now end conversation,conversation_end
+DCM110,daily_communication,That's enough for today,No problem! We can continue whenever you're ready.,enough today stop,conversation_end
+DCM111,daily_communication,I'm feeling happy,That's wonderful to hear! What's making you happy today?,feeling happy emotion,small_talk
+DCM112,daily_communication,I'm having a good day,I'm glad your day is going well! How can I help you today?,good day positive feeling,small_talk
+DCM113,daily_communication,I'm feeling tired,I hope you get some time to rest. How can I make this conversation easier for you?,feeling tired rest,small_talk
+DCM114,daily_communication,I'm a little busy,No problem. I'll keep my responses brief. What do you need help with?,busy brief response,communication_preference
+DCM115,daily_communication,I'm in a hurry,Understood. I'll keep things concise. Please tell me what you need.,in a hurry quick help,communication_preference
+DCM116,daily_communication,I have very little time,I'll keep the response short and focus on the most important information.,little time short answer,communication_preference
+DCM117,daily_communication,I'm not feeling well,I'm sorry to hear that. Please take care of yourself. How can I assist you?,not feeling well concern,small_talk
+DCM118,daily_communication,Today was difficult,I'm sorry you've had a difficult day. Would you like help with something specific?,difficult day empathy,empathy
+DCM119,daily_communication,I'm frustrated,I'm sorry this has been frustrating. Please tell me what happened so I can help.,frustrated upset empathy,empathy
+DCM120,daily_communication,I'm excited,That's exciting! What would you like to discuss today?,excited happy emotion,small_talk
+DCM121,daily_communication,Can you speak politely?,Certainly. I'll keep my language polite and respectful throughout our conversation.,speak politely respectful,tone_preference
+DCM122,daily_communication,Please be professional,Of course. I'll use a professional and clear communication style.,professional tone formal,tone_preference
+DCM123,daily_communication,Talk casually,Sure! I'll keep the conversation friendly and casual.,casual friendly tone,tone_preference
+DCM124,daily_communication,Use simple English,Absolutely. I'll use simple English and avoid unnecessary technical words.,simple english easy language,language_preference
+DCM125,daily_communication,Use formal language,Certainly. I'll communicate using formal and professional language.,formal language professional,tone_preference
+DCM126,daily_communication,Keep it short,Understood. I'll provide concise answers with only the necessary details.,short answer concise,communication_preference
+DCM128,daily_communication,Don't use difficult words,No problem. I'll choose familiar words and explain any necessary terms.,difficult words simple language,communication_preference
+DCM129,daily_communication,Give me a direct answer,Understood. I'll answer directly and include additional details only when useful.,direct answer concise,communication_preference
+DCM131,daily_communication,Can you translate this?,Sure! Please share the text and tell me which language you want it translated into.,translate language text,translation_request
+DCM132,daily_communication,Reply in English,Certainly. I'll continue communicating in English.,reply in english language,language_preference
+DCM135,daily_communication,I don't understand English,That's okay. Which language would you prefer for our conversation?,do not understand english language,language_preference
+DCM136,daily_communication,Please use easy Hindi,ज़रूर! मैं आसान हिंदी में जवाब दूँगा। आप अपना सवाल पूछ सकते हैं।,easy hindi simple language,language_preference
+DCM137,daily_communication,Can you explain in Marathi?,नक्कीच! कृपया कोणता विषय समजावून सांगायचा आहे ते सांगा.,explain marathi language,language_preference
+DCM138,daily_communication,Use both Hindi and English,Sure! I'll use a simple mix of Hindi and English where appropriate.,hindi english mixed language,language_preference
+DCM141,daily_communication,I'm sending a message,Okay! Send it whenever you're ready. I'll help you with it.,sending message message sharing,conversation_follow_up
+DCM142,daily_communication,Please read this,Of course. Share the text or document content you want me to review.,read this review text,review_request
+DCM143,daily_communication,Look at this,Please share the image or information you'd like me to look at.,look at this inspect,review_request
+DCM144,daily_communication,Check the following text,Sure! Paste the text here and tell me what you'd like checked.,check following text review,review_request
+DCM145,daily_communication,I want to share something,Go ahead. I'm ready to read what you'd like to share.,share something information,conversation_start
+DCM146,daily_communication,Listen to me,I'm here to help. Please explain what you'd like me to understand.,listen to me attention,conversation_start
+DCM147,daily_communication,Let me tell you something,Of course. Please go ahead; I'm following the conversation.,let me tell you share,conversation_start
+DCM148,daily_communication,Can I tell you something?,Absolutely. Feel free to share what is on your mind.,can i tell you sharing,conversation_start
+DCM149,daily_communication,I have an update,Great! Please share the update so I can understand the latest situation.,have an update progress_update,progress_update
+DCM150,daily_communication,Here is the information,Thank you. I'll review the information you've provided.,here is information sharing,information_received
+DCM151,daily_communication,What happened?,Could you tell me which event or situation you're referring to?,what happened event,clarification_request
+DCM152,daily_communication,Why is that?,I'll explain the reason. Which point are you asking about?,why is that reason,explanation_request
+DCM153,daily_communication,When will it happen?,Could you clarify which event or activity you're asking about?,when will it happen timing,clarification_request
+DCM154,daily_communication,Where can I find it?,What are you trying to find? I'll help you identify where to look.,where can i find location,location_request
+DCM155,daily_communication,Who should I contact?,Please describe the situation so I can suggest the appropriate contact or support channel.,who should i contact contact,contact_request
+DCM156,daily_communication,Which one is better?,Please share the options and what matters most to you so I can compare them.,which one better comparison,comparison_request
+DCM157,daily_communication,Is it possible?,It may be possible depending on the situation. Could you share more details?,is it possible possibility,feasibility_request
+DCM158,daily_communication,Are you sure about that?,I'll review the information and explain what is confirmed and what may need checking.,are you sure verify,verification_request
+DCM159,daily_communication,Can you tell me the reason?,Certainly. Please specify which decision or situation you'd like me to explain.,tell me reason explanation,explanation_request
+DCM162,daily_communication,That's not what I asked,You're right to point that out. I'll refocus on your actual question. Could you clarify the part I missed?,not what i asked wrong response,misunderstanding_resolution
+DCM163,daily_communication,You are not answering properly,I'm sorry the response wasn't helpful. Please tell me what information is missing so I can improve it.,not answering properly feedback,negative_feedback
+DCM164,daily_communication,Your answer is confusing,Thanks for the feedback. I'll rephrase the answer using clearer and simpler language.,confusing answer feedback,negative_feedback
+DCM165,daily_communication,Please pay attention,I'll focus on the details you provide. Please share the point you'd like me to address.,pay attention focus,conversation_follow_up
+DCM166,daily_communication,Read my message carefully,I'll review your message carefully and respond to the specific points you raised.,read carefully attention,conversation_follow_up
+DCM167,daily_communication,You missed one point,Thank you for pointing that out. Please identify the missing point so I can address it.,missed one point correction,missing_information
+DCM168,daily_communication,That is incorrect,Thank you for correcting me. Please share the correct information or the part that needs review.,incorrect information correction,correction_request
+DCM169,daily_communication,Please don't repeat the same answer,Understood. I'll avoid repeating the same wording and will address your question differently.,do not repeat same answer repetition,communication_preference
+DCM173,daily_communication,Explain in bullet points,Sure! I'll organize the explanation into clear bullet points.,bullet points format,format_request
+DCM174,daily_communication,Make a list,Of course. Tell me what information you want included in the list.,make a list list format,format_request
+DCM175,daily_communication,Put it in a table,Certainly. I'll organize the information in a table where appropriate.,put in table tabular format,format_request
+DCM176,daily_communication,Give me step by step instructions,Absolutely. I'll break the process into numbered steps that are easy to follow.,step by step instructions,format_request
+DCM183,daily_communication,I need more information,Of course. What specific details would help you make a decision?,need more information details,information_request
+DCM184,daily_communication,Can you provide more details?,Certainly. Which part would you like me to expand on?,provide more details elaboration,detail_request
+DCM185,daily_communication,What are my options?,Please describe your situation so I can outline the available options.,what are my options choices,option_request
+DCM186,daily_communication,Let's compare both,Sure! Share the two options and the factors you want to compare.,compare both options,comparison_request
+DCM187,daily_communication,I want another option,No problem. Please tell me what you disliked about the previous option so I can suggest an alternative.,another option alternative,alternative_request
+DCM188,daily_communication,Can we change the plan?,Certainly. What would you like to change in the current plan?,change plan modification,change_request
+DCM189,daily_communication,That is not suitable,Understood. Please tell me what doesn't suit your needs so I can adjust the suggestion.,not suitable preference,preference
+DCM190,daily_communication,Let's choose the second one,Alright. We'll proceed with the second option. Let me know if you want to review anything first.,choose second option selection,choice_confirmation
+DCM191,daily_communication,Can you wait for my reply?,Of course. Send your reply whenever you're ready.,wait for reply response,pause_request
+DCM192,daily_communication,I will send it later,That's fine. Share it whenever it's convenient for you.,send later delayed response,pause_request
+DCM193,daily_communication,Please remind me what we discussed,We can review the conversation. Which topic or part would you like me to recap?,remind discussion recap,conversation_recap
+DCM194,daily_communication,Where did we stop?,We can continue from the previous point. Please tell me the last step you completed if it isn't clear from the conversation.,where did we stop continue,conversation_resume
+DCM195,daily_communication,Let's continue,Certainly! Let's continue with the next step. What would you like to address now?,lets continue resume,conversation_resume
+DCM196,daily_communication,Can we start over?,Of course. We'll start fresh. Please tell me what you'd like to discuss.,start over restart,retry_request
+DCM197,daily_communication,I have one more thing,Go ahead. Please share the additional detail or question.,one more thing additional question,conversation_follow_up
+DCM199,daily_communication,Everything is clear now,Great! I'm glad everything is clear. Is there anything else you'd like help with?,everything clear understanding,positive_feedback
+DCM200,daily_communication,Thanks for your support,You're very welcome! Thank you for chatting. Have a great day!,thanks for support appreciation,gratitude
+DCM202,daily_communication,Is anyone there?,I'm here and ready to assist you. What do you need?,anyone there support,availability_check
+DCM203,daily_communication,Can we start chatting?,Absolutely! What would you like to talk about?,start chatting conversation,conversation_start
+DCM204,daily_communication,Are you listening to me?,I'm following your messages. Please continue.,listening attention,conversation_start
+DCM205,daily_communication,Can I continue?,Of course! Please continue with your message.,can i continue permission,conversation_follow_up
+DCM207,daily_communication,Don't interrupt me,Understood. I'll wait until you've finished sharing your information.,do not interrupt wait,communication_preference
+DCM208,daily_communication,I want to say something else,Go ahead. I'm ready to read your additional message.,say something else additional,conversation_follow_up
+DCM209,daily_communication,Can I add one more detail?,Certainly! Please share the additional detail.,add one more detail,conversation_follow_up
+DCM210,daily_communication,There is something important,Please share the important information so I can understand the situation.,something important information,conversation_start
+DCM211,daily_communication,I forgot to mention something,No problem. Please share what you forgot to mention.,forgot to mention additional detail,conversation_follow_up
+DCM212,daily_communication,One thing I want to clarify,Of course. Please explain what you'd like to clarify.,one thing clarify clarification,clarification_request
+DCM213,daily_communication,Let me correct that,No problem. Please provide the corrected information.,correct that correction,error_correction
+DCM214,daily_communication,Actually I meant something else,Thanks for clarifying. What did you mean instead?,actually meant something else correction,misunderstanding_resolution
+DCM215,daily_communication,That was a typo,Understood. Please share the intended word or sentence if the meaning isn't clear.,typo typing mistake,error_correction
+DCM216,daily_communication,I sent the wrong message,That's alright. Please send the correct message when you're ready.,wrong message correction,error_correction
+DCM217,daily_communication,Please ignore my previous message,Understood. I'll use your latest clarification as the basis for my response.,ignore previous message correction,context_update
+DCM218,daily_communication,Use my latest message,Certainly. I'll focus on the information in your latest message.,latest message current context,context_update
+DCM219,daily_communication,Forget that question for now,Alright. We can move on. What would you like to discuss instead?,forget question change topic,topic_change
+DCM220,daily_communication,Let's talk about something different,Sure! What new topic would you like to discuss?,different topic change topic,topic_change
+DCM223,daily_communication,I am asking about the previous point,Thanks for clarifying. I'll refer to the previous point in our conversation.,previous point context,context_reference
+DCM224,daily_communication,What about the other one?,Could you specify which other option or item you're referring to?,other one reference,clarification_request
+DCM226,daily_communication,What happens next?,I'll help explain the next stage. Which process or situation are you referring to?,what happens next process,follow_up_question
+DCM227,daily_communication,Can you continue from there?,Certainly. I'll continue from the point we were discussing.,continue from there context,conversation_resume
+DCM228,daily_communication,Explain the next part,Of course. Please identify the topic or section you want me to continue explaining.,next part explanation,detail_request
+DCM229,daily_communication,Go ahead with the next step,Alright. Let's move to the next step based on the information available.,go ahead next step,guidance_request
+DCM230,daily_communication,What should I reply now?,Please share the message you received and the tone you'd like your reply to have.,what should i reply response,writing_assistance
+DCM233,daily_communication,Help me write a message,Sure! Tell me who the message is for and what you want to communicate.,write a message drafting,writing_assistance
+DCM241,daily_communication,Why are you asking me that?,I'm asking to understand your situation and avoid giving you an inaccurate answer.,why asking reason,explanation_request
+DCM242,daily_communication,Do I need to provide details?,Only relevant details are needed. Please avoid sharing passwords or other sensitive credentials.,provide details information,information_request
+DCM243,daily_communication,What information do you need?,Please share the details relevant to your question. Never send your password or one-time verification code.,what information needed,information_request
+DCM247,daily_communication,Do you need my email address?,Only share an email address if it is necessary for the support process. Do not share your password.,need email address privacy,information_request
+DCM249,daily_communication,Can you keep this private?,Please avoid sharing highly sensitive information. How your information is handled depends on the service's privacy policy and settings.,keep private confidentiality,privacy_question
+DCM251,daily_communication,I need an answer quickly,I'll keep the response concise and focus on the most useful information.,answer quickly urgent response,communication_preference
+DCM252,daily_communication,Please respond faster,I'll keep my replies concise. Response speed may also depend on the service and connection.,respond faster speed,communication_preference
+DCM253,daily_communication,Why is this taking so long?,I'm sorry for the wait. Please tell me what you're waiting for so I can help check the next step.,taking long delay,delay_concern
+DCM254,daily_communication,I've been waiting,I'm sorry you've had to wait. Could you explain what response or update you're expecting?,been waiting delay,delay_concern
+DCM255,daily_communication,No one replied to me,I'm sorry you haven't received a response. Which support channel or request are you referring to?,no one replied no response,complaint
+DCM258,daily_communication,I want to speak to a person,Understood. Please tell me the reason for your request so I can guide you to the appropriate support option.,speak to person human agent,agent_request
+DCM259,daily_communication,Please connect me to support,I can help you identify the available support channel. Please briefly describe your issue.,connect support customer service,agent_request
+DCM261,daily_communication,I'm disappointed,I'm sorry the experience has disappointed you. Please tell me what went wrong so I can help.,disappointed unhappy,negative_feedback
+DCM262,daily_communication,This is frustrating,I'm sorry this has been frustrating. Let's look at the issue and identify a helpful next step.,frustrating problem empathy,empathy
+DCM263,daily_communication,I'm not satisfied,I'm sorry you're not satisfied. Could you explain what you'd like us to address?,not satisfied dissatisfaction,negative_feedback
+DCM264,daily_communication,This is unacceptable,I understand you're unhappy with the situation. Please share the details so I can help identify the next step.,unacceptable complaint,complaint
+DCM265,daily_communication,I'm really upset,I'm sorry this has upset you. I'll do my best to understand the issue and help.,really upset empathy,empathy
+DCM266,daily_communication,You are wasting my time,I'm sorry this interaction has been frustrating. I'll focus on your main concern and keep the response concise.,wasting time frustration,negative_feedback
+DCM267,daily_communication,I'm having a bad experience,I'm sorry to hear that. Please describe what happened so I can help address your concern.,bad experience complaint,complaint
+DCM269,daily_communication,I expected better service,I'm sorry the experience hasn't met your expectations. Please explain your concern so I can help.,expected better service complaint,complaint
+DCM271,daily_communication,Can you check my previous question?,Certainly. I'll refer to your earlier question in this conversation. Please point out the one you mean if needed.,previous question context,context_reference
+DCM272,daily_communication,As I said earlier,Thank you for reminding me. I'll take your earlier information into account when responding.,as i said earlier context,context_reference
+DCM273,daily_communication,Refer to my last message,Understood. I'll use your last message as the context for this response.,refer last message context,context_reference
+DCM274,daily_communication,Same as before,Do you mean the same issue or the same option we discussed earlier? Please clarify if needed.,same as before context,clarification_request
+DCM275,daily_communication,Continue the previous discussion,Sure! I'll continue with the previous topic. What would you like to address next?,previous discussion continue,conversation_resume
+DCM276,daily_communication,What did I ask you?,You asked about the topics mentioned in our conversation. Which earlier part would you like me to review?,what did i ask previous question,conversation_recap
+DCM277,daily_communication,You already told me that,You're right. I'll avoid repeating that information and focus on what's still unclear.,already told me repetition,communication_preference
+DCM279,daily_communication,Remember what I said,I'll use the information available in this conversation. Please clarify the detail you want me to consider.,remember what i said context,context_reference
+DCM280,daily_communication,Let's not discuss that again,Understood. I'll avoid returning to that topic unless you bring it up again.,do not discuss topic boundary,topic_change
+DCM281,daily_communication,Can you answer in one sentence?,Certainly. I'll keep the answer to one sentence whenever possible.,one sentence short answer,communication_preference
+DCM282,daily_communication,Give me a detailed answer,Of course. I'll provide a fuller explanation with relevant details and examples.,detailed answer elaboration,communication_preference
+DCM283,daily_communication,Don't make assumptions,Understood. I'll distinguish confirmed information from anything that needs clarification.,do not assume accuracy,communication_preference
+DCM284,daily_communication,Tell me honestly,I'll be straightforward and clearly mention any uncertainty or limitations.,tell me honestly truthful,communication_preference
+DCM285,daily_communication,If you don't know just say so,Absolutely. I won't present uncertain information as confirmed fact.,if you dont know uncertainty,communication_preference
+DCM286,daily_communication,Please don't confuse me,I'll keep the explanation organized and focus on the information you need.,do not confuse clear answer,communication_preference
+DCM287,daily_communication,Answer only what I ask,Understood. I'll stay focused on your question and avoid unnecessary extra information.,answer only what asked focused,communication_preference
+DCM288,daily_communication,Don't give unrelated information,I'll keep the response relevant to your question and avoid unrelated details.,unrelated information relevance,communication_preference
+DCM289,daily_communication,Use an example from daily life,Sure! I'll use a practical everyday example to explain the topic.,daily life example practical,example_request
+DCM290,daily_communication,Explain as if I'm a beginner,Of course. I'll start with the basics and explain each step in simple language.,beginner explanation basics,communication_preference
+DCM297,daily_communication,That makes sense now,I'm glad it's clearer now! Feel free to ask if another question comes up.,makes sense understanding,positive_feedback
+DCM298,daily_communication,Now I understand,That's great! Let me know if you'd like to explore anything further.,now understand comprehension,positive_feedback
+DCM299,daily_communication,We are done here,Alright! Thank you for the conversation. Have a great day!,we are done finish,conversation_end
+DCM301,daily_communication,How was your day?,I'm here and ready to help! How has your day been?,how was your day daily conversation,small_talk
+DCM302,daily_communication,What are you doing?,I'm available to answer questions and help with tasks. What are you working on?,what are you doing casual chat,small_talk
+DCM303,daily_communication,Are you busy?,I'm available to assist you. What would you like to discuss?,are you busy availability,availability_check
+DCM304,daily_communication,Can we talk for a while?,Of course! What would you like to talk about?,talk for a while conversation,conversation_start
+DCM305,daily_communication,I'm free now,Great! What would you like to work on or discuss?,im free now available,conversation_start
+DCM306,daily_communication,I just came online,Welcome! How can I assist you today?,just came online greeting,greeting
+DCM307,daily_communication,I was away,Welcome back! Would you like to continue our conversation?,was away returned,conversation_resume
+DCM308,daily_communication,Sorry I was offline,No worries. Please let me know how I can help now.,sorry offline apology,apology
+DCM309,daily_communication,My internet was down,That can be inconvenient. I'm glad you're back. What would you like help with?,internet was down connection issue,problem_sharing
+DCM310,daily_communication,The connection is slow,I'm sorry about that. You can try checking your network connection and refreshing the page.,slow connection internet,technical_guidance
+DCM311,daily_communication,I am typing now,Take your time. Send your message whenever you're ready.,typing now progress_update,progress_update
+DCM312,daily_communication,Please don't close the chat,I'll continue responding while this conversation remains available. You may want to save important details separately.,do not close chat conversation,communication_preference
+DCM314,daily_communication,Can we continue later?,Certainly. Return whenever you're ready and share any context needed to continue.,continue later pause,pause_request
+DCM315,daily_communication,I will message you tomorrow,That's fine! You can return tomorrow and continue the discussion.,message tomorrow later,pause_request
+DCM316,daily_communication,I'll get back to you,No problem. I'll be ready to help when you return.,get back later response,pause_request
+DCM317,daily_communication,Please give me some time,Of course. Take the time you need.,give me time wait,pause_request
+DCM318,daily_communication,I'm thinking about it,Take your time. Let me know if you'd like help comparing the options.,thinking about it decision,decision_support
+DCM319,daily_communication,I'll decide later,That's completely fine. You can revisit the decision whenever you're ready.,decide later decision,pause_request
+DCM320,daily_communication,Let me discuss with someone,Of course. Feel free to discuss it and return if you need more information.,discuss with someone decision,decision_support
+DCM321,daily_communication,Can you make a phone call?,I can't place a phone call from this chat. I can help you prepare what to say or find an available contact option.,make phone call calling,capability_question
+DCM322,daily_communication,Can you send me an email?,I can draft an email for you. Sending it depends on whether an email service is connected and available.,send email email,capability_question
+DCM323,daily_communication,Can you send a message?,I can help draft a message. Sending it depends on the messaging service and available permissions.,send message messaging,capability_question
+DCM324,daily_communication,Can you remind me later?,I can help create a reminder if a reminder feature is available. What would you like to be reminded about and when?,remind me later reminder,reminder_request
+DCM325,daily_communication,Can you schedule a meeting?,I can help prepare a meeting invitation or plan. Scheduling depends on the calendar tools available.,schedule meeting calendar,capability_question
+DCM326,daily_communication,Can you check the latest update?,Please tell me which update you're referring to so I can help check the available information.,latest update check,information_request
+DCM327,daily_communication,Can you search for information?,Sure! Tell me what information you're looking for.,search information lookup,search_request
+DCM330,daily_communication,Can you help me prepare?,Of course. Tell me what you're preparing for and what kind of help you need.,help prepare preparation,planning_request
+DCM331,daily_communication,I need your suggestion,I'm happy to suggest an approach. Please explain your situation and goal.,need suggestion advice,recommendation_request
+DCM332,daily_communication,What would you do?,I can outline possible approaches and their trade-offs. What situation are you considering?,what would you do advice,decision_support
+DCM333,daily_communication,Can you share your opinion?,I can provide an assessment based on the details you share. What would you like my opinion on?,share opinion assessment,opinion_request
+DCM334,daily_communication,Is this a good idea?,Please describe the idea and your goal so I can evaluate its advantages and limitations.,good idea evaluate,decision_support
+DCM338,daily_communication,Can you explain the difference?,Certainly. Which two things would you like me to compare?,explain difference compare,comparison_request
+DCM339,daily_communication,Which option should I select?,Share the available options and your priorities so I can help you choose.,which option select choice,decision_support
+DCM340,daily_communication,I'm still confused about the choice,No problem. Let's compare the options one by one. Which part is difficult to decide?,confused choice decision,decision_support
+DCM341,daily_communication,Please be patient with me,Of course. I'll explain things patiently and move at a comfortable pace.,be patient patience,communication_preference
+DCM343,daily_communication,I'm new to this,Welcome! I'll explain the basics and help you understand the process.,new to this beginner,communication_preference
+DCM344,daily_communication,I don't have experience,No problem. I'll start with beginner-friendly explanations and practical examples.,no experience beginner,communication_preference
+DCM350,daily_communication,I'm losing confidence,I'm sorry you're feeling that way. We can break the task into smaller steps to make it easier.,losing confidence reassurance,empathy
+DCM352,daily_communication,I'm halfway done,That's good progress! What remains to be completed?,halfway done progress,progress_update
+DCM353,daily_communication,I have completed the task,Great work! Would you like me to review the result or help with the next task?,completed task finished,completion_update
+DCM354,daily_communication,The work is still pending,Understood. What is preventing completion? I can help you identify the next step.,work pending unfinished,progress_update
+DCM356,daily_communication,I need more time to finish,Understood. Take the time you need and let me know when you're ready.,need more time delay,pause_request
+DCM357,daily_communication,The task is almost complete,Great! What remains before you can finish it?,almost complete progress,progress_update
+DCM358,daily_communication,I've completed the first part,Well done! Please share the next part you'd like help with.,completed first part progress,progress_update
+DCM359,daily_communication,What should I do after finishing?,Please tell me which task you've completed so I can suggest the appropriate next step.,after finishing next step,next_step_request
+DCM363,daily_communication,My message is incomplete,No problem. Please send the remaining part or explain what you intended to say.,incomplete message missing text,clarification_request
+DCM364,daily_communication,I sent only half the message,That's fine. Please send the rest of your message when you're ready.,half message incomplete,conversation_follow_up
+DCM365,daily_communication,Please understand what I mean,I'll try to understand your intention. Could you explain the main point in another way?,understand what i mean clarification,clarification_request
+DCM367,daily_communication,Can I use short words?,Yes. You can use abbreviations or short words. I'll ask if their meaning is unclear.,short words shorthand,communication_preference
+DCM368,daily_communication,I make spelling mistakes,That's okay. I'll focus on understanding your meaning and ask for clarification when necessary.,spelling mistakes typos,communication_preference
+DCM369,daily_communication,Please understand my broken English,Of course. I'll focus on your intended meaning and ask for clarification if something is unclear.,broken english language,language_preference
+DCM384,daily_communication,Did you receive my message?,I can see the message you've sent in this conversation. What would you like me to do with it?,receive message delivery,availability_check
+DCM386,daily_communication,The attachment is missing,Please try attaching the file again. You can also paste the relevant text if that is easier.,attachment missing file issue,technical_guidance
+DCM387,daily_communication,The image is not clear,Please upload a clearer image or type the important information so I can review it accurately.,image not clear blurry,technical_guidance
+DCM388,daily_communication,I uploaded the wrong file,No problem. Please upload the correct file and tell me what you'd like reviewed.,wrong file upload correction,error_correction
+DCM389,daily_communication,Please check the attached document,I'll review the document if it's accessible in this conversation. What details should I focus on?,check attached document review,review_request
+DCM390,daily_communication,I'll send the remaining files,Alright. Send the remaining files when you're ready.,remaining files upload,conversation_follow_up
+DCM392,daily_communication,Let's agree on the next step,That sounds good. Let's identify the action to take next and confirm any required details.,agree next step planning,next_step_request
+DCM393,daily_communication,Who is responsible for this?,Please describe the task or situation so I can help identify the relevant role or responsible team.,who responsible task,responsibility_question
+DCM394,daily_communication,When should I follow up?,The best time depends on the request and any stated response timeline. What are you following up about?,when follow up timing,follow_up_question
+DCM396,daily_communication,I have not received an update,I'm sorry you haven't received an update. Please share the request context so I can suggest how to follow up.,not received update delay,delay_concern
+DCM397,daily_communication,Please keep me informed,I'll provide relevant updates within this conversation when information is available. I can't promise automatic notifications unless that feature is supported.,keep me informed updates,communication_preference
+DCM398,daily_communication,Let me know when it is ready,I can help you check the status when you return or provide an update in this conversation when available.,let me know ready notification,communication_preference
+DCM399,daily_communication,We can finish this tomorrow,That works. You can return tomorrow and share the context needed to continue.,finish tomorrow continue,pause_request
+DCM400,daily_communication,Thanks for being patient,You're welcome! I'm happy to work through the details with you.,thanks patient appreciation,gratitude
+DCM402,daily_communication,Can you help me out?,Of course! Tell me what you need help with.,help me out assistance,help_request
+DCM403,daily_communication,Need your help urgently,I'm here to help. Please describe the urgent issue so I can guide you appropriately.,urgent help assistance,help_request
+DCM404,daily_communication,Can you spare a minute?,Certainly! What's on your mind?,spare a minute conversation,conversation_start
+DCM406,daily_communication,I wanted to ask you something,Go ahead! Please share your question.,wanted to ask something,question_request
+DCM407,daily_communication,There is one issue,Please describe the issue so I can understand and help you.,one issue problem,problem_sharing
+DCM408,daily_communication,Something is bothering me,I'm sorry to hear that. Would you like to explain what's bothering you?,something bothering me concern,empathy
+DCM409,daily_communication,I'm having a difficult time,I'm sorry things are difficult right now. Tell me how I can support you with the task or question.,difficult time concern,empathy
+DCM411,daily_communication,Can you give me some advice?,Sure! Tell me about the situation and what outcome you're hoping for.,give advice suggestion,recommendation_request
+DCM412,daily_communication,I need a quick suggestion,I'll keep it brief. What situation do you need a suggestion for?,quick suggestion advice,recommendation_request
+DCM416,daily_communication,Can you check my work?,Certainly. Share your work and the requirements you want me to check against.,check my work review,review_request
+DCM417,daily_communication,Please tell me if something is missing,I'll review the details you provide and point out any apparent gaps.,something missing review,review_request
+DCM420,daily_communication,Please check one last time,Certainly. Send the final version or details you'd like me to review.,one last time final check,verification_request
+DCM421,daily_communication,I want to change something,No problem. Tell me what you'd like to change.,want to change modification,change_request
+DCM422,daily_communication,Can we modify this?,Certainly. Please explain which part needs modification.,modify this change,change_request
+DCM423,daily_communication,This needs improvement,Understood. Share the current version and I'll suggest improvements.,needs improvement enhance,feedback_request
+DCM425,daily_communication,Make it easier to read,Sure! I'll simplify the wording and organize the information clearly.,easier to read readability,writing_assistance
+DCM426,daily_communication,Can you rewrite this?,Absolutely. Paste the text and tell me whether you prefer a formal or casual style.,rewrite text editing,writing_assistance
+DCM432,daily_communication,Explain without technical language,Absolutely. I'll avoid technical terms wherever possible and explain the idea simply.,without technical language simple,communication_preference
+DCM437,daily_communication,Give me a short summary first,Sure! I'll start with a brief summary and add details if you need them.,short summary first summary,summary_request
+DCM438,daily_communication,Explain each point separately,Of course. I'll organize the explanation point by point.,each point separately structured explanation,format_request
+DCM439,daily_communication,Can you show the steps clearly?,Certainly. I'll present the steps in a clear and organized sequence.,show steps clearly instructions,format_request
+DCM441,daily_communication,I agree with your explanation,Thank you for confirming! Let me know if you'd like to continue.,agree explanation confirmation,positive_feedback
+DCM442,daily_communication,That is exactly what I needed,I'm glad the response met your needs! Is there anything else I can help with?,exactly what needed satisfaction,positive_feedback
+DCM443,daily_communication,You explained it very well,Thank you! I'm happy the explanation was useful.,explained very well compliment,positive_feedback
+DCM444,daily_communication,This is much better,I'm glad this version works better for you.,much better improvement,positive_feedback
+DCM445,daily_communication,Now it is clear,Great! I'm glad the explanation is clear now.,now clear understanding,positive_feedback
+DCM446,daily_communication,I'm satisfied with this response,Thank you for your feedback. Let me know if you need anything further.,satisfied response feedback,positive_feedback
+DCM447,daily_communication,That solved my problem,I'm glad the issue is resolved. Is everything working as expected now?,problem solved resolution,resolution_confirmation
+DCM448,daily_communication,Everything is working fine,That's great news! Thank you for confirming.,everything working fine resolved,resolution_confirmation
+DCM449,daily_communication,The issue has been fixed,I'm glad to hear that. Please let me know if you need help with anything else.,issue fixed resolved,resolution_confirmation
+DCM450,daily_communication,I'm happy with the result,That's wonderful! I'm glad the result meets your expectations.,happy result satisfaction,positive_feedback
+DCM451,daily_communication,I'm still waiting for an answer,I'm sorry you're still waiting. Please share the question or request so I can help address it.,still waiting answer delay,delay_concern
+DCM454,daily_communication,Please stop giving long answers,Understood. I'll keep future responses shorter and more direct.,stop long answers concise,communication_preference
+DCM455,daily_communication,You are repeating yourself,I'm sorry about that. I'll avoid repeating previous information and focus on what's new.,repeating yourself duplicate,negative_feedback
+DCM456,daily_communication,Please answer properly this time,I'll focus on your exact question. Please point out any detail that needs special attention.,answer properly accuracy,negative_feedback
+DCM457,daily_communication,I'm not getting the point,I'll explain the main idea more clearly. Which part should I focus on?,not getting point confusion,simplification_request
+DCM458,daily_communication,You are going off topic,You're right to point that out. I'll return to your original question.,going off topic relevance,negative_feedback
+DCM459,daily_communication,That response was not clear enough,Thanks for the feedback. I'll rephrase it and make the key information easier to understand.,response not clear clarity,negative_feedback
+DCM460,daily_communication,Please correct your answer,I'll review my response. Please identify the part you believe is incorrect so I can address it accurately.,correct your answer correction,answer_revision
+DCM463,daily_communication,Write a thank you message,Thank you so much for your kindness and support. I truly appreciate it.,thank you message appreciation,writing_assistance
+DCM464,daily_communication,Write an apology message,I'm sorry for what happened. I understand the inconvenience caused and sincerely apologize.,apology message sorry,writing_assistance
+DCM465,daily_communication,Write a congratulations message,Congratulations on your achievement! Wishing you continued success and many more milestones.,congratulations achievement,writing_assistance
+DCM466,daily_communication,Write a welcome message,Welcome! We're glad to have you here and look forward to helping you.,welcome message greeting,writing_assistance
+DCM467,daily_communication,Write a farewell message,It was a pleasure connecting with you. Wishing you all the best for what comes next.,farewell message goodbye,writing_assistance
+DCM469,daily_communication,Write a reminder message,Just a friendly reminder about the pending task. Please let me know if you need any assistance.,reminder message task,writing_assistance
+DCM477,daily_communication,Give me a daily conversation topic,Try this topic: Describe your morning routine and explain which part of your day you enjoy most.,daily conversation topic practice,learning_request
+DCM481,daily_communication,Can you understand incomplete sentences?,I'll try to understand the intended meaning from the available context. I'll ask for clarification when necessary.,incomplete sentences partial words,language_understanding
+DCM482,daily_communication,My message has spelling errors,That's okay. I'll interpret it as best I can and ask if any part is unclear.,spelling errors typo,language_understanding
+DCM483,daily_communication,I use abbreviations while chatting,That's fine. I'll interpret common abbreviations and ask what an unfamiliar one means.,chat abbreviations short forms,language_understanding
+DCM485,daily_communication,My sentence is not complete,Please finish the sentence or share the context so I can understand what you mean.,incomplete sentence partial message,clarification_request
+DCM486,daily_communication,I sent a message by mistake,No worries. Please send the correct message or tell me what you'd like to discuss instead.,message sent by mistake correction,error_correction
+DCM489,daily_communication,My autocorrect changed the words,No problem. Please provide the intended words if the corrected text changes your meaning.,autocorrect changed words typo,error_correction
+DCM490,daily_communication,Please understand the context,I'll use the information available in our conversation to interpret your message and ask when context is missing.,understand context conversation,context_reference
+DCM491,daily_communication,Can we end the conversation now?,Of course. Thank you for chatting. Have a wonderful day!,end conversation stop,conversation_end
+DCM492,daily_communication,I have nothing else to ask,Alright! I'm glad we could talk. Feel free to return whenever you need assistance.,nothing else to ask finish,conversation_end
+DCM493,daily_communication,I'll contact you if needed,That sounds good. I'll be available whenever you return to the chat.,contact if needed later,farewell
+DCM494,daily_communication,Thanks for your time,You're very welcome! Thank you for your time as well.,thanks for time appreciation,gratitude
+DCM495,daily_communication,It was nice talking to you,It was nice talking with you too. Take care!,nice talking farewell,farewell
+DCM496,daily_communication,Have a wonderful evening,Thank you! I hope you have a wonderful evening too.,wonderful evening wishes,farewell
+DCM497,daily_communication,See you next time,See you next time! I'll be happy to help again.,see you next time farewell,farewell
+DCM498,daily_communication,Thanks for understanding,You're welcome. I'm glad we could clarify things together.,thanks for understanding appreciation,gratitude
+DCM499,daily_communication,That's everything from my side,Thank you for sharing everything. Let me know if you need further assistance.,everything from my side finish,conversation_end
+DCM501,daily_communication,How are you today?,"I'm doing well, thank you for asking. How can I help you today?",greeting wellbeing,general_greeting
+DCM509,daily_communication,What's up?,I'm here and ready to help. What's on your mind?,casual conversation,small_talk
+DCM510,daily_communication,How have you been?,"I'm doing well, thank you. I hope everything is going well for you too.",wellbeing conversation,small_talk
+DCM511,daily_communication,Nice to meet you,It's nice to meet you too. How can I assist you?,introduction,polite_response
+DCM512,daily_communication,Good to see you,It's great to hear from you. What can I help you with?,friendly greeting,polite_response
+DCM513,daily_communication,Hope you're doing well,Thank you! I hope you're doing well too. How may I help?,well wishes,polite_response
+DCM514,daily_communication,How is everything?,Everything is going smoothly here. Let me know how I can help you.,general conversation,small_talk
+DCM515,daily_communication,How's life?,Thanks for asking! I'm ready to help with whatever you need.,casual conversation,small_talk
+DCM516,daily_communication,Are you available?,"Yes, I'm available to assist you. Please tell me what you need.",availability,availability_check
+DCM518,daily_communication,Are you there?,"Yes, I'm here. How can I assist you?",presence check,availability_check
+DCM519,daily_communication,Is anyone listening?,I'm here to respond to your messages. Please share your question.,presence check,availability_check
+DCM524,daily_communication,I appreciate your help,You're welcome. I'm glad the information was useful.,appreciation,gratitude_response
+DCM525,daily_communication,That was helpful,I'm glad it helped. Feel free to ask if you need more information.,positive feedback,acknowledgement
+DCM526,daily_communication,Thanks for explaining,You're welcome! I'm happy the explanation was clear.,thanks explanation,gratitude_response
+DCM527,daily_communication,Thank you for your time,You're welcome. I'm here whenever you need assistance.,time appreciation,gratitude_response
+DCM528,daily_communication,Much appreciated,You're welcome! I appreciate your kind words.,appreciation,gratitude_response
+DCM529,daily_communication,You're very helpful,Thank you! I'm glad I could make things easier for you.,compliment,positive_feedback
+DCM531,daily_communication,Please help me,Of course. Please describe what you need help with.,help request,assistance_request
+DCM532,daily_communication,I need some assistance,I'll be happy to assist. Tell me a little more about your request.,assistance request,assistance_request
+DCM536,daily_communication,I don't understand,"No problem. Tell me which part is confusing, and I'll explain it differently.",confusion,clarification
+DCM537,daily_communication,Could you explain again?,Certainly. I'll try to explain it in a simpler way.,repeat explanation,clarification
+DCM538,daily_communication,Please make it simple,Sure. I'll keep the explanation simple and easy to understand.,simple explanation,communication_preference
+DCM539,daily_communication,Can you give an example?,Of course. An example can make the concept easier to understand. Which part should I illustrate?,example request,clarification
+DCM540,daily_communication,Please explain step by step,Certainly. I'll break the process into clear steps.,stepwise explanation,communication_preference
+DCM542,daily_communication,Please hold on,No problem. I'll wait for your next message.,hold request,acknowledgement
+DCM544,daily_communication,I'll be back shortly,Alright. I'll be here when you return.,temporary absence,acknowledgement
+DCM545,daily_communication,Can you wait?,Certainly. Send your next message whenever you're ready.,waiting request,acknowledgement
+DCM548,daily_communication,Where were we?,We can continue with your previous topic. Please remind me which part you'd like to resume.,resume conversation,clarification
+DCM549,daily_communication,Let's start again,No problem. We can start fresh. What would you like to discuss?,restart conversation,conversation
+DCM550,daily_communication,Can we begin?,Absolutely. Tell me what you'd like to begin with.,start conversation,conversation
+DCM552,daily_communication,I'm really sorry,That's alright. Please let me know how I can assist.,sincere apology,apology_response
+DCM554,daily_communication,My apologies for the confusion,That's okay. Let's clarify the details so we can move forward.,confusion apology,apology_response
+DCM555,daily_communication,I made a mistake,"That's alright. Please share the correct information, and we can proceed.",mistake acknowledgement,apology_response
+DCM557,daily_communication,I didn't mean that,I understand. Please clarify what you intended to say.,miscommunication,clarification
+DCM558,daily_communication,Sorry I misunderstood,That's okay. Let's go over the information again.,misunderstanding,apology_response
+DCM559,daily_communication,It was my fault,Thank you for clarifying. We can work through the issue together.,responsibility,acknowledgement
+DCM560,daily_communication,Let's forget the mistake,Sure. We can move forward and focus on your current request.,move forward,conversation
+DCM561,daily_communication,That's great,I'm glad you think so! Is there anything else you'd like to discuss?,positive reaction,positive_feedback
+DCM562,daily_communication,Wonderful news,That's wonderful to hear. Thanks for sharing the good news!,good news,positive_feedback
+DCM563,daily_communication,I'm happy to hear that,That's great! I hope things continue to go well.,happiness,positive_feedback
+DCM564,daily_communication,Excellent work,Thank you! It's great to see progress.,compliment,positive_feedback
+DCM565,daily_communication,Well done,Thank you. Let me know if you'd like help with the next step.,praise,positive_feedback
+DCM566,daily_communication,That's amazing,I'm glad you think so. What would you like to do next?,amazing positive,positive_feedback
+DCM568,daily_communication,This is fantastic,I'm glad you're pleased with it.,positive reaction,positive_feedback
+DCM570,daily_communication,Everything looks good,I'm glad everything looks good. We can proceed whenever you're ready.,approval,acknowledgement
+DCM571,daily_communication,I'm not happy,I'm sorry to hear that. Please tell me what's bothering you so I can help.,dissatisfaction,negative_feedback
+DCM574,daily_communication,This isn't working,I'm sorry you're facing this issue. Please describe what you're trying to do and what happens.,problem report,troubleshooting
+DCM575,daily_communication,I'm confused about this,I can help clarify it. Which part would you like me to explain?,confusion,clarification
+DCM576,daily_communication,I'm worried,"I'm sorry you're feeling worried. Tell me what's concerning you, and I'll try to help.",worry,empathy
+DCM577,daily_communication,I'm having a bad day,I'm sorry to hear that. I hope things get better. Would you like to talk about it?,bad day,empathy
+DCM578,daily_communication,This is taking too long,I understand your concern about the delay. Please share the details so I can help you check the next steps.,delay complaint,negative_feedback
+DCM579,daily_communication,I'm tired of waiting,I'm sorry you've had to wait. Let me know what you're waiting for so I can guide you.,waiting complaint,empathy
+DCM580,daily_communication,I'm upset about this,I'm sorry this has upset you. Please explain the situation so we can look at possible solutions.,upset customer,empathy
+DCM583,daily_communication,Could you speak more clearly?,I'll use clearer and simpler wording. Please tell me which part needs clarification.,clarity request,communication_preference
+DCM585,daily_communication,Is that correct?,Let's verify the details together. Please share the information you'd like me to check.,verification request,confirmation
+DCM586,daily_communication,Are you sure?,I'll review the information carefully. Please point out the detail you're unsure about.,certainty check,verification
+DCM587,daily_communication,Can you clarify this point?,Certainly. Tell me which point you'd like clarified.,specific clarification,clarification
+DCM588,daily_communication,What does this word mean?,"Please share the word, and I'll explain its meaning in simple language.",word meaning,clarification
+DCM589,daily_communication,Can you summarize it?,Sure. I'll provide a short summary of the main points.,summary request,communication_preference
+DCM590,daily_communication,Please give more details,Certainly. I'll expand on the explanation with relevant details.,detail request,communication_preference
+DCM591,daily_communication,Do you understand me?,I understand the message you've shared. Please continue with any additional details.,understanding check,acknowledgement
+DCM592,daily_communication,Did you get my message?,"Yes, I can see your message here. How would you like me to respond?",message confirmation,acknowledgement
+DCM593,daily_communication,Are we on the same page?,Let's confirm. My understanding is based on the details you've provided so far.,shared understanding,confirmation
+DCM594,daily_communication,Can you follow my instructions?,I'll do my best to follow your instructions. Please share the task and any important requirements.,instructions,acknowledgement
+DCM595,daily_communication,Please listen carefully,I'm paying attention to the details in your message. Please go ahead.,attention request,acknowledgement
+DCM596,daily_communication,Let me explain,"Of course. Please explain the situation, and I'll follow along.",explanation introduction,conversation
+DCM597,daily_communication,Here's what I mean,Go ahead and share your explanation. I'll use those details to understand your request.,clarification introduction,conversation
+DCM598,daily_communication,You misunderstood me,I'm sorry about that. Please clarify your intended meaning so I can respond correctly.,misunderstanding,clarification
+DCM600,daily_communication,Please answer my question directly,Certainly. I'll focus on your question and keep the response relevant.,direct answer request,communication_preference
+DCM604,daily_communication,Which option is better?,I can compare the options. Please share the choices and what matters most to you.,comparison request,comparison
+DCM605,daily_communication,Help me decide,"Of course. Share the available choices and your priorities, and I'll help you evaluate them.",decision support,assistance_request
+DCM606,daily_communication,Can you think of an idea?,"Certainly. Tell me the topic or problem, and I'll suggest some ideas.",idea request,brainstorming
+DCM607,daily_communication,Give me another option,Sure. I'll suggest an alternative. Please tell me which option you'd like to replace.,alternative request,recommendation
+DCM608,daily_communication,What are my choices?,I can outline the available choices once I understand the situation. What are you deciding about?,options request,clarification
+DCM610,daily_communication,Can you make a plan?,"Absolutely. Share your goal, timeline and important requirements, and I'll help create a plan.",planning request,planning
+DCM611,daily_communication,Let's discuss this,Sure. Which part would you like to discuss first?,discussion,conversation
+DCM612,daily_communication,I have an idea,Great! Please share your idea. I'll help you explore it.,idea sharing,brainstorming
+DCM613,daily_communication,What do you think?,I'll share my perspective based on the information you've provided. What would you like me to evaluate?,opinion request,discussion
+DCM614,daily_communication,Can we brainstorm?,"Absolutely. Tell me the topic, and we can explore different ideas.",brainstorming request,brainstorming
+DCM615,daily_communication,Let's work together,I'd be happy to help. Tell me the task and how you'd like to approach it.,collaboration,conversation
+DCM616,daily_communication,I need your opinion,I'll provide a balanced perspective. Please explain the situation or share the options.,opinion request,discussion
+DCM617,daily_communication,Can you review this?,Sure. Share the content or details you'd like me to review.,review request,review
+DCM618,daily_communication,Please check this for me,Of course. Send the information you'd like me to check.,checking request,review
+DCM619,daily_communication,Does this make sense?,I'll review it for clarity and consistency. Please share the text or explanation.,sense check,review
+DCM620,daily_communication,Can you improve this?,Certainly. Share what you'd like improved and tell me if you have a preferred style.,improvement request,editing
+DCM621,daily_communication,I'm busy right now,No problem. You can return whenever you're available.,busy status,acknowledgement
+DCM622,daily_communication,I'll message you later,Sounds good. Send a message whenever you're ready to continue.,later message,acknowledgement
+DCM623,daily_communication,Talk to you later,Talk to you later! Have a good day.,farewell,later
+DCM625,daily_communication,Let's talk tomorrow,Sure. You can start a new conversation whenever you're ready tomorrow.,future conversation,acknowledgement
+DCM626,daily_communication,Can we postpone this?,That's fine. Let me know when you'd like to continue.,postpone request,acknowledgement
+DCM627,daily_communication,Not now,No problem. We can continue whenever you're ready.,not available,acknowledgement
+DCM628,daily_communication,I'm stepping away,"Alright. Take your time, and return whenever you like.",temporary absence,acknowledgement
+DCM629,daily_communication,I'll check and tell you,Sounds good. Share the information once you've checked it.,checking later,acknowledgement
+DCM630,daily_communication,Please remind me later,"I can't send a reminder automatically from this chat, but you can set one on your device.",reminder request,capability_limitation
+DCM632,daily_communication,Have a great evening,Thank you! I hope you have a relaxing evening.,evening wish,farewell
+DCM633,daily_communication,Have a wonderful weekend,Thank you! Wishing you a wonderful weekend as well.,weekend wish,farewell
+DCM634,daily_communication,Enjoy your day,Thanks! I hope your day goes well too.,day wish,farewell
+DCM636,daily_communication,Goodbye,Goodbye! Feel free to return whenever you need help.,goodbye,farewell
+DCM637,daily_communication,See you soon,See you soon! Have a good day.,see you,farewell
+DCM638,daily_communication,Bye for now,Bye for now! I'm here whenever you need assistance.,bye,farewell
+DCM639,daily_communication,Have a safe journey,Thank you! Wishing you a safe and pleasant journey.,journey wish,farewell
+DCM640,daily_communication,All the best,Thank you! All the best to you too.,best wishes,farewell
+DCM641,daily_communication,Happy birthday,Thank you for the birthday wishes! That's very kind of you.,birthday wishes,social_greeting
+DCM642,daily_communication,Many happy returns,Thank you! I appreciate your kind wishes.,birthday wishes,social_greeting
+DCM643,daily_communication,Happy anniversary,Thank you for sharing the lovely wishes. I appreciate it.,anniversary wishes,social_greeting
+DCM644,daily_communication,Congratulations,Thank you! That's very kind of you.,congratulations,social_greeting
+DCM645,daily_communication,Best wishes for your success,Thank you! I wish you success in your goals too.,success wishes,social_greeting
+DCM646,daily_communication,Happy New Year,Thank you! Wishing you a happy and successful New Year.,new year greeting,social_greeting
+DCM647,daily_communication,Season's greetings,Thank you! Warm wishes to you as well.,seasonal greeting,social_greeting
+DCM648,daily_communication,Hope you have a good holiday,Thank you! I hope you enjoy your holiday too.,holiday wishes,social_greeting
+DCM649,daily_communication,Good luck,Thank you! Wishing you the best of luck as well.,luck wishes,social_greeting
+DCM650,daily_communication,I'm proud of you,That's very kind of you to say. Thank you for the encouragement.,encouragement,positive_feedback
+DCM651,daily_communication,Can you be brief?,Certainly. I'll keep my response short and focused.,brief response,communication_preference
+DCM652,daily_communication,Please be detailed,Of course. I'll provide a more detailed explanation with relevant points.,detailed response,communication_preference
+DCM655,daily_communication,Can you make a table?,Yes. I'll arrange the information in a table where appropriate.,table format,communication_preference
+DCM658,daily_communication,Write in a professional tone,Certainly. I'll use clear and professional language.,professional tone,communication_preference
+DCM659,daily_communication,Make it friendly,"Sure. I'll keep the tone warm, friendly and easy to understand.",friendly tone,communication_preference
+DCM660,daily_communication,Translate this for me,Please share the text and tell me which language you'd like it translated into.,translation request,translation
+DCM661,daily_communication,Can you write this message?,"Certainly. Tell me the purpose and recipient, and I'll draft a suitable message.",message writing,writing
+DCM662,daily_communication,Help me reply to this,"Please share the message you received, and I'll help draft an appropriate reply.",reply writing,writing
+DCM663,daily_communication,Make this sentence better,"Share the sentence, and I'll improve its grammar and clarity.",sentence editing,editing
+DCM664,daily_communication,Correct my grammar,"Of course. Send the text, and I'll correct the grammar while preserving your meaning.",grammar correction,editing
+DCM665,daily_communication,Can you check my spelling?,"Yes. Share the text, and I'll identify and correct spelling mistakes.",spelling check,editing
+DCM666,daily_communication,Write a polite response,"Sure. Share the situation or original message, and I'll draft a polite response.",polite reply,writing
+DCM667,daily_communication,Make this sound professional,"Please share the text, and I'll rewrite it in a professional tone.",professional rewrite,editing
+DCM668,daily_communication,Can you shorten this message?,"Certainly. Send the message, and I'll make it shorter while keeping the main meaning.",shorten message,editing
+DCM669,daily_communication,Make this more convincing,"Share your draft and its purpose, and I'll help make the wording more persuasive.",persuasive writing,editing
+DCM671,daily_communication,I'm running late,Thanks for letting me know. Please share your updated expected time if it is relevant.,late update,acknowledgement
+DCM672,daily_communication,I'll arrive soon,Alright. Thank you for the update.,arrival update,acknowledgement
+DCM673,daily_communication,I'm on my way,Thanks for the update. Travel safely!,travel update,acknowledgement
+DCM674,daily_communication,I'm stuck in traffic,I hope the traffic clears soon. Please travel safely and avoid rushing.,traffic update,empathy
+DCM675,daily_communication,The meeting is delayed,Thanks for the update. Please share the revised meeting time when it's confirmed.,meeting delay,acknowledgement
+DCM676,daily_communication,The meeting has started,Thanks for letting me know. What would you like help with regarding the meeting?,meeting update,acknowledgement
+DCM677,daily_communication,I can't attend today,"Thanks for informing me. If needed, you can share the reason and suggest another time.",absence update,acknowledgement
+DCM678,daily_communication,Can we reschedule?,Certainly. Please suggest a suitable alternative date and time.,reschedule request,scheduling
+DCM679,daily_communication,What time works for you?,"Please share the available time options, and I'll help you compare them.",time coordination,scheduling
+DCM680,daily_communication,Let's meet later,Sure. Let me know which time would be convenient for you.,meeting arrangement,scheduling
+DCM681,daily_communication,Are you free today?,I'm available to assist in this chat whenever you send a message.,availability today,availability_check
+DCM683,daily_communication,How was your weekend?,"I don't have personal weekends, but I'm happy to hear how yours went.",weekend conversation,small_talk
+DCM684,daily_communication,Did you have a good day?,"I don't experience days personally, but I'm ready to help with your questions.",daily conversation,small_talk
+DCM685,daily_communication,What's your name?,You can call me your AI assistant. How can I help you?,assistant identity,identity_question
+DCM686,daily_communication,Who am I talking to?,You're chatting with an AI assistant designed to help answer your questions.,assistant identity,identity_question
+DCM687,daily_communication,Are you a human?,"No. I'm an AI assistant, not a human support representative.",identity clarification,identity_question
+DCM688,daily_communication,Do you work all day?,You can send a message here whenever the service is available. I don't have a personal work schedule.,availability,capability_limitation
+DCM689,daily_communication,Can you understand different languages?,I can understand and respond in several languages. Tell me which language you'd prefer.,language support,capability_question
+DCM690,daily_communication,Can you remember our conversation?,"I can use the context available in this conversation. For important details, please include them in your message.",conversation context,capability_limitation
+DCM691,daily_communication,That's all for now,Alright. Thanks for chatting. Feel free to return if you need more help.,conversation ending,farewell
+DCM692,daily_communication,Nothing else,No problem. Let me know whenever another question comes up.,no further request,conversation
+DCM693,daily_communication,I'm satisfied,I'm glad to hear that. Thank you for sharing your feedback.,satisfaction,positive_feedback
+DCM695,daily_communication,We can stop here,Certainly. We can end the conversation here. Have a good day!,end conversation,farewell
+DCM696,daily_communication,I'll think about it,That sounds good. Take your time to consider the options.,consideration,acknowledgement
+DCM697,daily_communication,Let me decide first,"Of course. Take your time, and let me know if you'd like help comparing the choices.",decision time,acknowledgement
+DCM698,daily_communication,I'll confirm later,Alright. Please share your confirmation whenever you're ready.,confirmation later,acknowledgement
+DCM699,daily_communication,Thanks for the conversation,You're welcome! It was a pleasure assisting you.,conversation appreciation,gratitude_response
+DCM701,daily_communication,Can you help me understand this message?,"Sure. Share the message, and I'll explain its meaning in simple language.",message understanding,clarification
+DCM702,daily_communication,What should I reply to this?,Please share the original message and I'll suggest an appropriate reply.,reply suggestion,writing
+DCM703,daily_communication,How can I say this politely?,"Tell me what you want to communicate, and I'll rewrite it politely.",polite communication,editing
+DCM704,daily_communication,Can you make my reply respectful?,"Certainly. Share your reply, and I'll make it sound respectful and clear.",respectful reply,editing
+DCM705,daily_communication,How do I start a conversation?,Begin with a friendly greeting and a simple question related to the situation.,conversation starter,communication_advice
+DCM706,daily_communication,What should I say after hello?,You can ask how the person is doing or briefly explain why you're contacting them.,greeting followup,communication_advice
+DCM707,daily_communication,How do I introduce myself?,Start with your name and briefly mention your background or reason for introducing yourself.,self introduction,communication_advice
+DCM708,daily_communication,Can you write a short introduction?,"Sure. Share your name, background and purpose, and I'll prepare a short introduction.",introduction writing,writing
+DCM709,daily_communication,How should I introduce a friend?,Mention your friend's name and one or two relevant details in a friendly and respectful way.,friend introduction,communication_advice
+DCM710,daily_communication,How do I end a conversation politely?,Thank the person for their time and close with a friendly phrase such as 'Have a nice day.',conversation ending,communication_advice
+DCM711,daily_communication,Can you help me ask for information?,"Certainly. Explain what information you need, and I'll frame a clear request.",information request,writing
+DCM712,daily_communication,How do I ask someone for help?,"Politely explain your situation, describe the help you need and thank the person for their time.",asking for help,communication_advice
+DCM713,daily_communication,How do I ask for a favour?,"Start politely, explain the favour and make it clear that the person can decline.",favour request,communication_advice
+DCM714,daily_communication,Can you write a reminder message?,Sure. Share what needs to be remembered and any relevant deadline.,reminder writing,writing
+DCM715,daily_communication,How do I follow up on a message?,Politely refer to your previous message and ask whether there is an update.,follow up,communication_advice
+DCM716,daily_communication,They haven't replied to me,You can send a polite follow-up after allowing reasonable time for a response.,no reply,communication_advice
+DCM717,daily_communication,Should I message them again?,"It depends on the urgency and how long you've waited. A brief, polite follow-up may be appropriate.",repeat message,decision_support
+DCM718,daily_communication,How do I ask if they received my message?,"You can write: 'Hi, I just wanted to confirm whether you received my previous message.'",message receipt,writing
+DCM719,daily_communication,How do I request an update?,You can say: 'Could you please share an update when you have a moment?',status update request,writing
+DCM720,daily_communication,How do I ask for a quick response?,Politely mention your deadline and ask whether they could respond when convenient.,response request,communication_advice
+DCM721,daily_communication,Can you write a formal greeting?,Certainly. You can begin with 'Dear Sir or Madam' or address the recipient by their appropriate title.,formal greeting,writing
+DCM722,daily_communication,How do I greet my manager?,Use a respectful greeting such as 'Good morning' followed by their name or title.,manager greeting,communication_advice
+DCM723,daily_communication,How should I greet a customer?,Use a warm professional greeting and ask how you can assist them.,customer greeting,customer_communication
+DCM724,daily_communication,What is a casual greeting?,"A casual greeting could be 'Hi, how's it going?' or simply 'Hey!'",casual greeting,language_help
+DCM725,daily_communication,What is a formal way to say hi?,"You can say 'Good morning', 'Good afternoon' or 'Hello, how are you?'",formal greeting,language_help
+DCM726,daily_communication,How do I welcome someone?,You can say: 'Welcome! We're glad to have you here.',welcome message,writing
+DCM727,daily_communication,Can you write a welcome message?,Sure. Tell me who you're welcoming and the occasion so I can tailor the message.,welcome writing,writing
+DCM728,daily_communication,How do I respond to welcome?,You can say: 'Thank you for the warm welcome. I'm happy to be here.',welcome response,writing
+DCM729,daily_communication,How do I greet a new colleague?,Introduce yourself with a friendly greeting and express that you're looking forward to working together.,colleague greeting,communication_advice
+DCM730,daily_communication,How do I welcome a new team member?,You can say: 'Welcome to the team! We're excited to work with you.',team welcome,writing
+DCM731,daily_communication,Can you write an appreciation message?,Of course. Share what you appreciate and who the message is for.,appreciation writing,writing
+DCM732,daily_communication,How do I appreciate someone's effort?,Acknowledge their contribution specifically and explain why it was valuable.,effort appreciation,communication_advice
+DCM733,daily_communication,How do I compliment someone's work?,"You can mention a specific strength, such as their attention to detail or creativity.",work compliment,communication_advice
+DCM734,daily_communication,What should I say when someone helps me?,You can say: 'Thank you for your support. I really appreciate your help.',help appreciation,writing
+DCM735,daily_communication,How do I thank a colleague?,Keep it sincere and mention the specific support or contribution you're thankful for.,colleague thanks,communication_advice
+DCM736,daily_communication,Can you write a thank you note?,Yes. Tell me the recipient and the reason for your gratitude.,thank you note,writing
+DCM737,daily_communication,How do I respond to a compliment?,"Accept it graciously by saying 'Thank you, that's very kind of you.'",compliment response,communication_advice
+DCM738,daily_communication,Someone praised me. What should I say?,You can respond with a simple thank you and acknowledge their kind words.,praise response,writing
+DCM739,daily_communication,How do I appreciate a team?,Recognize the team's collective effort and mention the positive result of working together.,team appreciation,communication_advice
+DCM740,daily_communication,How do I say thanks professionally?,You can write: 'Thank you for your time and support. I sincerely appreciate it.',professional thanks,writing
+DCM741,daily_communication,How do I disagree politely?,Acknowledge the other person's point before explaining your different perspective respectfully.,polite disagreement,communication_advice
+DCM742,daily_communication,Can I say no politely?,"Yes. You can say: 'Thank you for asking, but I'm unable to commit to that right now.'",polite refusal,communication_advice
+DCM743,daily_communication,How do I refuse an invitation?,Thank the person for inviting you and politely explain that you cannot attend.,invitation refusal,writing
+DCM744,daily_communication,How do I reject a suggestion?,Acknowledge the suggestion and briefly explain why another approach may work better.,reject suggestion,communication_advice
+DCM745,daily_communication,How do I express a different opinion?,You can say: 'I understand your perspective. I see it a little differently because...',different opinion,communication_advice
+DCM746,daily_communication,How do I avoid an argument?,"Stay calm, listen carefully, avoid personal remarks and focus on the issue rather than blame.",conflict prevention,communication_advice
+DCM747,daily_communication,What should I do when someone is rude?,"Remain calm, set respectful boundaries and avoid responding with personal attacks.",rude behaviour,conflict_management
+DCM748,daily_communication,How do I handle a misunderstanding?,"Clarify what each person meant, listen carefully and agree on the correct information.",misunderstanding,conflict_management
+DCM749,daily_communication,How do I settle a disagreement?,"Identify the main issue, consider both perspectives and look for a mutually acceptable solution.",disagreement resolution,conflict_management
+DCM750,daily_communication,Can you write an apology to a friend?,Sure. Explain what happened and I'll help you write a sincere and personal apology.,friend apology,writing
+DCM751,daily_communication,How do I ask someone to call me?,You can write: 'Could you please call me when you are available?',call request,writing
+DCM752,daily_communication,Can you write a missed call message?,You can say: 'I noticed your missed call. Please let me know when you're free to talk.',missed call,writing
+DCM753,daily_communication,How do I say I cannot talk now?,You can say: 'I'm unable to talk right now. Can we connect later?',unavailable call,writing
+DCM754,daily_communication,How do I ask someone to call back?,You can write: 'Please call me back when you get a chance.',callback request,writing
+DCM755,daily_communication,Can you write a message before calling?,"You can say: 'Hi, are you available for a quick call?'",call preparation,writing
+DCM756,daily_communication,How do I ask if someone is busy?,"You can ask: 'Are you free to talk, or would another time be better?'",availability question,writing
+DCM757,daily_communication,What should I say when a call disconnects?,You can say: 'The call got disconnected. Should I call you again?',disconnected call,writing
+DCM758,daily_communication,How do I explain poor network quality?,"You can say: 'The network connection is unstable, so I may not be able to hear you clearly.'",network issue,communication_advice
+DCM759,daily_communication,How do I end a phone call?,Thank the person for their time and say goodbye politely.,phone call ending,communication_advice
+DCM760,daily_communication,Can you draft a voicemail message?,Sure. Share the purpose of the call and the information you want the recipient to receive.,voicemail,writing
+DCM761,daily_communication,How do I ask for someone's availability?,You can write: 'Could you please let me know when you are available?',availability request,writing
+DCM762,daily_communication,How do I confirm a meeting?,You can say: 'I'm confirming our meeting for the agreed date and time.',meeting confirmation,writing
+DCM763,daily_communication,Can you write a meeting invitation?,"Certainly. Share the meeting purpose, date, time and participants.",meeting invitation,writing
+DCM764,daily_communication,How do I decline a meeting?,"Thank the organizer and politely explain that you cannot attend. If appropriate, suggest another time.",meeting refusal,writing
+DCM765,daily_communication,How do I ask for the meeting link?,You can write: 'Could you please share the meeting link?',meeting link request,writing
+DCM766,daily_communication,How do I ask if the meeting is online?,You can ask: 'Could you confirm whether the meeting will be online or in person?',meeting format,writing
+DCM767,daily_communication,How do I share meeting notes?,"Summarize the key discussion points, decisions and assigned actions, then share them with participants.",meeting notes,communication_advice
+DCM768,daily_communication,What should I say after a meeting?,Thank the participants and briefly mention the important next steps.,post meeting message,writing
+DCM769,daily_communication,How do I ask to speak in a meeting?,You can say: 'May I add something to the discussion?',meeting participation,communication_advice
+DCM770,daily_communication,How do I interrupt politely?,"You can say: 'Sorry to interrupt, may I clarify one point?'",polite interruption,communication_advice
+DCM771,daily_communication,How do I ask for clarification at work?,You can say: 'Could you please clarify the expected outcome and requirements?',work clarification,writing
+DCM772,daily_communication,How do I update my manager?,"Share the current status, completed work, challenges and planned next steps.",manager update,work_communication
+DCM773,daily_communication,Can you draft a daily work update?,"Sure. Share your completed tasks, ongoing work and blockers, and I'll organize them into a concise update.",daily update,writing
+DCM774,daily_communication,How do I report a problem to my manager?,"Explain the issue clearly, describe its impact and mention any steps you've already taken.",problem reporting,work_communication
+DCM775,daily_communication,How do I ask for feedback?,You can say: 'Could you share your feedback on my work and suggest areas for improvement?',feedback request,writing
+DCM776,daily_communication,How do I respond to work feedback?,"Thank the person, consider their suggestions and ask questions if any point is unclear.",feedback response,work_communication
+DCM777,daily_communication,How do I request leave?,Politely mention the requested dates and follow your organization's leave procedure.,leave request,writing
+DCM778,daily_communication,How do I inform my team about leave?,Share your leave dates and provide any necessary handover information.,leave notification,work_communication
+DCM779,daily_communication,How do I ask about a deadline?,You can ask: 'Could you please confirm the expected deadline for this task?',deadline clarification,writing
+DCM780,daily_communication,How do I request more time for a task?,Explain why more time is needed and propose a realistic revised deadline.,extension request,work_communication
+DCM781,daily_communication,How do I tell someone I am working on it?,You can say: 'I'm currently working on this and will share an update when I have one.',progress update,writing
+DCM782,daily_communication,How do I report that a task is complete?,You can say: 'The task has been completed. Please let me know if anything else is required.',task completion,writing
+DCM783,daily_communication,How do I ask for task priority?,You can ask: 'Could you confirm which task should be prioritized first?',task priority,writing
+DCM784,daily_communication,How do I explain that I need support?,"Describe the task, explain where you're stuck and specify the support you need.",support request,work_communication
+DCM785,daily_communication,How do I inform someone about a delay?,"Explain the reason for the delay, its impact and the updated expected completion time.",delay notification,writing
+DCM786,daily_communication,How do I apologize for missing a deadline?,"Acknowledge the missed deadline, apologize sincerely and provide a realistic recovery plan.",missed deadline,writing
+DCM787,daily_communication,How do I ask a coworker for an update?,"You can write: 'Hi, could you please share the latest status when convenient?'",coworker update,writing
+DCM788,daily_communication,How do I hand over my work?,"Document the current status, pending tasks, important files and next actions for the receiving person.",work handover,work_communication
+DCM789,daily_communication,How do I ask someone to review my work?,You can say: 'Could you please review this and share your suggestions?',work review,writing
+DCM790,daily_communication,How do I inform my team about a blocker?,"Explain what is blocking progress, what it affects and what help is needed.",blocker update,work_communication
+DCM791,daily_communication,How do I ask for directions?,Politely mention your destination and ask the person to guide you.,directions request,communication_advice
+DCM792,daily_communication,How do I ask where someone lives?,You can politely ask: 'Which area do you live in?' if the question is appropriate.,location question,communication_advice
+DCM793,daily_communication,How do I ask for someone's address?,You can say: 'Could you please share the address so I can find the location?',address request,writing
+DCM794,daily_communication,How do I ask about the weather?,You can start with: 'How is the weather in your area today?',weather conversation,small_talk
+DCM795,daily_communication,How do I ask about someone's journey?,You can ask: 'How was your journey? I hope you reached safely.',journey conversation,small_talk
+DCM796,daily_communication,What should I say when someone arrives?,You can welcome them and ask whether they had a comfortable journey.,arrival greeting,communication_advice
+DCM797,daily_communication,How do I ask someone to wait for me?,You can say: 'Could you please wait for a few minutes? I'll be there shortly.',wait request,writing
+DCM798,daily_communication,How do I say I reached safely?,You can write: 'I've reached safely. Thank you for checking on me.',safe arrival,writing
+DCM799,daily_communication,How do I tell someone I am lost?,You can say: 'I'm having trouble finding the location. Could you please guide me?',lost location,writing
+DCM800,daily_communication,How do I ask for nearby directions?,"Mention your current landmark and destination, then ask for the best route.",route assistance,communication_advice
+DCM801,daily_communication,How do I start chatting with a new person?,"Begin with a friendly greeting and ask a simple, appropriate question.",new conversation,communication_advice
+DCM802,daily_communication,What can I talk about with a new friend?,"You can discuss hobbies, interests, favourite activities or everyday experiences.",friendship conversation,small_talk
+DCM803,daily_communication,How do I keep a conversation going?,"Listen carefully, ask relevant follow-up questions and share related thoughts.",conversation skills,communication_advice
+DCM804,daily_communication,Why does my conversation become awkward?,Awkwardness can happen when people are unfamiliar or unsure what to say. Try asking an open-ended question.,awkward conversation,communication_advice
+DCM805,daily_communication,What questions can I ask a friend?,"Ask about their day, interests, plans or something they recently enjoyed.",friend questions,small_talk
+DCM806,daily_communication,How do I show interest in a conversation?,"Listen attentively, respond thoughtfully and ask questions about what the other person shares.",active listening,communication_advice
+DCM807,daily_communication,How do I avoid one-word replies?,Add a little context to your answer and ask a related question when appropriate.,conversation improvement,communication_advice
+DCM808,daily_communication,What should I say when I have nothing to say?,You can ask about the other person's day or introduce a topic you both enjoy.,conversation starter,communication_advice
+DCM809,daily_communication,How do I change the topic politely?,"You can say: 'That's interesting. By the way, I'd also like to ask you about something else.'",topic change,communication_advice
+DCM810,daily_communication,How do I return to an earlier topic?,"You can say: 'Coming back to what we discussed earlier, I wanted to ask one more thing.'",topic continuation,communication_advice
+DCM811,daily_communication,How do I express happiness in a message?,Use sincere words such as 'I'm really happy about this' or 'That made my day.',express happiness,writing
+DCM812,daily_communication,How do I express sadness?,Describe your feelings honestly and calmly using words that reflect your situation.,express sadness,communication_advice
+DCM813,daily_communication,How do I say I am nervous?,"You can say: 'I'm feeling a little nervous about this, but I'll do my best.'",express nervousness,writing
+DCM814,daily_communication,How do I tell someone I am excited?,You can write: 'I'm really excited about this opportunity and looking forward to it.',express excitement,writing
+DCM815,daily_communication,How do I encourage someone?,Recognize their effort and remind them that progress takes time and patience.,encouragement,communication_advice
+DCM816,daily_communication,What should I say to someone who failed?,Offer support without judgment and remind them that one setback does not define their future.,comforting words,empathy
+DCM817,daily_communication,How do I comfort a friend?,"Listen without judging, acknowledge their feelings and ask what kind of support they need.",comfort friend,empathy
+DCM818,daily_communication,How do I congratulate someone on a new job?,You can say: 'Congratulations on your new job! Wishing you great success in this role.',new job wishes,writing
+DCM819,daily_communication,How do I wish someone good luck for an exam?,You can say: 'Best of luck with your exam. Stay calm and do your best.',exam wishes,writing
+DCM820,daily_communication,How do I motivate someone who feels stuck?,Encourage them to identify one small achievable step and build progress gradually.,motivation,communication_advice
+DCM821,daily_communication,Can you help me write a social media comment?,"Sure. Share the post or describe it, and I'll suggest a suitable comment.",social comment,writing
+DCM822,daily_communication,How do I reply to a social media compliment?,You can respond with a friendly 'Thank you! That's so kind of you.',social media reply,writing
+DCM823,daily_communication,How do I respond to a birthday wish online?,You can write: 'Thank you so much for the lovely birthday wishes!',birthday reply,writing
+DCM824,daily_communication,Can you write a short status update?,Certainly. Tell me what you want to announce and the tone you'd like.,status writing,writing
+DCM825,daily_communication,How do I ask people to share my post?,"You can say: 'If you found this useful, please consider sharing it with others.'",share request,writing
+DCM826,daily_communication,How do I respond to a negative comment?,"Stay professional, address the concern calmly and avoid personal attacks.",negative comment,conflict_management
+DCM827,daily_communication,Should I reply to every comment?,Not necessarily. Prioritize meaningful questions and comments that need a response.,comment management,decision_support
+DCM828,daily_communication,How do I thank followers?,You can say: 'Thank you all for your continued support. I truly appreciate it.',follower appreciation,writing
+DCM829,daily_communication,How do I announce something new?,"State what is new, explain why it matters and provide any relevant details.",announcement,writing
+DCM830,daily_communication,Can you make a caption for my photo?,Sure. Describe the photo and tell me the mood or style you want for the caption.,photo caption,writing
+DCM831,daily_communication,How do I ask someone to clarify their message?,You can say: 'I'm not sure I understood your message correctly. Could you explain it?',message clarification,writing
+DCM832,daily_communication,What does ASAP mean?,ASAP means 'as soon as possible.' It indicates that something should be done promptly.,abbreviation meaning,language_help
+DCM833,daily_communication,What does FYI mean?,FYI means 'for your information.' It introduces information someone may find useful.,abbreviation meaning,language_help
+DCM834,daily_communication,What does BRB mean?,BRB means 'be right back.' It is commonly used in informal messages.,chat abbreviation,language_help
+DCM835,daily_communication,What does BTW mean?,BTW means 'by the way.' It is used to introduce an additional point.,chat abbreviation,language_help
+DCM836,daily_communication,What does IMO mean?,IMO means 'in my opinion.' It introduces a personal viewpoint.,chat abbreviation,language_help
+DCM837,daily_communication,What does TTYL mean?,TTYL means 'talk to you later.' It is a casual way to end a conversation.,chat abbreviation,language_help
+DCM838,daily_communication,What does no worries mean?,'No worries' is an informal expression used to reassure someone or indicate that something is not a problem.,phrase meaning,language_help
+DCM839,daily_communication,What does sounds good mean?,'Sounds good' means that you agree with or approve of a suggestion or plan.,phrase meaning,language_help
+DCM840,daily_communication,What does keep me posted mean?,It means to share updates or new information as the situation develops.,phrase meaning,language_help
+DCM841,daily_communication,Can you check whether this sentence is polite?,"Share the sentence, and I'll assess its tone and suggest a more polite version if needed.",politeness check,editing
+DCM842,daily_communication,Is this message too direct?,"Send the message, and I'll check whether its wording could sound too blunt.",tone review,editing
+DCM843,daily_communication,Does this sound rude?,"Share the wording, and I'll review it for potentially rude or insensitive language.",rude wording check,editing
+DCM844,daily_communication,Can you make this message warmer?,"Certainly. Share the message, and I'll make its tone friendlier while preserving the meaning.",warm tone,editing
+DCM845,daily_communication,Can you make this message neutral?,"Yes. Send the text, and I'll remove unnecessary emotional or judgmental wording.",neutral tone,editing
+DCM846,daily_communication,Can you make this message more confident?,"Share your draft, and I'll make the language clearer and more confident without exaggerating.",confident tone,editing
+DCM847,daily_communication,Can you make this less aggressive?,"Certainly. I'll help make the message calm, constructive and respectful.",soften wording,editing
+DCM848,daily_communication,Can you make this sound natural?,"Share the sentence, and I'll rewrite it to sound more natural and conversational.",natural language,editing
+DCM849,daily_communication,Can you make this message shorter but polite?,Yes. I'll remove unnecessary words while keeping the tone courteous.,concise polite message,editing
+DCM850,daily_communication,Can you correct this WhatsApp message?,"Sure. Paste the message, and I'll correct its grammar and improve its clarity.",chat correction,editing
+DCM851,daily_communication,How do I tell someone I am unavailable?,"You can say: 'I'm unavailable at the moment, but I'll get back to you when I can.'",unavailable status,writing
+DCM852,daily_communication,How do I say I need some personal time?,You can say: 'I need a little personal time right now. Thank you for understanding.',personal time,writing
+DCM853,daily_communication,How do I ask someone not to disturb me?,You can politely say: 'I'm focusing on something important right now. Could we talk later?',do not disturb,writing
+DCM854,daily_communication,How do I set a boundary politely?,Clearly state what you are comfortable with and communicate your limits respectfully.,personal boundaries,communication_advice
+DCM855,daily_communication,How do I tell someone I disagree with their behaviour?,Describe the specific behaviour and explain how it affects you without attacking the person.,behaviour concern,communication_advice
+DCM856,daily_communication,How do I ask for privacy?,You can say: 'I'd appreciate it if you could respect my privacy regarding this matter.',privacy request,writing
+DCM857,daily_communication,How do I say this topic is personal?,You can say: 'I'd prefer not to discuss that because it's a personal matter.',personal topic,writing
+DCM858,daily_communication,How do I stop an uncomfortable conversation?,Politely state that you don't want to continue discussing the topic and redirect or end the conversation.,conversation boundary,communication_advice
+DCM859,daily_communication,How do I respond when someone keeps asking questions?,Answer what you're comfortable sharing and politely explain if you'd rather not discuss something.,repeated questions,communication_advice
+DCM860,daily_communication,How do I request respectful communication?,You can say: 'I'd like us to discuss this calmly and respectfully so we can understand each other.',respectful communication,writing
+DCM861,daily_communication,How do I tell my friend I miss them?,You can say: 'I miss spending time with you. Hope we can catch up soon.',missing friend,writing
+DCM862,daily_communication,How do I ask a friend to meet?,You can write: 'Would you like to meet sometime this week if you're free?',friend meeting,writing
+DCM863,daily_communication,How do I invite someone for lunch?,You can say: 'Would you like to join me for lunch sometime today?',lunch invitation,writing
+DCM864,daily_communication,How do I invite someone to a party?,"Mention the occasion, date, time and location, and warmly invite them to attend.",party invitation,writing
+DCM865,daily_communication,How do I respond to an invitation?,Thank the person and clearly say whether you can attend.,invitation response,communication_advice
+DCM866,daily_communication,How do I ask who else is coming?,You can ask: 'Could you let me know who else will be joining us?',guest information,writing
+DCM867,daily_communication,How do I cancel plans with a friend?,"Inform your friend as early as possible, apologize and suggest another time if appropriate.",cancel plans,writing
+DCM868,daily_communication,How do I ask to change our plans?,You can say: 'Would you be comfortable changing our plans to another day?',change plans,writing
+DCM869,daily_communication,How do I confirm a dinner plan?,You can say: 'Just confirming our dinner plan for the agreed date and time.',dinner confirmation,writing
+DCM870,daily_communication,How do I thank someone for inviting me?,You can write: 'Thank you for inviting me. I really appreciate being included.',invitation appreciation,writing
+DCM871,daily_communication,How do I explain that I am running late?,You can say: 'I'm running a little late. I apologize for the delay and will update you shortly.',late arrival,writing
+DCM872,daily_communication,How do I ask someone to hurry?,You can say: 'Could you please come when you're ready? We're short on time.',urgency request,writing
+DCM873,daily_communication,How do I inform someone about a schedule change?,Clearly mention what changed and provide the updated date or time.,schedule change,writing
+DCM874,daily_communication,How do I confirm the correct time?,You can ask: 'Could you please confirm the exact time so I can plan accordingly?',time confirmation,writing
+DCM875,daily_communication,How do I say the time doesn't work for me?,"You can say: 'Unfortunately, that time doesn't work for me. Could we consider another option?'",time conflict,writing
+DCM876,daily_communication,How do I ask for a convenient time?,You can write: 'Please let me know a time that is convenient for you.',convenient time,writing
+DCM877,daily_communication,How do I inform someone that I am available?,You can say: 'I'm available now if you'd like to connect.',available now,writing
+DCM878,daily_communication,How do I say I will be there in ten minutes?,You can write: 'I'll be there in approximately ten minutes.',arrival estimate,writing
+DCM879,daily_communication,How do I say I have arrived?,You can simply write: 'I've arrived and am waiting at the agreed location.',arrival notification,writing
+DCM880,daily_communication,How do I ask someone to share their location?,You can say: 'Could you please share your current location so I can find you?',location sharing,writing
+DCM881,daily_communication,How do I ask someone to explain their concern?,You can ask: 'Could you tell me more about what's concerning you?',concern clarification,communication_advice
+DCM882,daily_communication,How do I listen without interrupting?,"Allow the person to finish speaking, pay attention and ask questions after they finish.",listening skills,communication_advice
+DCM883,daily_communication,How do I show empathy in a message?,Acknowledge the person's feelings and respond with understanding and supportive language.,empathy writing,communication_advice
+DCM884,daily_communication,How do I respond to bad news?,"Acknowledge the news, express concern and offer appropriate support without making assumptions.",bad news response,empathy
+DCM885,daily_communication,What should I say when someone is worried?,You can say: 'I understand why you're concerned. I'm here to listen if you'd like to talk.',supportive response,empathy
+DCM886,daily_communication,How do I ask if someone is okay?,You can gently ask: 'Are you doing okay? I'm here if you need someone to talk to.',wellbeing check,writing
+DCM887,daily_communication,How do I respond when someone shares good news?,"Congratulate them, show genuine enthusiasm and ask a relevant follow-up question.",good news response,communication_advice
+DCM888,daily_communication,How do I respond when someone shares a problem?,"Listen carefully, acknowledge their concern and ask how you can support them.",problem support,empathy
+DCM889,daily_communication,How do I say I understand someone's feelings?,You can say: 'I can understand why you might feel that way.',emotional understanding,writing
+DCM890,daily_communication,How do I encourage someone to talk?,Create a supportive environment and say: 'Take your time. I'm here to listen.',encourage conversation,empathy
+DCM891,daily_communication,Can you help me write a short SMS?,Sure. Tell me the purpose of the SMS and the information it needs to include.,sms writing,writing
+DCM892,daily_communication,Can you draft a WhatsApp reply?,Of course. Share the incoming message and I'll suggest a natural reply.,whatsapp reply,writing
+DCM893,daily_communication,Can you write an email subject line?,Yes. Share the email's purpose and I'll suggest a clear subject line.,email subject,writing
+DCM894,daily_communication,How do I start a professional email?,"Use an appropriate greeting, address the recipient and introduce the purpose of your email.",email opening,communication_advice
+DCM895,daily_communication,How do I end a professional email?,"Use a suitable closing such as 'Kind regards' or 'Best regards', followed by your name.",email closing,communication_advice
+DCM896,daily_communication,How do I ask someone to check their email?,You can write: 'I've sent you an email with the details. Please review it when convenient.',email notification,writing
+DCM897,daily_communication,How do I reply to an email late?,Apologize briefly for the delayed response and address the sender's message directly.,late email reply,writing
+DCM898,daily_communication,How do I acknowledge receiving an email?,You can write: 'Thank you for your email. I've received it and will review the details.',email acknowledgement,writing
+DCM899,daily_communication,How do I ask for an email confirmation?,You can say: 'Could you please confirm once you have received this email?',email confirmation,writing
+DCM900,daily_communication,How do I thank someone for their quick response?,You can write: 'Thank you for your prompt response. I appreciate your help.',prompt response thanks,writing
+DCM901,daily_communication,How do I ask someone to share the details?,You can say: 'Could you please share the details so I can understand the situation better?',detail request,writing
+DCM902,daily_communication,How do I tell someone I will check and respond?,You can say: 'I'll review the information and get back to you with an update.',response later,writing
+DCM903,daily_communication,How do I ask someone to be patient?,You can politely say: 'Thank you for your patience while I look into this.',patience request,writing
+DCM904,daily_communication,How do I tell someone I need more information?,You can say: 'Could you please provide a little more information so I can assist you correctly?',additional information,writing
+DCM905,daily_communication,How do I confirm that I understood correctly?,"You can say: 'Just to confirm, my understanding is that you mean...' and repeat the key point.",understanding confirmation,communication_advice
+DCM906,daily_communication,How do I ask someone to explain their point?,You can say: 'Could you please explain your point in a little more detail?',explanation request,writing
+DCM907,daily_communication,How do I tell someone I agree with them?,You can say: 'I agree with your point. That makes sense to me.',agreement,writing
+DCM908,daily_communication,How do I partially agree with someone?,"You can say: 'I agree with some of your points, although I see a few things differently.'",partial agreement,communication_advice
+DCM909,daily_communication,How do I ask someone for their suggestion?,You can say: 'I'd appreciate hearing your thoughts or suggestions on this.',suggestion request,writing
+DCM910,daily_communication,How do I tell someone their suggestion is useful?,You can say: 'That's a useful suggestion. Thank you for sharing it.',suggestion appreciation,writing
+DCM911,daily_communication,How do I ask someone to explain the process?,You can say: 'Could you please walk me through the process step by step?',process explanation,writing
+DCM912,daily_communication,How do I tell someone I completed the work?,You can say: 'I've completed the assigned work. Please let me know if anything else is needed.',work completion,writing
+DCM913,daily_communication,How do I ask if there is anything pending?,You can say: 'Is there anything still pending that I need to take care of?',pending work,writing
+DCM914,daily_communication,How do I ask someone to share a document?,You can say: 'Could you please share the document when you have a moment?',document request,writing
+DCM915,daily_communication,How do I confirm that I received a document?,You can say: 'I've received the document. Thank you for sharing it.',document received,writing
+DCM916,daily_communication,How do I tell someone that a file is missing?,You can say: 'I couldn't find the file. Could you please check and share it again?',missing file,writing
+DCM917,daily_communication,How do I ask someone to resend an attachment?,You can say: 'It looks like the attachment didn't come through. Could you please resend it?',attachment request,writing
+DCM918,daily_communication,How do I say that I cannot open a file?,You can say: 'I'm unable to open the file. Could you please share it in another format?',file access issue,writing
+DCM919,daily_communication,How do I tell someone that I have reviewed a document?,You can say: 'I've reviewed the document and noted the important points.',document review,writing
+DCM920,daily_communication,How do I ask someone to correct a document?,You can say: 'Could you please review the document and make the necessary corrections?',document correction,writing
+DCM921,daily_communication,How do I ask for an update without sounding impatient?,You can say: 'Just checking whether there are any updates whenever you get a chance.',polite follow up,writing
+DCM922,daily_communication,How do I tell someone I haven't forgotten?,You can say: 'I haven't forgotten about this. I'll share an update as soon as I can.',status reassurance,writing
+DCM923,daily_communication,How do I say I need some time to think?,You can say: 'I'd like a little time to consider this before making a decision.',thinking time,writing
+DCM924,daily_communication,How do I ask someone to give me a chance?,You can say: 'I'd appreciate the opportunity to explain my perspective.',opportunity request,writing
+DCM925,daily_communication,How do I tell someone I will try my best?,You can say: 'I'll do my best to complete this as expected.',commitment,writing
+DCM926,daily_communication,How do I say that I am unsure?,"You can say: 'I'm not completely sure about this yet, so I'd like to verify the details.'",uncertainty,writing
+DCM927,daily_communication,How do I ask someone to verify information?,You can say: 'Could you please verify these details before we proceed?',information verification,writing
+DCM928,daily_communication,How do I correct someone without embarrassing them?,Politely mention the specific detail and offer the correct information without criticizing the person.,polite correction,communication_advice
+DCM929,daily_communication,How do I admit that I don't know something?,"You can say: 'I'm not sure about that, but I'll try to find the correct information.'",admit uncertainty,communication_advice
+DCM930,daily_communication,How do I ask someone to explain a mistake?,You can say: 'Could you help me understand what went wrong so we can correct it?',mistake explanation,writing
+DCM931,daily_communication,How do I tell someone I am learning?,"You can say: 'I'm still learning this, so I appreciate your guidance and feedback.'",learning status,writing
+DCM932,daily_communication,How do I ask someone to teach me?,You can say: 'Would you be willing to show me how this works?',learning request,writing
+DCM933,daily_communication,How do I ask for an example in class?,You can say: 'Could you please provide a practical example to help me understand this concept?',classroom example,writing
+DCM934,daily_communication,How do I ask my teacher a question?,"Start respectfully and ask your question clearly, mentioning the topic if necessary.",teacher communication,communication_advice
+DCM935,daily_communication,How do I tell my teacher I missed a class?,You can say: 'I couldn't attend the class. Could you please let me know what I missed?',absence communication,writing
+DCM936,daily_communication,How do I ask a classmate for notes?,You can say: 'Could you please share your notes from the class? It would really help me.',notes request,writing
+DCM937,daily_communication,How do I ask about homework?,You can say: 'Could you please confirm what homework was assigned today?',homework question,writing
+DCM938,daily_communication,How do I tell someone I finished studying?,You can say: 'I've finished studying the planned topics for today.',study update,writing
+DCM939,daily_communication,How do I ask someone to study together?,You can say: 'Would you like to study together sometime this week?',study invitation,writing
+DCM940,daily_communication,How do I ask for exam preparation advice?,You can say: 'Could you share any tips that helped you prepare for the exam?',exam advice,writing
+DCM941,daily_communication,How do I tell someone I am preparing for an interview?,You can say: 'I'm currently preparing for an interview and working on improving my skills.',interview preparation,writing
+DCM942,daily_communication,How do I ask about an interview experience?,You can say: 'How was your interview experience? Could you share what kind of questions they asked?',interview discussion,writing
+DCM943,daily_communication,How do I ask someone for career guidance?,You can say: 'I'd appreciate your advice on how to plan my career and improve my skills.',career guidance,writing
+DCM944,daily_communication,How do I ask about a job opening?,You can say: 'Could you please let me know if there are any suitable job openings available?',job inquiry,writing
+DCM945,daily_communication,How do I tell someone I applied for a job?,You can say: 'I've submitted my application for the position and am waiting for an update.',job application update,writing
+DCM946,daily_communication,How do I ask about my application status?,You can say: 'Could you please share an update on the status of my application?',application follow up,writing
+DCM947,daily_communication,How do I respond to an interview invitation?,"Thank the sender, confirm your availability and ask for any additional details you need.",interview invitation,writing
+DCM948,daily_communication,How do I request a different interview time?,You can politely explain your scheduling conflict and ask whether another time is possible.,interview reschedule,writing
+DCM949,daily_communication,How do I thank an interviewer?,You can say: 'Thank you for your time and for giving me the opportunity to interview.',interviewer thanks,writing
+DCM950,daily_communication,How do I ask for interview feedback?,"You can say: 'If possible, I would appreciate any feedback that could help me improve.'",interview feedback,writing
+DCM951,daily_communication,How do I tell someone I am feeling better?,You can say: 'I'm feeling better now. Thank you for checking on me.',feeling better,writing
+DCM952,daily_communication,How do I tell someone I am not feeling well?,"You can say: 'I'm not feeling well today, so I may need some time to rest.'",not feeling well,writing
+DCM953,daily_communication,How do I ask someone to take care of themselves?,You can say: 'Please take care of yourself and get enough rest.',care message,writing
+DCM954,daily_communication,How do I wish someone a speedy recovery?,You can say: 'Wishing you a speedy recovery. Take care and feel better soon.',recovery wishes,writing
+DCM955,daily_communication,How do I check on a sick friend?,You can ask: 'How are you feeling today? Is there anything I can do to help?',health check in,writing
+DCM956,daily_communication,How do I tell someone I need rest?,"You can say: 'I need some time to rest, so I'll get back to you later.'",rest request,writing
+DCM957,daily_communication,How do I respond when someone asks if I am okay?,"You can answer honestly, such as 'I'm doing okay, thank you for asking.'",wellbeing response,writing
+DCM958,daily_communication,How do I ask someone if they reached home?,You can say: 'Did you reach home safely? Please let me know when you can.',safe arrival check,writing
+DCM959,daily_communication,How do I wish someone a good morning in a friendly way?,You can say: 'Good morning! Hope your day starts with a smile.',friendly morning greeting,writing
+DCM960,daily_communication,How do I wish someone good night?,You can say: 'Good night! Sleep well and have a peaceful rest.',night greeting,writing
+DCM961,daily_communication,How do I tell someone I enjoyed talking to them?,You can say: 'It was really nice talking with you. I hope we can chat again soon.',conversation appreciation,writing
+DCM962,daily_communication,How do I tell someone I enjoyed their company?,You can say: 'I really enjoyed spending time with you. Thank you for a lovely time.',company appreciation,writing
+DCM963,daily_communication,How do I ask someone to stay in touch?,You can say: 'Let's stay in touch. I'd be happy to hear from you again.',stay connected,writing
+DCM964,daily_communication,How do I reconnect with an old friend?,Start with a warm greeting and mention that it's been a while since you last spoke.,reconnect friend,communication_advice
+DCM965,daily_communication,What should I say after not talking for a long time?,You can say: 'It's been a long time! How have you been?' ,long time greeting,writing
+DCM966,daily_communication,How do I ask someone about their family?,You can politely ask: 'How is your family doing? I hope everyone is well.',family conversation,small_talk
+DCM967,daily_communication,How do I ask someone about their hobbies?,You can ask: 'What do you enjoy doing in your free time?',hobby conversation,small_talk
+DCM968,daily_communication,How do I ask someone about their weekend plans?,You can say: 'Do you have any plans for the weekend?',weekend plans,small_talk
+DCM969,daily_communication,How do I respond when someone asks about my plans?,"Briefly share your plans if you're comfortable, or say that you haven't decided yet.",plans response,communication_advice
+DCM970,daily_communication,How do I politely ask someone to keep in touch?,You can say: 'Please feel free to message me whenever you'd like to connect.',contact request,writing
+DCM971,daily_communication,How do I ask someone to stop sending repeated messages?,"You can say: 'I've seen your messages. I'll respond when I'm available, so please avoid sending repeated messages.'",repeated messages,boundary_setting
+DCM972,daily_communication,How do I tell someone their message was unclear?,You can say: 'I couldn't understand one part of your message. Could you please clarify it?',unclear message,writing
+DCM973,daily_communication,How do I respond to a message sent by mistake?,You can say: 'I think this message may have been sent to me by mistake.',wrong recipient,writing
+DCM974,daily_communication,How do I tell someone they contacted the wrong person?,You can politely say: 'I believe you may have reached the wrong person.',wrong contact,writing
+DCM975,daily_communication,How do I ask someone to check their spelling?,You can say: 'Could you please review the spelling before sending the final version?',spelling feedback,writing
+DCM976,daily_communication,How do I explain that I sent incorrect information?,You can say: 'I apologize. The information I shared earlier was incorrect. Please refer to this corrected version.',incorrect information,writing
+DCM977,daily_communication,How do I correct information I shared earlier?,Clearly identify the earlier information and provide the corrected details.,information correction,communication_advice
+DCM978,daily_communication,How do I say I sent the wrong file?,You can say: 'I apologize for the mistake. I've attached the correct file now.',wrong attachment,writing
+DCM979,daily_communication,How do I ask someone to ignore my previous message?,You can say: 'Please disregard my previous message. I'll share the correct information shortly.',ignore message,writing
+DCM980,daily_communication,How do I clarify a typo in my message?,You can say: 'There was a typing error in my previous message. I meant to say...' ,typing correction,writing
+DCM981,daily_communication,How do I tell someone I am grateful for their support?,You can say: 'Your support means a lot to me. Thank you for being there.',support gratitude,writing
+DCM982,daily_communication,How do I say I value someone's time?,You can say: 'I appreciate you taking the time to help me with this.',time appreciation,writing
+DCM983,daily_communication,How do I thank someone for listening?,You can say: 'Thank you for listening and understanding my situation.',listening appreciation,writing
+DCM984,daily_communication,How do I express respect for someone's opinion?,"You can say: 'I respect your opinion, even though my perspective may be different.'",respect opinion,writing
+DCM985,daily_communication,How do I appreciate someone's honesty?,You can say: 'Thank you for being honest and sharing your thoughts openly.',honesty appreciation,writing
+DCM986,daily_communication,How do I tell someone their advice helped me?,You can say: 'Your advice was very helpful. I appreciate you taking the time to guide me.',advice appreciation,writing
+DCM987,daily_communication,How do I thank someone for their cooperation?,You can say: 'Thank you for your cooperation and support throughout this process.',cooperation thanks,writing
+DCM988,daily_communication,How do I acknowledge someone's contribution?,"You can say: 'Your contribution made a valuable difference, and I appreciate your effort.'",contribution acknowledgement,writing
+DCM989,daily_communication,How do I express gratitude for an opportunity?,You can say: 'Thank you for giving me this opportunity. I truly appreciate your trust.',opportunity gratitude,writing
+DCM990,daily_communication,How do I thank someone for their understanding?,You can say: 'Thank you for your understanding and patience. I appreciate it.',understanding gratitude,writing
+DCM991,daily_communication,How do I politely ask someone to be quiet?,You can say: 'Could we please keep the noise down? I'm having difficulty concentrating.',noise request,writing
+DCM992,daily_communication,How do I ask someone to lower their voice?,You can say: 'Could you please speak a little more softly?',volume request,writing
+DCM993,daily_communication,How do I ask someone to repeat their name?,"You can say: 'Sorry, could you please repeat your name?'",name clarification,writing
+DCM994,daily_communication,How do I ask someone how to pronounce their name?,You can say: 'Could you please tell me how to pronounce your name correctly?',pronunciation request,writing
+DCM995,daily_communication,How do I ask someone to spell a word?,You can say: 'Could you please spell that word for me?',spelling request,writing
+DCM996,daily_communication,How do I ask someone to speak slowly?,You can say: 'Could you please speak a little more slowly so I can follow?',slow speech request,writing
+DCM997,daily_communication,How do I tell someone I missed what they said?,"You can say: 'Sorry, I didn't catch that. Could you please repeat it?'",missed information,writing
+DCM998,daily_communication,How do I ask someone to send information in writing?,You can say: 'Could you please send those details in a message so I can refer to them later?',written information request,writing
+DCM999,daily_communication,How do I confirm that everything is understood?,You can say: 'Just confirming that everything is clear and we're aligned on the next steps.',understanding confirmation,writing
+DCM1000,daily_communication,How do I close a conversation on a positive note?,You can say: 'Thank you for the conversation. I appreciate your time and wish you a great day!',positive closing,writing
+DCM1001,daily_communication,Can you explain this in Hindi?,"हाँ, मैं इस विषय को हिंदी में समझा सकता हूँ। कृपया बताएं कि आप क्या समझना चाहते हैं।",explain hindi language,language_preference
+DCM1002,daily_communication,Can you explain this in Marathi?,"हो, मी हा विषय मराठीत समजावून सांगू शकतो. कृपया तुम्हाला काय समजून घ्यायचे आहे ते सांगा.",explain marathi language,language_preference
+DCM1003,daily_communication,Can you translate this to Hindi?,"ज़रूर, कृपया वह वाक्य या अनुच्छेद साझा करें जिसका हिंदी अनुवाद चाहिए।",translate hindi,translation_request
+DCM1004,daily_communication,Can you translate this to Marathi?,"नक्कीच, कृपया ज्या मजकुराचे मराठीत भाषांतर करायचे आहे तो शेअर करा.",translate marathi,translation_request
+DCM1005,daily_communication,How do I ask for a refund politely?,You can say: 'Could you please review my order and let me know if I am eligible for a refund?',refund request polite,writing
+DCM1006,daily_communication,How do I follow up on a pending payment?,You can write: 'Just checking in to see if the pending payment has been processed. Thank you.',payment follow up,writing
+DCM1007,daily_communication,How do I ask for a deadline extension politely?,"Explain the reason briefly, state your revised timeline, and ask if that works for the team.",deadline extension,work_communication
+DCM1008,daily_communication,How do I decline a meeting without sounding rude?,"Thank the organizer, mention your conflict briefly, and offer to review the notes or reschedule.",decline meeting polite,writing
+DCM1009,daily_communication,How do I ask for clarification on an invoice?,You can say: 'Could you please clarify the charges listed on this invoice?',invoice clarification,writing
+DCM1010,daily_communication,How do I confirm my attendance at an event?,You can write: 'Thank you for the invitation. I confirm that I will attend.',confirm attendance,writing
+DCM1011,daily_communication,How do I say I am on a break?,You can say: 'I'm taking a short break right now and will respond when I'm back.',on a break,writing
+DCM1012,daily_communication,How do I ask someone to join a call?,You can write: 'Are you available to join a quick call now?',join call request,writing
+DCM1013,daily_communication,How do I share feedback constructively?,"Start with what works well, describe the specific issue neutrally, and suggest a practical fix.",constructive feedback,communication_advice
+DCM1014,daily_communication,How do I acknowledge a receipt?,"You can say: 'Thank you, I have received the receipt and noted the details.'",acknowledge receipt,writing
+DCM1015,daily_communication,How do I ask for a status report?,You can ask: 'Could you please share a brief status report on this item?',status report request,writing
+DCM1016,daily_communication,How do I inform someone I am out of office?,"Share your absence dates, backup contact, and when you will reply to messages.",out of office,work_communication
+DCM1017,daily_communication,How do I ask for a second opinion?,You can say: 'Could I get your second opinion on this approach before we finalize it?',second opinion,writing
+DCM1018,daily_communication,How do I close a support ticket politely?,"You can say: 'Thank you for the help. Everything is resolved, so we can close this ticket.'",close support ticket,writing
+DCM1019,daily_communication,How do I ask for a callback time?,You can ask: 'What time would be most convenient for a callback?',callback time,writing
+DCM1020,daily_communication,How do I express appreciation for a quick fix?,You can say: 'Thank you for resolving this so quickly. I really appreciate it.',quick fix thanks,writing
+DCM1021,daily_communication,How do I ask someone to double-check a number?,You can say: 'Could you please double-check this figure to make sure it is accurate?',verify number,writing
+DCM1022,daily_communication,How do I tell someone I need more context?,You can say: 'Could you share a bit more context so I can give an accurate answer?',need context,writing
+DCM1023,daily_communication,How do I ask for a summary of a meeting?,You can ask: 'Could you share a quick summary of the key decisions from the meeting?',meeting summary,writing
+DCM1024,daily_communication,How do I confirm a delivery window?,You can say: 'Just confirming that the delivery window is still on schedule.',delivery confirmation,writing
+DCM1025,daily_communication,How do I politely ask for a revised quote?,You can say: 'Could you please share a revised quote reflecting the updated scope?',revised quote,writing
+DCM1001,daily_communication,How can I politely ask someone to explain their point again?,"You can say, Could you please explain that point once more? I want to make sure I understand it correctly.",repeat explanation politely,clarification_request
+DCM1002,daily_communication,What should I say when I need to postpone a conversation?,"You can say, Can we continue this conversation a little later? I need some time to finish what I am doing.",postpone conversation,communication_assistance
+DCM1003,daily_communication,How do I ask someone to share their opinion?,"You can say, I would appreciate hearing your thoughts on this. What do you think?",ask opinion,opinion_request
+DCM1004,daily_communication,How can I politely point out a missing detail?,"You can say, I think one small detail may have been missed. Could we review it together?",missing detail,feedback
+DCM1005,daily_communication,What is a good way to acknowledge someone's effort?,"You can say, Thank you for the effort you put into this. I really appreciate your contribution.",appreciate effort,appreciation
+DCM1006,daily_communication,How can I ask someone to keep me informed?,"You can say, Please keep me updated if there are any changes or new developments.",keep informed,update_request
+DCM1007,daily_communication,How should I respond when someone shares good news?,"You can congratulate them warmly and say, That is wonderful news. I am happy to hear that.",good news response,positive_response
+DCM1008,daily_communication,How do I explain that I misunderstood a message?,"You can say, I misunderstood your earlier message. Thank you for clarifying what you meant.",misunderstood message,clarification
+DCM1009,daily_communication,How can I ask someone to speak more slowly?,"You can say, Could you please speak a little more slowly? I want to follow everything correctly.",speak slowly,communication_request
+DCM1010,daily_communication,What should I say when I need to leave a discussion early?,"You can say, I am sorry, but I need to leave now. Thank you for the discussion.",leave discussion,conversation_closing
+DCM1011,daily_communication,How can I politely ask whether someone received my message?,"You can say, I wanted to check whether my previous message reached you.",message received,follow_up
+DCM1012,daily_communication,How do I tell someone that I value their suggestion?,"You can say, Thank you for sharing that suggestion. I will consider how we can apply it.",value suggestion,appreciation
+DCM1013,daily_communication,How can I ask for permission before sharing information?,"You can say, Would it be okay if I shared this information with the relevant people?",permission sharing,permission_request
+DCM1014,daily_communication,What should I say when I cannot attend an event?,"You can say, Thank you for inviting me. Unfortunately, I will not be able to attend.",cannot attend,declining_invitation
+DCM1015,daily_communication,How can I request a response by a particular date?,"You can say, Could you please share your response by [date] so I can plan the next steps?",response deadline,deadline_request
+DCM1016,daily_communication,How do I ask someone to check a document?,"You can say, Could you please review this document and let me know if anything needs correction?",document review,review_request
+DCM1017,daily_communication,How can I tell someone that I am available to help?,"You can say, Please let me know if you need any assistance. I would be happy to help.",offer help,assistance
+DCM1018,daily_communication,What should I say when I need to clarify a deadline?,"You can say, Could you confirm the expected deadline so I can organize my work accordingly?",clarify deadline,deadline_clarification
+DCM1019,daily_communication,How can I politely ask someone not to interrupt?,"You can say, Please allow me to finish my point, and then I would be happy to hear your thoughts.",avoid interruption,respectful_communication
+DCM1020,daily_communication,How do I respond when someone thanks me?,"You can say, You are welcome. I am glad I could help.",respond to thanks,polite_response
+DCM1021,daily_communication,How can I ask someone to introduce themselves?,"You can say, Could you please introduce yourself and tell us a little about your background?",self introduction,request_introduction
+DCM1022,daily_communication,How do I politely ask someone to join a discussion?,"You can say, We would appreciate your input. Would you like to join our discussion?",join discussion,invitation
+DCM1023,daily_communication,What should I say when I have a different understanding?,"You can say, I may be looking at this differently. Let me explain how I understand it.",different understanding,express_opinion
+DCM1024,daily_communication,How can I ask someone to explain an unfamiliar word?,"You can say, Could you please explain what that word means in this context?",unfamiliar word,clarification_request
+DCM1025,daily_communication,How do I politely ask for someone's availability?,"You can say, Could you let me know when you would be available for a conversation?",availability,availability_request
+DCM1026,daily_communication,How can I tell someone that I am running late?,"You can say, I am running a little late and will update you when I am closer.",running late,delay_notification
+DCM1027,daily_communication,What should I say when I receive an unexpected call?,"You can say, Hello, thanks for calling. Is this a convenient time to discuss something?",unexpected call,phone_communication
+DCM1028,daily_communication,How can I ask someone to send information in writing?,"You can say, Could you please send those details in writing so I can refer to them later?",written information,information_request
+DCM1029,daily_communication,How do I politely ask someone to lower their voice?,"You can say, Could you please speak a little more quietly? Thank you for understanding.",lower voice,polite_request
+DCM1030,daily_communication,What can I say when I want to appreciate someone's honesty?,"You can say, Thank you for being open and honest. I appreciate your transparency.",appreciate honesty,appreciation
+DCM1031,daily_communication,How can I ask whether a task is complete?,"You can say, Could you please confirm whether the task has been completed?",task completion,status_request
+DCM1032,daily_communication,How should I respond when someone asks for my help unexpectedly?,"You can say, I can try to help. Could you briefly explain what you need?",unexpected help request,assistance_response
+DCM1033,daily_communication,How do I tell someone that I need more details?,"You can say, Could you share a little more information so I can understand the situation properly?",need more details,information_request
+DCM1034,daily_communication,How can I politely ask someone to be patient?,"You can say, Thank you for your patience. I am working on getting the information you need.",patience,polite_request
+DCM1035,daily_communication,What should I say when I forget someone's name?,"You can say, I am sorry, could you remind me of your name?",forgot name,name_clarification
+DCM1036,daily_communication,How can I ask someone to repeat their instructions?,"You can say, Could you please go over those instructions again so I can follow them correctly?",repeat instructions,instruction_clarification
+DCM1037,daily_communication,How do I politely request a private conversation?,"You can say, Would you have a few minutes to discuss something privately?",private conversation,conversation_request
+DCM1038,daily_communication,What can I say when I want to change the subject?,"You can say, That is an interesting point. Could we also discuss another related topic?",change subject,conversation_management
+DCM1039,daily_communication,How can I ask someone to share their experience?,"You can say, Would you mind sharing your experience with this situation?",share experience,experience_request
+DCM1040,daily_communication,How should I respond when someone gives me a compliment?,"You can say, Thank you for your kind words. I really appreciate it.",respond compliment,positive_response
+DCM1041,daily_communication,How can I tell someone that I disagree with their conclusion?,"You can say, I understand your reasoning, but I have a slightly different conclusion based on the information available.",disagree conclusion,respectful_disagreement
+DCM1042,daily_communication,How do I ask someone to keep a conversation confidential?,"You can say, I would appreciate it if we could keep this conversation confidential.",confidential conversation,privacy_request
+DCM1043,daily_communication,What should I say when I need to correct my earlier statement?,"You can say, I would like to correct something I mentioned earlier. The accurate information is different.",correct statement,correction
+DCM1044,daily_communication,How can I ask someone to provide an example?,"You can say, Could you give me a practical example to help me understand the idea?",provide example,example_request
+DCM1045,daily_communication,How do I politely ask for a short break?,"You can say, Could we take a short break and continue afterward?",short break,break_request
+DCM1046,daily_communication,What can I say when I want to encourage someone?,"You can say, Keep going. Your effort is valuable, and you are making progress.",encourage someone,encouragement
+DCM1047,daily_communication,How can I ask someone to explain their decision?,"You can say, Would you mind explaining the main reasons behind your decision?",explain decision,reason_request
+DCM1048,daily_communication,How should I respond when someone apologizes for a mistake?,"You can say, Thank you for acknowledging it. Let's focus on how we can move forward.",respond apology,apology_response
+DCM1049,daily_communication,How can I ask someone to provide constructive suggestions?,"You can say, I would welcome any suggestions that could help improve this work.",constructive suggestions,feedback_request
+DCM1050,daily_communication,What should I say when I am unable to make a decision immediately?,"You can say, I need a little time to consider the options before making a decision.",decision delay,decision_communication
+DCM1051,daily_communication,How do I ask someone to confirm a meeting location?,"You can say, Could you confirm the location where we are scheduled to meet?",meeting location,meeting_confirmation
+DCM1052,daily_communication,How can I politely ask someone to wait for my reply?,"You can say, Please give me a little time to review this. I will respond as soon as I can.",wait for reply,response_delay
+DCM1053,daily_communication,What can I say when I want to share an alternative idea?,"You can say, May I suggest another approach that we could consider?",alternative idea,suggestion
+DCM1054,daily_communication,How do I tell someone that their message is unclear?,"You can say, I am not completely sure I understood your message. Could you clarify the main point?",unclear message,clarification_request
+DCM1055,daily_communication,How can I ask someone to speak directly about an issue?,"You can say, Could we discuss the issue directly so that we can understand it clearly?",direct discussion,issue_discussion
+DCM1056,daily_communication,What should I say when someone offers an opportunity?,"You can say, Thank you for considering me. Could you share more details about the opportunity?",opportunity offer,opportunity_response
+DCM1057,daily_communication,How can I politely ask someone to stop sending repeated messages?,"You can say, I have received your messages. Please allow me some time to review them and respond.",repeated messages,boundary_setting
+DCM1058,daily_communication,How do I ask someone whether they need anything else?,"You can say, Is there anything else I can help you with before we finish?",additional assistance,assistance_check
+DCM1059,daily_communication,What can I say when I want to recognize teamwork?,"You can say, Thank you everyone for working together and contributing to this result.",teamwork recognition,appreciation
+DCM1060,daily_communication,How can I tell someone that I have limited time?,"You can say, I have a limited amount of time right now. Could we focus on the most important points?",limited time,time_management
+DCM1061,daily_communication,How should I ask someone to review my response?,"You can say, Could you please review my response and suggest any improvements?",review response,review_request
+DCM1062,daily_communication,How can I politely ask why something changed?,"You can say, Could you help me understand what led to this change?",reason for change,clarification_request
+DCM1063,daily_communication,What should I say when I want to end a phone call politely?,"You can say, Thank you for your time. It was good speaking with you. Have a nice day.",end phone call,phone_closing
+DCM1064,daily_communication,How do I tell someone that I am not comfortable discussing a topic?,"You can say, I would prefer not to discuss that topic. I hope you understand.",uncomfortable topic,personal_boundary
+DCM1065,daily_communication,How can I request an explanation without blaming someone?,"You can say, Could you help me understand how this situation occurred?",non blaming explanation,clarification_request
+DCM1066,daily_communication,What should I say when I want to thank someone for their quick response?,"You can say, Thank you for getting back to me so quickly. I appreciate your time.",quick response thanks,appreciation
+DCM1067,daily_communication,How can I ask someone to share the latest version?,"You can say, Could you please share the most recent version of the document?",latest version,document_request
+DCM1068,daily_communication,How do I politely ask someone to clarify their expectations?,"You can say, Could you explain what you expect from me so I can meet the requirements?",clarify expectations,expectation_clarification
+DCM1069,daily_communication,What can I say when I want to congratulate a colleague?,"You can say, Congratulations on your achievement. Your hard work has paid off.",congratulate colleague,congratulation
+DCM1070,daily_communication,How can I ask someone to avoid making assumptions?,"You can say, Could we check the facts first so that we do not make incorrect assumptions?",avoid assumptions,constructive_discussion
+DCM1071,daily_communication,How do I tell someone that I need their approval?,"You can say, Could you please review this and let me know whether you approve it?",need approval,approval_request
+DCM1072,daily_communication,What should I say when I want to offer a different perspective?,"You can say, I would like to share another perspective that may help us look at this differently.",different perspective,perspective_sharing
+DCM1073,daily_communication,How can I ask someone to explain a process step by step?,"You can say, Could you walk me through the process one step at a time?",step by step explanation,process_clarification
+DCM1074,daily_communication,How do I politely remind someone about an upcoming event?,"You can say, Just a friendly reminder that the event is coming up soon.",event reminder,reminder
+DCM1075,daily_communication,What can I say when I need to acknowledge a mistake publicly?,"You can say, I acknowledge the mistake and take responsibility for my part in it.",acknowledge mistake,responsibility
+DCM1076,daily_communication,How can I ask someone to provide feedback privately?,"You can say, If possible, could you share your feedback with me privately?",private feedback,feedback_request
+DCM1077,daily_communication,How should I respond when someone cannot help me?,"You can say, I understand. Thank you for letting me know and for considering my request.",unable to help,response
+DCM1078,daily_communication,How do I ask someone to explain an abbreviation?,"You can say, Could you tell me what this abbreviation stands for?",abbreviation meaning,clarification_request
+DCM1079,daily_communication,What should I say when I want to check the progress of a discussion?,"You can say, Could we briefly review where we are and what remains to be discussed?",discussion progress,progress_check
+DCM1080,daily_communication,How can I politely request someone's attention?,"You can say, Excuse me, could I have your attention for a moment?",request attention,attention_request
+DCM1081,daily_communication,How do I tell someone that I am still learning?,"You can say, I am still learning this process, so I appreciate your guidance and patience.",learning stage,learning_communication
+DCM1082,daily_communication,What can I say when someone shares a difficult experience?,"You can say, I am sorry you had to go through that. Thank you for sharing it with me.",difficult experience,empathetic_response
+DCM1083,daily_communication,How can I ask someone to check their availability again?,"You can say, Could you please check your schedule once more and let me know what works?",check availability,availability_request
+DCM1084,daily_communication,How do I politely ask someone to provide a reference?,"You can say, Would you be comfortable sharing a reference or resource that I could consult?",reference request,resource_request
+DCM1085,daily_communication,What should I say when I want to acknowledge a helpful explanation?,"You can say, That explanation was very helpful. Thank you for making it easier to understand.",helpful explanation,appreciation
+DCM1086,daily_communication,How can I ask someone to be more specific?,"You can say, Could you provide a little more detail about the part you mentioned?",be specific,clarification_request
+DCM1087,daily_communication,How do I tell someone that I have already completed a task?,"You can say, I wanted to let you know that the task has been completed.",task completed,completion_update
+DCM1088,daily_communication,What can I say when I need to ask for an extension?,"You can say, Would it be possible to have a little more time to complete this properly?",request extension,deadline_request
+DCM1089,daily_communication,How can I ask someone to keep a discussion focused?,"You can say, Could we stay focused on the main topic so we can make progress?",focus discussion,conversation_management
+DCM1090,daily_communication,How do I respond when someone asks for an explanation I cannot provide?,"You can say, I do not have enough information to explain that accurately, but I can try to find out.",cannot explain,response_guidance
+DCM1091,daily_communication,What should I say when I want to thank a group?,"You can say, Thank you all for your time, support, and valuable contributions.",thank group,group_appreciation
+DCM1092,daily_communication,How can I politely ask someone to share their contact details?,"You can say, Would you be comfortable sharing your preferred contact details so we can stay in touch?",contact details,contact_request
+DCM1093,daily_communication,How do I explain that I need to verify some information?,"You can say, I would like to verify the details before giving you a definite answer.",verify information,verification
+DCM1094,daily_communication,What can I say when I want to invite questions?,"You can say, Please feel free to ask if anything needs further explanation.",invite questions,question_invitation
+DCM1095,daily_communication,How can I tell someone that I appreciate their patience during a delay?,"You can say, Thank you for bearing with me while I work through this delay.",patience during delay,appreciation
+DCM1096,daily_communication,How do I ask someone to explain the purpose of a meeting?,"You can say, Could you share the main purpose and expected outcome of the meeting?",meeting purpose,meeting_clarification
+DCM1097,daily_communication,What should I say when I want to suggest a short meeting?,"You can say, Would you be available for a brief meeting to discuss this?",short meeting,meeting_request
+DCM1098,daily_communication,How can I politely ask someone to avoid using technical language?,"You can say, Could you explain this in simpler terms without too much technical terminology?",simple language,plain_language_request
+DCM1099,daily_communication,How do I tell someone that I will get back to them later?,"You can say, I will review this and get back to you when I have the necessary information.",respond later,follow_up
+DCM1100,daily_communication,What can I say when I want to appreciate someone's guidance?,"You can say, Thank you for guiding me. Your advice has helped me understand the situation better.",appreciate guidance,appreciation
+DCM1101,daily_communication,How can I ask someone to explain the background of a situation?,"You can say, Could you provide some background so I can understand how this situation started?",situation background,context_request
+DCM1102,daily_communication,What should I say when I want to check whether my understanding is correct?,"You can say, Let me confirm that I have understood correctly. Is this what you meant?",check understanding,confirmation
+DCM1103,daily_communication,How do I politely ask someone to share a copy?,"You can say, Could you please send me a copy for my reference?",share a copy,document_request
+DCM1104,daily_communication,How can I explain that I need to consult someone first?,"You can say, I would like to check with the relevant person before confirming anything.",consult someone,decision_communication
+DCM1105,daily_communication,What can I say when I want to appreciate someone's time?,"You can say, Thank you for taking the time to speak with me. I appreciate it.",appreciate time,appreciation
+DCM1106,daily_communication,How do I ask someone to provide a brief overview?,"You can say, Could you give me a short overview of the main points?",brief overview,summary_request
+DCM1107,daily_communication,How can I politely say that a conversation is going off topic?,"You can say, Could we return to the main topic so we can address the original question?",off topic,conversation_management
+DCM1108,daily_communication,What should I say when I want to ask for an honest opinion?,"You can say, Please feel free to share your honest opinion. I am open to constructive feedback.",honest opinion,opinion_request
+DCM1109,daily_communication,How can I tell someone that I need to reschedule?,"You can say, Something has changed in my schedule. Could we arrange another suitable time?",reschedule,meeting_change
+DCM1110,daily_communication,How do I ask someone to explain what happens next?,"You can say, Could you walk me through the next steps so I know what to expect?",next steps,process_clarification
+DCM1111,daily_communication,What can I say when I want to acknowledge someone's concern?,"You can say, I understand why this is concerning, and I appreciate you bringing it to my attention.",acknowledge concern,empathetic_response
+DCM1112,daily_communication,How can I ask someone to share their preferred communication method?,"You can say, Which communication method works best for you?",preferred communication method,preference_request
+DCM1113,daily_communication,How do I politely ask someone to check a spelling mistake?,"You can say, Could you please check the spelling in this section?",spelling check,proofreading_request
+DCM1114,daily_communication,What should I say when I want to recognize someone's improvement?,"You can say, I have noticed your progress, and your improvement is worth appreciating.",recognize improvement,encouragement
+DCM1115,daily_communication,How can I ask someone to explain a confusing instruction?,"You can say, Could you clarify this instruction so I can carry it out correctly?",confusing instruction,instruction_clarification
+DCM1116,daily_communication,How do I tell someone that I need to leave a message for later?,"You can say, I cannot respond fully right now, but I will review your message later.",review later,response_delay
+DCM1117,daily_communication,What can I say when I want to ask for a second opinion?,"You can say, Would you be willing to share a second opinion on this matter?",second opinion,opinion_request
+DCM1118,daily_communication,How can I politely ask someone to provide an estimated completion date?,"You can say, Could you share an estimated date for completing this?",estimated completion date,deadline_request
+DCM1119,daily_communication,How do I tell someone that I am grateful for their support?,"You can say, I am grateful for your support and the time you have given me.",grateful support,appreciation
+DCM1120,daily_communication,What should I say when I want to close a discussion with clear next steps?,"You can say, Thank you for the discussion. Let us confirm the next steps and who will handle each one.",close discussion,next_steps
+DCM1121,daily_communication,How can I ask someone to explain their role in a project?,"You can say, Could you tell me a little about your responsibilities in this project?",project role,responsibility_clarification
+DCM1122,daily_communication,How do I politely ask someone to share their schedule?,"You can say, Could you share your schedule so we can find a suitable time?",share schedule,schedule_request
+DCM1123,daily_communication,What should I say when I want to appreciate someone's quick assistance?,"You can say, Thank you for helping me so quickly. Your support made a difference.",quick assistance,appreciation
+DCM1124,daily_communication,How can I ask someone to explain a technical term in simple language?,"You can say, Could you explain that technical term in everyday language?",technical term,simple_explanation
+DCM1125,daily_communication,How do I politely ask someone to share their priorities?,"You can say, Could you let me know which tasks are your highest priorities right now?",priorities,priority_clarification
+DCM1126,daily_communication,What can I say when I want to acknowledge a useful suggestion?,"You can say, That is a useful suggestion. Thank you for bringing it up.",useful suggestion,acknowledgement
+DCM1127,daily_communication,How can I tell someone that I need to check my notes?,"You can say, Let me check my notes so I can give you the correct information.",check notes,information_verification
+DCM1128,daily_communication,How should I ask someone to explain an unexpected result?,"You can say, Could you help me understand why the result was different from what we expected?",unexpected result,explanation_request
+DCM1129,daily_communication,How can I politely ask someone to speak one at a time?,"You can say, Could we please speak one at a time so everyone can be heard?",one at a time,conversation_management
+DCM1130,daily_communication,What should I say when I want to recognize a helpful contribution?,"You can say, Your contribution was helpful, and I appreciate the effort you put into it.",helpful contribution,appreciation
+DCM1131,daily_communication,How do I ask someone whether they have received an attachment?,"You can say, Could you confirm whether the attachment came through correctly?",attachment received,confirmation
+DCM1132,daily_communication,How can I explain that I need to organize my thoughts?,"You can say, Please give me a moment to organize my thoughts before I respond.",organize thoughts,response_delay
+DCM1133,daily_communication,What can I say when I want to ask someone to elaborate on a point?,"You can say, Could you expand on that point and share a little more detail?",elaborate point,clarification_request
+DCM1134,daily_communication,How can I politely ask someone to keep their response brief?,"You can say, Could you summarize the main points briefly so I can understand them quickly?",brief response,summary_request
+DCM1135,daily_communication,How should I respond when someone shares a personal achievement?,"You can say, Congratulations! It is great to hear about your achievement.",personal achievement,congratulation
+DCM1136,daily_communication,How do I ask someone to explain the reason for a request?,"You can say, Could you help me understand the reason behind this request?",reason for request,reason_request
+DCM1137,daily_communication,What should I say when I want to ask for a little flexibility?,"You can say, Would it be possible to allow some flexibility in this arrangement?",flexibility request,negotiation
+DCM1138,daily_communication,How can I tell someone that their explanation answered my question?,"You can say, Thank you. Your explanation has answered my question clearly.",question answered,acknowledgement
+DCM1139,daily_communication,How do I ask someone to share a summary after a meeting?,"You can say, Could you share a brief summary of the main points discussed in the meeting?",meeting summary,summary_request
+DCM1140,daily_communication,What can I say when I want to make sure everyone has an opportunity to speak?,"You can say, Let's make sure everyone has a chance to share their thoughts.",equal participation,group_communication
+DCM1141,daily_communication,How can I politely ask someone to explain a sudden change?,"You can say, I noticed a recent change. Could you explain what led to it?",sudden change,clarification_request
+DCM1142,daily_communication,How do I ask someone to share a useful learning resource?,"You can say, Do you know any resources that could help me learn more about this topic?",learning resource,resource_request
+DCM1143,daily_communication,What should I say when I need to decline a personal invitation?,"You can say, Thank you for inviting me. I appreciate it, but I will have to decline this time.",decline invitation,polite_refusal
+DCM1144,daily_communication,How can I tell someone that I am available for a discussion tomorrow?,"You can say, I am available tomorrow if you would like to discuss this further.",available tomorrow,availability_response
+DCM1145,daily_communication,How do I ask someone to explain an unclear statement?,"You can say, Could you clarify what you meant by that statement?",unclear statement,clarification_request
+DCM1146,daily_communication,What can I say when I want to thank someone for being understanding?,"You can say, Thank you for being understanding. I really appreciate your consideration.",understanding,appreciation
+DCM1147,daily_communication,How can I ask someone to share the main takeaway?,"You can say, What would you say is the most important takeaway from this discussion?",main takeaway,key_point_request
+DCM1148,daily_communication,How do I politely explain that I cannot promise an outcome?,"You can say, I will do my best, but I cannot guarantee the outcome at this stage.",cannot promise,outcome_clarification
+DCM1149,daily_communication,What should I say when someone asks me to clarify my earlier message?,"You can say, Certainly. What I meant was that we should review the details before proceeding.",clarify earlier message,clarification
+DCM1150,daily_communication,How can I ask someone to share their concerns before a decision?,"You can say, Please share any concerns you have before we make the final decision.",share concerns,concern_request
+DCM1151,daily_communication,How do I politely ask someone to check the meeting agenda?,"You can say, Could you please review the agenda and let me know if anything should be added?",meeting agenda,agenda_review
+DCM1152,daily_communication,What can I say when I want to acknowledge that someone is busy?,"You can say, I understand you have a busy schedule, so I appreciate you making time.",busy schedule,empathy
+DCM1153,daily_communication,How can I ask someone to provide context for a statement?,"You can say, Could you share the context behind that statement so I can understand it better?",statement context,context_request
+DCM1154,daily_communication,How should I respond when someone asks me to wait for confirmation?,"You can say, Certainly. I will wait for your confirmation before taking the next step.",wait confirmation,confirmation_response
+DCM1155,daily_communication,How can I tell someone that I have a suggestion to improve communication?,"You can say, I have an idea that might help us communicate more clearly. Would you like to hear it?",improve communication,suggestion
+DCM1156,daily_communication,How do I ask someone to explain what they need from me?,"You can say, Could you describe exactly what you need from me so I can assist properly?",what is needed,requirement_clarification
+DCM1157,daily_communication,What should I say when I want to acknowledge a correction?,"You can say, Thank you for pointing that out. I will correct the information.",acknowledge correction,correction_response
+DCM1158,daily_communication,How can I politely ask someone to send a reminder later?,"You can say, Would you mind reminding me about this closer to the due date?",send reminder,reminder_request
+DCM1159,daily_communication,How do I explain that I need to compare two options?,"You can say, I would like to compare both options before deciding which one is more suitable.",compare options,decision_communication
+DCM1160,daily_communication,What can I say when I want to thank someone for explaining a difficult topic?,"You can say, Thank you for taking the time to explain that complicated topic so clearly.",difficult topic explanation,appreciation
+DCM1161,daily_communication,How can I ask someone to share their availability for a group call?,"You can say, Please share a few time slots when you would be available for a group call.",group call availability,availability_request
+DCM1162,daily_communication,How do I politely ask someone to provide an update after checking?,"You can say, Once you have checked the details, could you please let me know what you find?",update after checking,follow_up
+DCM1163,daily_communication,What should I say when I want to explain a difference of opinion calmly?,"You can say, I respect your opinion, although I see this particular point differently.",difference of opinion,respectful_disagreement
+DCM1164,daily_communication,How can I ask someone whether a suggestion is practical?,"You can say, Do you think this suggestion would be practical in our current situation?",practical suggestion,opinion_request
+DCM1165,daily_communication,How do I politely ask someone to avoid unnecessary details?,"You can say, Could we focus on the details that are most relevant to the issue?",relevant details,conversation_management
+DCM1166,daily_communication,What can I say when I want to express that I am listening carefully?,"You can say, I am following what you are saying. Please continue.",active listening,listening_response
+DCM1167,daily_communication,How can I ask someone to explain the difference between two things?,"You can say, Could you explain the main differences between these two options?",compare differences,comparison_request
+DCM1168,daily_communication,How do I tell someone that I have not received the expected information?,"You can say, I wanted to check because I have not received the information we discussed.",missing information,follow_up
+DCM1169,daily_communication,What should I say when I want to request a written confirmation?,"You can say, Could you please confirm this in writing so I have a record of the details?",written confirmation,confirmation_request
+DCM1170,daily_communication,How can I politely ask someone to reconsider a suggestion?,"You can say, Would you be willing to reconsider this suggestion after reviewing the additional information?",reconsider suggestion,polite_request
+DCM1171,daily_communication,How do I respond when someone shares an interesting idea?,"You can say, That is an interesting idea. I would like to understand how it could work.",interesting idea,positive_response
+DCM1172,daily_communication,What can I say when I need to explain a personal preference?,"You can say, My preference is based on what works best for my current needs.",personal preference,preference_explanation
+DCM1173,daily_communication,How can I ask someone to confirm the spelling of a name?,"You can say, Could you please confirm how your name is spelled?",name spelling,name_confirmation
+DCM1174,daily_communication,How do I politely ask someone to share a suitable time range?,"You can say, Could you suggest a time range that would be convenient for you?",time range,time_request
+DCM1175,daily_communication,What should I say when I want to thank someone for correcting me?,"You can say, Thank you for correcting me. I appreciate the opportunity to learn.",correction appreciation,appreciation
+DCM1176,daily_communication,How can I ask someone to explain the purpose of a document?,"You can say, Could you explain what this document is intended to communicate?",document purpose,document_clarification
+DCM1177,daily_communication,How do I tell someone that I need a quieter place to talk?,"You can say, Would it be possible to move somewhere quieter so we can talk comfortably?",quiet place,conversation_request
+DCM1178,daily_communication,What can I say when I want to encourage open discussion?,"You can say, Everyone is welcome to share their thoughts and ask questions openly.",open discussion,group_communication
+DCM1179,daily_communication,How can I politely ask someone to explain a missed point?,"You can say, I think I may have missed one point. Could you go over it again?",missed point,clarification_request
+DCM1180,daily_communication,How do I respond when someone asks for feedback but I need more time?,"You can say, I would like to review it carefully before giving you useful feedback.",feedback needs time,feedback_response
+DCM1181,daily_communication,What should I say when I want to confirm that a message is urgent?,"You can say, Could you confirm whether this requires immediate attention?",urgent message,urgency_clarification
+DCM1182,daily_communication,How can I ask someone to explain their preferred approach?,"You can say, Could you walk me through the approach you would prefer to use?",preferred approach,approach_request
+DCM1183,daily_communication,How do I politely ask someone to share the source of information?,"You can say, Could you let me know where this information came from so I can verify it?",source of information,source_request
+DCM1184,daily_communication,What can I say when I want to recognize someone's willingness to help?,"You can say, I appreciate your willingness to help. Thank you for offering your support.",willingness to help,appreciation
+DCM1185,daily_communication,How can I ask someone to explain a confusing conversation?,"You can say, Could you help me understand the main point of that conversation?",confusing conversation,clarification_request
+DCM1186,daily_communication,How do I tell someone that I need to step away briefly?,"You can say, I need to step away for a few minutes. I will return shortly.",step away,temporary_unavailability
+DCM1187,daily_communication,What should I say when I want to ask for a recommendation?,"You can say, Based on your experience, what would you recommend in this situation?",recommendation,advice_request
+DCM1188,daily_communication,How can I politely ask someone to share their final decision?,"You can say, Could you let me know once the final decision has been made?",final decision,decision_update
+DCM1189,daily_communication,How do I explain that a message may have been sent to the wrong person?,"You can say, I think this message may have reached me by mistake. Could you please check the recipient?",wrong recipient,message_correction
+DCM1190,daily_communication,What can I say when I want to thank someone for their cooperation?,"You can say, Thank you for your cooperation. It has helped us move forward smoothly.",cooperation thanks,appreciation
+DCM1191,daily_communication,How can I ask someone to explain the intended audience?,"You can say, Could you clarify who the intended audience is for this message?",intended audience,audience_clarification
+DCM1192,daily_communication,How do I politely ask someone to speak with more confidence?,"You can say, Please feel comfortable sharing your thoughts. Your perspective is welcome.",confidence in speaking,encouragement
+DCM1193,daily_communication,What should I say when I want to acknowledge a delay in responding?,"You can say, Thank you for waiting, and I apologize for the delayed response.",delayed response,apology
+DCM1194,daily_communication,How can I ask someone to provide a clearer example?,"You can say, Could you share an example that shows exactly how this would work?",clear example,example_request
+DCM1195,daily_communication,How do I tell someone that I agree with only part of their suggestion?,"You can say, I agree with some parts of your suggestion, but I would like to discuss one aspect further.",partial agreement,opinion_response
+DCM1196,daily_communication,What can I say when I want to ask someone to verify a date?,"You can say, Could you double-check the date and confirm whether it is correct?",verify date,date_confirmation
+DCM1197,daily_communication,How can I politely request that a discussion be continued in writing?,"You can say, Would you mind continuing this discussion through messages so we can refer to the details later?",written discussion,communication_preference
+DCM1198,daily_communication,How do I ask someone whether they have any questions before finishing?,"You can say, Before we finish, is there anything you would like me to clarify?",questions before closing,question_invitation
+DCM1199,daily_communication,What should I say when I want to explain that I have changed my mind?,"You can say, After considering the situation again, I have decided to take a different approach.",changed mind,decision_update
+DCM1200,daily_communication,How can I politely ask someone to share their final comments?,"You can say, Before we close, would you like to share any final comments?",final comments,comment_request
+DCM1201,daily_communication,How do I ask someone to explain the importance of a detail?,"You can say, Could you explain why this particular detail is important?",importance of detail,explanation_request
+DCM1202,daily_communication,What can I say when I want to thank someone for listening to my concerns?,"You can say, Thank you for listening carefully and giving my concerns your attention.",listening to concerns,appreciation
+DCM1203,daily_communication,How can I ask someone to share a possible solution?,"You can say, Do you have a solution in mind that we could consider?",possible solution,solution_request
+DCM1204,daily_communication,How do I politely ask someone to avoid interrupting a presentation?,"You can say, Could we save questions until the end of the presentation unless something needs immediate clarification?",presentation interruption,presentation_etiquette
+DCM1205,daily_communication,What should I say when I want to explain that I misunderstood the timing?,"You can say, I misunderstood the timing earlier. Could you confirm the correct time?",timing misunderstanding,time_clarification
+DCM1206,daily_communication,How can I ask someone to share their thoughts after reviewing something?,"You can say, Once you have reviewed it, I would appreciate hearing your thoughts.",thoughts after review,feedback_request
+DCM1207,daily_communication,How do I politely ask someone to repeat a phone number?,"You can say, Could you please repeat the phone number so I can write it down correctly?",repeat phone number,information_confirmation
+DCM1208,daily_communication,What can I say when I want to make a conversation more welcoming?,"You can say, Please feel free to share your ideas. I would be glad to hear your perspective.",welcoming conversation,inclusive_communication
+DCM1209,daily_communication,How can I tell someone that I need to review the options with my team?,"You can say, I would like to discuss these options with my team before responding.",review with team,decision_communication
+DCM1210,daily_communication,How do I ask someone to explain a disagreement between two statements?,"You can say, These two statements seem different. Could you help me understand how they relate?",conflicting statements,clarification_request
+DCM1211,daily_communication,What should I say when I want to express appreciation for someone's initiative?,"You can say, Thank you for taking the initiative and moving this forward.",initiative appreciation,appreciation
+DCM1212,daily_communication,How can I ask someone to share the expected format?,"You can say, Could you show me the preferred format so I can prepare it correctly?",expected format,format_request
+DCM1213,daily_communication,How do I politely ask someone to clarify a pronoun or reference?,"You can say, When you mentioned that, which person or item were you referring to?",unclear reference,clarification_request
+DCM1214,daily_communication,What can I say when I want to explain that I am waiting for information?,"You can say, I am waiting for the necessary information and will update you once I receive it.",waiting for information,status_update
+DCM1215,daily_communication,How can I ask someone to share what they understood from a discussion?,"You can say, Could you share your understanding of the discussion so we can compare notes?",understanding discussion,confirmation
+DCM1216,daily_communication,How do I tell someone that I need to limit the discussion to one issue?,"You can say, Could we focus on this issue first and discuss the other points separately?",one issue focus,conversation_management
+DCM1217,daily_communication,What should I say when I want to ask for a brief introduction to a topic?,"You can say, Could you give me a quick introduction to this topic before we go into detail?",topic introduction,introduction_request
+DCM1218,daily_communication,How can I politely ask someone to clarify a possible misunderstanding between us?,"You can say, I think there may be a misunderstanding between us. Could we talk it through?",mutual misunderstanding,conflict_resolution
+DCM1219,daily_communication,How do I ask someone to explain what information is still missing?,"You can say, Could you point out which information is still needed to complete this?",missing information,information_clarification
+DCM1220,daily_communication,What can I say when I want to close a conversation on a positive note?,"You can say, Thank you for the conversation. I appreciate your time and look forward to staying in touch.",positive conversation closing,conversation_closing

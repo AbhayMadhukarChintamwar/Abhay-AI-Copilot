@@ -1,0 +1,602 @@
+id,category,question,answer,keywords,intent
+PRD251,products,How can I check product availability?,Open the product page and review its current stock status before placing an order.,product availability stock,product_availability
+PRD252,products,How can I check product availability?,The availability information is generally displayed near the product price or purchase option.,check product stock,product_availability
+PRD253,products,How can I check product availability?,Search for the product on the website and check whether it is available for purchase.,product in stock,product_availability
+PRD254,products,How can I check product availability?,Stock information can change frequently, so verify availability immediately before checkout.,latest product stock,product_availability
+PRD255,products,How can I check product availability?,If the availability status is unclear, contact customer support with the product name or SKU.,product stock support,product_availability
+PRD256,products,Why is a product showing out of stock?,The product may currently have no available inventory for online purchase.,out of stock unavailable,out_of_stock
+PRD257,products,Why is a product showing out of stock?,Demand may have exceeded the available inventory, causing the product to become temporarily unavailable.,high demand stock shortage,out_of_stock
+PRD258,products,Why is a product showing out of stock?,The seller may have temporarily disabled purchases while updating its inventory.,product inventory update,out_of_stock
+PRD259,products,Why is a product showing out of stock?,Availability may differ between product variants, warehouses and delivery locations.,variant location stock,out_of_stock
+PRD260,products,Why is a product showing out of stock?,Check again later or contact support to ask whether updated availability information is available.,restock availability inquiry,out_of_stock
+PRD261,products,How can I find a product using its name?,Enter the product name in the website search bar and review the matching results.,search product name,product_search
+PRD262,products,How can I find a product using its name?,Use the main search option and enter the most distinctive words from the product title.,find item by name,product_search
+PRD263,products,How can I find a product using its name?,If the exact name does not return results, try a shorter version or a related keyword.,product keyword search,product_search
+PRD264,products,How can I find a product using its name?,You can also browse the relevant product category to locate the item.,browse product category,product_search
+PRD265,products,How can I find a product using its name?,Check spelling and remove unnecessary symbols if the product does not appear in search results.,product search spelling,product_search
+PRD266,products,How can I search for a product using its SKU?,Enter the product SKU in the search field if the website supports SKU-based searches.,search product SKU,sku_search
+PRD267,products,How can I search for a product using its SKU?,Use the exact SKU printed in the product listing or product documentation.,find item SKU,sku_search
+PRD268,products,How can I search for a product using its SKU?,If the search does not return a result, verify that the SKU has been entered correctly.,SKU search error,sku_search
+PRD269,products,How can I search for a product using its SKU?,You can share the SKU with customer support to help identify the correct product.,SKU customer support,sku_search
+PRD270,products,How can I search for a product using its SKU?,Remove extra spaces before searching and compare the SKU with the product details.,SKU lookup,sku_search
+PRD271,products,Where can I find product specifications?,Open the product detail page and look for the specifications or technical details section.,product specifications details,product_specifications
+PRD272,products,Where can I find product specifications?,The product listing may include information about dimensions, materials, features and technical characteristics.,product technical information,product_specifications
+PRD273,products,Where can I find product specifications?,Review the description and specification sections before deciding whether the product meets your requirements.,product description specifications,product_specifications
+PRD274,products,Where can I find product specifications?,Some products include a downloadable specification sheet or manufacturer documentation.,product specification document,product_specifications
+PRD275,products,Where can I find product specifications?,Contact support if a required specification is missing from the product listing.,missing product specifications,product_specifications
+PRD276,products,How can I check the dimensions of a product?,Review the dimensions listed on the product detail page or its technical specification sheet.,product dimensions size,product_dimensions
+PRD277,products,How can I check the dimensions of a product?,Look for measurements such as length, width, height and depth in the product information.,length width height,product_dimensions
+PRD278,products,How can I check the dimensions of a product?,Check the measurement unit carefully before comparing the product with your available space.,product measurement units,product_dimensions
+PRD279,products,How can I check the dimensions of a product?,For packaged products, distinguish between item dimensions and package dimensions where both are provided.,item package dimensions,product_dimensions
+PRD280,products,How can I check the dimensions of a product?,If the measurements are not published, ask customer support for verified dimensions.,request product measurements,product_dimensions
+PRD281,products,How can I check the weight of a product?,Check the product specifications for its listed weight.,product weight details,product_weight
+PRD282,products,How can I check the weight of a product?,The product description or technical information section may display the item's weight.,item weight information,product_weight
+PRD283,products,How can I check the weight of a product?,Check whether the listed value refers to the product alone or the packaged shipment.,net gross weight,product_weight
+PRD284,products,How can I check the weight of a product?,Compare the stated weight with your handling or installation requirements before purchasing.,product weight requirements,product_weight
+PRD285,products,How can I check the weight of a product?,Contact the seller if the product weight is not available in the listing.,missing product weight,product_weight
+PRD286,products,How can I check the available product colours?,Open the product page and review the available colour options or variant selector.,product colours variants,product_color
+PRD287,products,How can I check the available product colours?,The product listing may display colour choices through images, labels or selectable options.,colour selection product,product_color
+PRD288,products,How can I check the available product colours?,Select a colour variant to see whether that particular option is available for purchase.,colour variant availability,product_color
+PRD289,products,How can I check the available product colours?,Available colours may differ depending on the product model and current inventory.,different product colours,product_color
+PRD290,products,How can I check the available product colours?,If a colour is not listed, contact support to confirm whether it is offered for that product.,colour availability inquiry,product_color
+PRD291,products,How can I select the correct product size?,Review the available size options and compare them with the product's size guide.,product size selection,size_selection
+PRD292,products,How can I select the correct product size?,Check the measurements provided in the size chart instead of relying only on general size labels.,size chart measurements,size_selection
+PRD293,products,How can I select the correct product size?,Product sizes can vary by brand and model, so review the specific listing before choosing.,brand size differences,size_selection
+PRD294,products,How can I select the correct product size?,Check the selected size again before adding the product to your cart.,choose correct size,size_selection
+PRD295,products,How can I select the correct product size?,Contact the seller if the size chart does not provide enough information to make a decision.,size selection assistance,size_selection
+PRD296,products,How can I compare two products?,Open both product pages and compare their specifications, features, prices and available options.,compare products features,product_comparison
+PRD297,products,How can I compare two products?,Review the technical details and identify which product better matches your intended use.,product feature comparison,product_comparison
+PRD298,products,How can I compare two products?,Compare product dimensions, materials, compatibility and included accessories where relevant.,compare product specifications,product_comparison
+PRD299,products,How can I compare two products?,Use the website's comparison feature if one is available for the selected products.,product comparison tool,product_comparison
+PRD300,products,How can I compare two products?,Create a short list of required features and check each product against those requirements.,product buying comparison,product_comparison
+PRD301,products,How can I check whether a product is original?,Review the seller information, product documentation and authenticity details provided with the listing.,original product authenticity,product_authenticity
+PRD302,products,How can I check whether a product is original?,Purchase through authorized selling channels and verify any available manufacturer authentication information.,authorized seller genuine product,product_authenticity
+PRD303,products,How can I check whether a product is original?,Check the packaging, serial number and manufacturer details where those verification methods are supported.,product serial number verification,product_authenticity
+PRD304,products,How can I check whether a product is original?,Ask the seller for appropriate proof of authenticity if the listing does not provide sufficient details.,authenticity proof request,product_authenticity
+PRD305,products,How can I check whether a product is original?,Contact the manufacturer or authorized service channel if you need additional product verification.,manufacturer product verification,product_authenticity
+PRD306,products,Where can I find the product warranty information?,Check the product page for the warranty section and review the applicable warranty conditions.,product warranty details,warranty_information
+PRD307,products,Where can I find the product warranty information?,Warranty details may also be included in the product manual or documentation supplied with the item.,warranty manual documents,warranty_information
+PRD308,products,Where can I find the product warranty information?,Review the seller's listing for warranty duration, coverage and any stated exclusions.,warranty coverage duration,warranty_information
+PRD309,products,Where can I find the product warranty information?,Check the manufacturer's official support resources for product-specific warranty information.,manufacturer warranty details,warranty_information
+PRD310,products,Where can I find the product warranty information?,Contact customer support with the product model or SKU if the warranty information is missing.,missing warranty information,warranty_information
+PRD311,products,How can I check whether a product includes accessories?,Review the product description and the what's-in-the-box or package-contents section.,included product accessories,product_accessories
+PRD312,products,How can I check whether a product includes accessories?,The listing may identify included cables, adapters, attachments or other components.,accessories package contents,product_accessories
+PRD313,products,How can I check whether a product includes accessories?,Check the product images and written description, but rely on the stated package contents for confirmation.,product image accessories,product_accessories
+PRD314,products,How can I check whether a product includes accessories?,Some accessories may be sold separately, so verify each item before completing your purchase.,separately sold accessories,product_accessories
+PRD315,products,How can I check whether a product includes accessories?,Ask the seller to confirm the included accessories if the product listing is unclear.,confirm included accessories,product_accessories
+PRD316,products,How can I find the user manual for a product?,Check the product page for a manual, downloads or documentation section.,product user manual,product_manual
+PRD317,products,How can I find the user manual for a product?,Search the manufacturer's official support website using the product model number.,manufacturer manual download,product_manual
+PRD318,products,How can I find the user manual for a product?,The manual may also be included as a printed document or digital file with the product.,printed digital product manual,product_manual
+PRD319,products,How can I find the user manual for a product?,Review the documentation links provided in the product description or support section.,product documentation link,product_manual
+PRD320,products,How can I find the user manual for a product?,Contact customer support with the product model if you cannot locate its manual.,request product manual,product_manual
+PRD321,products,How can I check product compatibility?,Review the compatibility information in the product specifications and manufacturer documentation.,product compatibility check,product_compatibility
+PRD322,products,How can I check product compatibility?,Compare the product's supported models, operating requirements and connection types with your existing equipment.,device model compatibility,product_compatibility
+PRD323,products,How can I check product compatibility?,Check the manufacturer's compatibility list before purchasing components or accessories.,manufacturer compatibility list,product_compatibility
+PRD324,products,How can I check product compatibility?,Confirm the required software version, hardware configuration or supported platform where applicable.,software hardware compatibility,product_compatibility
+PRD325,products,How can I check product compatibility?,Share the model numbers of your existing equipment with support to request compatibility guidance.,compatibility support request,product_compatibility
+PRD326,products,How can I check the material used in a product?,Review the materials section of the product description or technical specifications.,product material details,product_material
+PRD327,products,How can I check the material used in a product?,Look for details about the main body, surface, fabric or components in the product listing.,product construction material,product_material
+PRD328,products,How can I check the material used in a product?,Manufacturer documentation may provide more detailed material information than the short product description.,manufacturer material specifications,product_material
+PRD329,products,How can I check the material used in a product?,Check the care or maintenance instructions for additional information about the material.,material care instructions,product_material
+PRD330,products,How can I check the material used in a product?,Contact the seller if a particular material or composition detail is important to your purchase.,material confirmation request,product_material
+PRD331,products,How can I check whether a product is waterproof?,Review the product specifications for an explicit waterproof rating or protection statement.,waterproof product rating,waterproof_rating
+PRD332,products,How can I check whether a product is waterproof?,Check the manufacturer's documentation for the stated water-resistance or waterproof classification.,manufacturer water protection,waterproof_rating
+PRD333,products,How can I check whether a product is waterproof?,Do not assume that a water-resistant product is suitable for complete immersion.,water resistant versus waterproof,waterproof_rating
+PRD334,products,How can I check whether a product is waterproof?,Look for details about permitted exposure conditions and any stated usage limitations.,waterproof usage limits,waterproof_rating
+PRD335,products,How can I check whether a product is waterproof?,Contact the manufacturer if the listing does not clearly explain its water-protection capabilities.,waterproof specification inquiry,waterproof_rating
+PRD336,products,How can I check whether a product is suitable for outdoor use?,Review the product description for outdoor-use suitability and environmental protection information.,outdoor product suitability,outdoor_suitability
+PRD337,products,How can I check whether a product is suitable for outdoor use?,Check the manufacturer's instructions for permitted exposure to sunlight, moisture and temperature changes.,outdoor environmental conditions,outdoor_suitability
+PRD338,products,How can I check whether a product is suitable for outdoor use?,Look for material and construction details that describe the product's intended environment.,outdoor material specifications,outdoor_suitability
+PRD339,products,How can I check whether a product is suitable for outdoor use?,Verify whether the warranty covers the conditions in which you plan to use the product.,outdoor warranty conditions,outdoor_suitability
+PRD340,products,How can I check whether a product is suitable for outdoor use?,Ask the seller for clarification if outdoor suitability is not mentioned in the listing.,outdoor product inquiry,outdoor_suitability
+PRD341,products,How can I find products from a particular brand?,Use the website search function and enter the brand name to view matching products.,search products by brand,brand_search
+PRD342,products,How can I find products from a particular brand?,Browse the brand or manufacturer category if the website provides a dedicated brand directory.,brand product catalogue,brand_search
+PRD343,products,How can I find products from a particular brand?,Apply the brand filter in the product listing when filtering options are available.,brand filter products,brand_search
+PRD344,products,How can I find products from a particular brand?,Check the brand name shown on the product page before selecting an item.,verify product brand,brand_search
+PRD345,products,How can I find products from a particular brand?,Try alternative spellings or the manufacturer's full name if the search returns limited results.,brand name search,brand_search
+PRD346,products,How can I check whether a product has different models?,Review the product page for model numbers, variant options or related versions.,product model variants,product_models
+PRD347,products,How can I check whether a product has different models?,Compare the available model names and specifications in the product listing.,compare product models,product_models
+PRD348,products,How can I check whether a product has different models?,Use the manufacturer's catalogue to identify the differences between product versions.,manufacturer model catalogue,product_models
+PRD349,products,How can I check whether a product has different models?,Check whether the model options differ in features, dimensions, capacity or compatibility.,model feature differences,product_models
+PRD350,products,How can I check whether a product has different models?,Contact support with the product name if you need help identifying the correct model.,identify product model,product_models
+PRD351,products,How can I check the current price of a product?,Open the product detail page to view its currently displayed selling price.,current product price,product_price
+PRD352,products,How can I check the current price of a product?,Search for the product and review the price shown in its listing.,product listing price,product_price
+PRD353,products,How can I check the current price of a product?,Verify the selected variant because different product options may have different prices.,variant specific price,product_price
+PRD354,products,How can I check the current price of a product?,Review the final amount displayed at checkout before confirming the purchase.,checkout product price,product_price
+PRD355,products,How can I check the current price of a product?,Contact support if the product page displays inconsistent or unclear pricing information.,product price discrepancy,product_price
+PRD356,products,Why is the product price different from what I saw earlier?,Prices may change because of updated listings, promotions or seller adjustments.,product price changed,price_difference
+PRD357,products,Why is the product price different from what I saw earlier?,The earlier price may have applied to a different variant or product configuration.,variant price difference,price_difference
+PRD358,products,Why is the product price different from what I saw earlier?,A displayed promotion may have ended or its eligibility conditions may no longer apply.,expired product promotion,price_difference
+PRD359,products,Why is the product price different from what I saw earlier?,Different sellers may list the same or similar products at different prices.,different seller pricing,price_difference
+PRD360,products,Why is the product price different from what I saw earlier?,Check the current product listing and checkout summary to confirm the applicable price.,verify current product price,price_difference
+PRD361,products,How can I check whether a product is available for delivery to my location?,Enter your delivery postal code or location on the product page if a serviceability checker is provided.,product delivery serviceability,product_serviceability
+PRD362,products,How can I check whether a product is available for delivery to my location?,Review the delivery information displayed for the selected product and destination.,product location availability,product_serviceability
+PRD363,products,How can I check whether a product is available for delivery to my location?,Some products may have delivery restrictions based on warehouse coverage or destination rules.,product delivery restrictions,product_serviceability
+PRD364,products,How can I check whether a product is available for delivery to my location?,Try the serviceability check again with the correct postal code if the result appears incorrect.,postal code serviceability,product_serviceability
+PRD365,products,How can I check whether a product is available for delivery to my location?,Contact support with the product SKU and destination postal code for assistance.,product delivery support,product_serviceability
+PRD366,products,How can I find newly added products?,Check the website's New Arrivals or Recently Added section if available.,new arrivals products,new_products
+PRD367,products,How can I find newly added products?,Use the product category page and select a newest-first sorting option when supported.,sort newest products,new_products
+PRD368,products,How can I find newly added products?,Review the website's latest product listings to discover recently introduced items.,latest product listings,new_products
+PRD369,products,How can I find newly added products?,Browse the brand's latest collection if you are looking for newly released models.,new product collections,new_products
+PRD370,products,How can I find newly added products?,Check the website announcements or product updates section for newly listed items.,new product announcements,new_products
+PRD371,products,How can I find discounted products?,Open the sale or offers section to browse products with currently displayed discounts.,discounted products sale,discounted_products
+PRD372,products,How can I find discounted products?,Apply a discount or price filter to the product listing if the website provides one.,product discount filter,discounted_products
+PRD373,products,How can I find discounted products?,Review the original and current prices shown on individual product pages.,compare discounted prices,discounted_products
+PRD374,products,How can I find discounted products?,Browse category pages and look for product listings marked with an active promotion.,promotional product listings,discounted_products
+PRD375,products,How can I find discounted products?,Check the applicable promotion conditions before purchasing a discounted item.,discount eligibility products,discounted_products
+PRD376,products,How can I check whether a product is refurbished?,Review the product condition label and description for refurbished or renewed status.,refurbished product condition,refurbished_product
+PRD377,products,How can I check whether a product is refurbished?,Look for a separate refurbished category or condition filter in the product catalogue.,refurbished product category,refurbished_product
+PRD378,products,How can I check whether a product is refurbished?,Check the seller's description to determine whether the item is new, refurbished or pre-owned.,new refurbished used product,refurbished_product
+PRD379,products,How can I check whether a product is refurbished?,Review the warranty and inspection details provided for refurbished products.,refurbished warranty inspection,refurbished_product
+PRD380,products,How can I check whether a product is refurbished?,Contact the seller if the product condition is not clearly identified in the listing.,confirm refurbished status,refurbished_product
+PRD381,products,How can I check whether a product is suitable for children?,Review the recommended age range, safety information and manufacturer instructions.,child product age suitability,child_suitability
+PRD382,products,How can I check whether a product is suitable for children?,Check the product warnings and usage guidelines before purchasing it for a child.,child product safety warnings,child_suitability
+PRD383,products,How can I check whether a product is suitable for children?,Look for age recommendations and any required adult supervision information.,child age recommendation,child_suitability
+PRD384,products,How can I check whether a product is suitable for children?,Verify that the product meets the relevant safety standards stated by its manufacturer.,child product safety standards,child_suitability
+PRD385,products,How can I check whether a product is suitable for children?,Contact the manufacturer if you need clarification about age suitability or product safety.,child product safety inquiry,child_suitability
+PRD386,products,How can I check the expiry date of a product?,Review the expiry or best-before information printed on the product packaging where applicable.,product expiry date,product_expiry
+PRD387,products,How can I check the expiry date of a product?,Check the product details for any published shelf-life or expiry information.,product shelf life,product_expiry
+PRD388,products,How can I check the expiry date of a product?,For packaged consumables, inspect the batch and date markings when the item is received.,batch expiry information,product_expiry
+PRD389,products,How can I check the expiry date of a product?,Ask the seller for available expiry information before purchasing if it is not displayed online.,request expiry date,product_expiry
+PRD390,products,How can I check the expiry date of a product?,Do not use a product beyond its stated expiry date when the manufacturer advises against it.,expired product usage,product_expiry
+PRD391,products,How can I check the manufacturing date of a product?,Look for the manufacturing date printed on the packaging or product label.,product manufacturing date,manufacturing_date
+PRD392,products,How can I check the manufacturing date of a product?,Review the batch information or manufacturer's label for the production date.,batch production date,manufacturing_date
+PRD393,products,How can I check the manufacturing date of a product?,Some product listings include manufacturing information in their specifications or documentation.,product manufacture details,manufacturing_date
+PRD394,products,How can I check the manufacturing date of a product?,Contact the seller if the manufacturing date is important and not available in the listing.,manufacturing date inquiry,manufacturing_date
+PRD395,products,How can I check the manufacturing date of a product?,Verify the date on the physical item when it arrives and compare it with any available documentation.,verify manufacturing date,manufacturing_date
+PRD396,products,How can I check whether a product is energy efficient?,Review the product's energy rating label and technical specifications where applicable.,energy efficient product,energy_efficiency
+PRD397,products,How can I check whether a product is energy efficient?,Check the manufacturer's published energy consumption information for the product model.,product energy consumption,energy_efficiency
+PRD398,products,How can I check whether a product is energy efficient?,Compare the relevant energy ratings of similar products before making a selection.,compare energy ratings,energy_efficiency
+PRD399,products,How can I check whether a product is energy efficient?,Look for recognized energy certification information included in the product documentation.,energy certification product,energy_efficiency
+PRD400,products,How can I check whether a product is energy efficient?,Consider the stated power consumption and operating conditions when evaluating efficiency.,power consumption efficiency,energy_efficiency
+PRD401,products,How can I check whether a product supports a particular operating system?,Review the product compatibility section for supported operating systems and versions.,operating system support,operating_system_compatibility
+PRD402,products,How can I check whether a product supports a particular operating system?,Check the manufacturer's technical documentation for the supported platform list.,manufacturer OS support,operating_system_compatibility
+PRD403,products,How can I check whether a product supports a particular operating system?,Compare your device's operating system version with the product's stated requirements.,OS version requirements,operating_system_compatibility
+PRD404,products,How can I check whether a product supports a particular operating system?,Look for supported Windows, macOS, Linux, Android or iOS versions where relevant.,supported operating systems,operating_system_compatibility
+PRD405,products,How can I check whether a product supports a particular operating system?,Ask the manufacturer or seller if the listing does not identify supported operating systems.,OS compatibility assistance,operating_system_compatibility
+PRD406,products,How can I check whether a product supports Bluetooth?,Review the connectivity specifications for Bluetooth support and the stated version where available.,Bluetooth product support,bluetooth_support
+PRD407,products,How can I check whether a product supports Bluetooth?,Check the product description for Bluetooth connectivity details before purchasing.,Bluetooth connectivity details,bluetooth_support
+PRD408,products,How can I check whether a product supports Bluetooth?,The technical specification sheet may list supported wireless connection methods.,wireless connectivity specifications,bluetooth_support
+PRD409,products,How can I check whether a product supports Bluetooth?,Verify whether the product requires a particular Bluetooth version or compatible device.,Bluetooth version compatibility,bluetooth_support
+PRD410,products,How can I check whether a product supports Bluetooth?,Contact support with the product model if Bluetooth capability is not clearly mentioned.,Bluetooth model inquiry,bluetooth_support
+PRD411,products,How can I check whether a product supports Wi-Fi?,Review the product's network and connectivity specifications for Wi-Fi support.,WiFi product support,wifi_support
+PRD412,products,How can I check whether a product supports Wi-Fi?,Check the product documentation for supported wireless standards and frequency bands.,WiFi standards frequency,wifi_support
+PRD413,products,How can I check whether a product supports Wi-Fi?,Look for wireless network compatibility details in the manufacturer's technical information.,wireless network compatibility,wifi_support
+PRD414,products,How can I check whether a product supports Wi-Fi?,Verify that the product supports the network configuration you intend to use.,WiFi configuration requirements,wifi_support
+PRD415,products,How can I check whether a product supports Wi-Fi?,Ask the seller to confirm wireless connectivity if the product listing is incomplete.,WiFi support inquiry,wifi_support
+PRD416,products,How can I check the battery capacity of a product?,Review the battery specifications for capacity information, commonly stated in mAh or Wh.,battery capacity specifications,battery_capacity
+PRD417,products,How can I check the battery capacity of a product?,Open the technical details section and look for the listed battery capacity.,battery capacity details,battery_capacity
+PRD418,products,How can I check the battery capacity of a product?,Check the manufacturer's documentation for the battery specifications of the exact model.,manufacturer battery information,battery_capacity
+PRD419,products,How can I check the battery capacity of a product?,Compare battery capacity values using the same measurement unit when evaluating models.,compare battery capacity,battery_capacity
+PRD420,products,How can I check the battery capacity of a product?,Contact the seller if the battery capacity is not mentioned in the available product information.,missing battery capacity,battery_capacity
+PRD421,products,How can I check the charging time of a product?,Look for charging-time information in the product specifications or user manual.,product charging time,charging_time
+PRD422,products,How can I check the charging time of a product?,The manufacturer may publish estimated charging times under specified conditions.,manufacturer charging estimate,charging_time
+PRD423,products,How can I check the charging time of a product?,Check whether the stated time refers to a full charge or a partial charging interval.,full charge duration,charging_time
+PRD424,products,How can I check the charging time of a product?,Charging duration may vary with the adapter, cable, battery condition and usage environment.,charging time factors,charging_time
+PRD425,products,How can I check the charging time of a product?,Contact support with the exact model number if charging information is unavailable.,charging specification inquiry,charging_time
+PRD426,products,How can I check whether a product comes with a charger?,Review the package contents section to see whether a charger or power adapter is included.,included charger,charger_included
+PRD427,products,How can I check whether a product comes with a charger?,Check the product description for a clear statement about included charging accessories.,charger product description,charger_included
+PRD428,products,How can I check whether a product comes with a charger?,Some products may be sold without a charging adapter, so verify the package contents before ordering.,charger sold separately,charger_included
+PRD429,products,How can I check whether a product comes with a charger?,Look at the manufacturer's official package information for the exact product model.,manufacturer package contents,charger_included
+PRD430,products,How can I check whether a product comes with a charger?,Ask customer support to confirm the included power accessories if the listing is unclear.,charger inclusion inquiry,charger_included
+PRD431,products,How can I check the screen size of a product?,Review the display specifications for the screen size, usually measured diagonally.,screen size specifications,screen_size
+PRD432,products,How can I check the screen size of a product?,Look for the display or dimensions section on the product detail page.,product display size,screen_size
+PRD433,products,How can I check the screen size of a product?,Check the manufacturer's specification sheet for the exact display measurement.,manufacturer screen measurement,screen_size
+PRD434,products,How can I check the screen size of a product?,Compare screen sizes using the same measurement unit across the products you are considering.,compare screen sizes,screen_size
+PRD435,products,How can I check the screen size of a product?,Contact the seller with the model number if the screen measurement is missing.,screen size inquiry,screen_size
+PRD436,products,How can I check the resolution of a product display?,Review the display specifications for the stated resolution, such as pixel dimensions.,display resolution,display_resolution
+PRD437,products,How can I check the resolution of a product display?,The product's technical details may list resolution alongside screen size and display type.,display technical specifications,display_resolution
+PRD438,products,How can I check the resolution of a product display?,Check the manufacturer's documentation to confirm the resolution for the exact model.,manufacturer display resolution,display_resolution
+PRD439,products,How can I check the resolution of a product display?,Compare resolution values when evaluating display clarity across similar products.,compare display resolution,display_resolution
+PRD440,products,How can I check the resolution of a product display?,Ask support for clarification if the product listing does not specify the display resolution.,missing display resolution,display_resolution
+PRD441,products,How can I check the storage capacity of a product?,Review the product specifications for the available storage capacity.,product storage capacity,storage_capacity
+PRD442,products,How can I check the storage capacity of a product?,Check whether the listed capacity refers to internal storage or an included memory accessory.,internal external storage,storage_capacity
+PRD443,products,How can I check the storage capacity of a product?,Compare the storage options shown for different product variants before purchasing.,storage variant comparison,storage_capacity
+PRD444,products,How can I check the storage capacity of a product?,The manufacturer's model information may provide the exact storage configuration.,manufacturer storage details,storage_capacity
+PRD445,products,How can I check the storage capacity of a product?,Contact the seller if the storage specification is missing or ambiguous.,storage information request,storage_capacity
+PRD446,products,How can I check the processor of a product?,Open the technical specifications and look for the processor or chipset details.,processor product details,processor_information
+PRD447,products,How can I check the processor of a product?,Check the manufacturer's model specification for the exact processor name and generation.,processor model generation,processor_information
+PRD448,products,How can I check the processor of a product?,Compare processor information alongside memory and other system specifications.,processor system comparison,processor_information
+PRD449,products,How can I check the processor of a product?,Review the product model number because different configurations may use different processors.,processor configuration variants,processor_information
+PRD450,products,How can I check the processor of a product?,Ask the seller to confirm the processor details if they are not included in the listing.,processor specification inquiry,processor_information
+id,category,question,answer,keywords,intent
+PRD451,products,How can I check the specifications of a product?,"Open the product page and review the specifications section for available technical details.",product specifications technical details,product_specifications
+PRD452,products,How can I check the specifications of a product?,"Product specifications are generally listed below the product description on its details page.",product specifications details page,product_specifications
+PRD453,products,How can I check the specifications of a product?,"Visit the product information section to find dimensions, features, materials and other listed specifications.",product specifications dimensions features,product_specifications
+PRD454,products,How can I check the specifications of a product?,"Select the product and look for its specifications or technical information tab.",product technical information tab,product_specifications
+PRD455,products,How can I check the specifications of a product?,"Check the detailed product description for the specifications provided by the seller or manufacturer.",product description manufacturer specifications,product_specifications
+PRD456,products,How do I know if a product is compatible with my device?,"Compare the compatibility information on the product page with your device model and requirements.",product device compatibility,product_compatibility
+PRD457,products,How do I know if a product is compatible with my device?,"Review the supported device list and technical requirements before purchasing.",supported devices technical requirements,product_compatibility
+PRD458,products,How do I know if a product is compatible with my device?,"Check the manufacturer's compatibility details and confirm that your device is included.",manufacturer compatibility device model,product_compatibility
+PRD459,products,How do I know if a product is compatible with my device?,"Look for supported models, operating systems and connection requirements in the product details.",supported models operating system,product_compatibility
+PRD460,products,How do I know if a product is compatible with my device?,"If compatibility details are unclear, contact product support with your device model before ordering.",device model compatibility support,product_compatibility
+PRD461,products,Where can I find the product dimensions?,"Check the dimensions section on the product details page.",product dimensions size,product_dimensions
+PRD462,products,Where can I find the product dimensions?,"Product measurements are usually provided in the specifications or description section.",product measurements specifications,product_dimensions
+PRD463,products,Where can I find the product dimensions?,"Open the item page and review the size information listed by the seller.",product size information,product_dimensions
+PRD464,products,Where can I find the product dimensions?,"Look for length, width, height or other measurements in the product specifications.",product length width height,product_dimensions
+PRD465,products,Where can I find the product dimensions?,"Review the product information carefully to identify the listed measurements and units.",product measurements units,product_dimensions
+PRD466,products,How can I check the material used in a product?,"Review the materials or composition section in the product description.",product material composition,product_material
+PRD467,products,How can I check the material used in a product?,"The product page may list the materials used in its construction.",product construction material,product_material
+PRD468,products,How can I check the material used in a product?,"Look for material details under product specifications or features.",product material specifications,product_material
+PRD469,products,How can I check the material used in a product?,"Check the description for fabric, metal, plastic or other material information.",product fabric metal plastic,product_material
+PRD470,products,How can I check the material used in a product?,"If the material is not mentioned, contact the seller or support team for clarification.",missing material details,product_material
+PRD471,products,How can I compare two products?,"Open both product pages and compare their specifications, features and listed prices.",compare products specifications price,product_comparison
+PRD472,products,How can I compare two products?,"Review the product descriptions side by side to identify differences in features and functionality.",compare product features,functional_comparison
+PRD473,products,How can I compare two products?,"Use the available comparison option if the website provides one.",product comparison tool,product_comparison
+PRD474,products,How can I compare two products?,"Compare dimensions, materials, compatibility and other details relevant to your needs.",compare dimensions materials,product_comparison
+PRD475,products,How can I compare two products?,"Check each item's specifications and customer feedback before deciding which product to choose.",product reviews comparison,product_comparison
+PRD476,products,Are product images an exact representation of the item?,"Product images are provided to illustrate the item, but appearance may vary due to lighting or display settings.",product image appearance,product_images
+PRD477,products,Are product images an exact representation of the item?,"Review the product description and specifications alongside the images for additional details.",product images description,product_images
+PRD478,products,Are product images an exact representation of the item?,"Displayed colours and textures can look different across screens and devices.",product image colour variation,product_images
+PRD479,products,Are product images an exact representation of the item?,"Check all available product photographs to understand the item's visible features.",product photographs details,product_images
+PRD480,products,Are product images an exact representation of the item?,"Refer to the listed specifications for information that may not be clear from photographs.",product image specifications,product_images
+PRD481,products,How can I find the available colours of a product?,"Open the product page and review the available colour options.",product available colours,product_colour
+PRD482,products,How can I find the available colours of a product?,"Check the colour selector near the product images or purchase options.",product colour selector,product_colour
+PRD483,products,How can I find the available colours of a product?,"The product details page displays colour variants when they are offered.",product colour variants,product_colour
+PRD484,products,How can I find the available colours of a product?,"Select the colour option to view the variants currently listed for the item.",select product colour,product_colour
+PRD485,products,How can I find the available colours of a product?,"If a particular colour is not shown, check the listing again or contact support.",missing colour option,product_colour
+PRD486,products,How can I check whether a product comes in different sizes?,"Review the size selector on the product page for available options.",product available sizes,product_size
+PRD487,products,How can I check whether a product comes in different sizes?,"Available sizes are generally displayed near the product's purchase options.",product size options,product_size
+PRD488,products,How can I check whether a product comes in different sizes?,"Check the size chart and variant list provided on the product details page.",product size chart,product_size
+PRD489,products,How can I check whether a product comes in different sizes?,"Select the size field to see the options currently available for that item.",select product size,product_size
+PRD490,products,How can I check whether a product comes in different sizes?,"If the required size is not listed, it may not currently be offered for that product.",unavailable product size,product_size
+PRD491,products,Where can I find the product weight?,"Check the product specifications for the listed weight.",product weight specifications,product_weight
+PRD492,products,Where can I find the product weight?,"The weight may be mentioned in the technical details or product description.",product weight details,product_weight
+PRD493,products,Where can I find the product weight?,"Open the product information section and look for the weight measurement.",product weight measurement,product_weight
+PRD494,products,Where can I find the product weight?,"Review the listed net weight and packaging weight separately if both are provided.",net weight packaging weight,product_weight
+PRD495,products,Where can I find the product weight?,"Contact the seller if the product listing does not include weight information.",missing product weight,product_weight
+PRD496,products,Does the product include accessories?,"Review the package contents section to see which accessories are included.",product included accessories,product_accessories
+PRD497,products,Does the product include accessories?,"Check the product description for a list of included items and attachments.",product attachments included,product_accessories
+PRD498,products,Does the product include accessories?,"The listing may specify whether accessories are included or sold separately.",accessories sold separately,product_accessories
+PRD499,products,Does the product include accessories?,"Look for the box contents or what's included section on the product page.",box contents product,product_accessories
+PRD500,products,Does the product include accessories?,"If the package contents are unclear, ask support to confirm the included accessories.",accessory clarification,product_accessories
+PRD501,products,How can I check the warranty information for a product?,"Review the warranty section on the product page for the available details.",product warranty information,product_warranty
+PRD502,products,How can I check the warranty information for a product?,"Warranty information may be listed in the description or technical specifications.",warranty product description,product_warranty
+PRD503,products,How can I check the warranty information for a product?,"Check the manufacturer's warranty documentation linked or mentioned in the listing.",manufacturer warranty document,product_warranty
+PRD504,products,How can I check the warranty information for a product?,"Look for the warranty period, coverage conditions and exclusions in the product information.",warranty coverage conditions,product_warranty
+PRD505,products,How can I check the warranty information for a product?,"Contact the seller or support team if the listing does not explain the warranty.",warranty support clarification,product_warranty
+PRD506,products,How can I find the model number of a product?,"Check the specifications or product identification section on the item page.",product model number,product_model
+PRD507,products,How can I find the model number of a product?,"The model number may appear in the title, description or technical details.",model number product details,product_model
+PRD508,products,How can I find the model number of a product?,"Review the manufacturer's information provided in the product listing.",manufacturer model identification,product_model
+PRD509,products,How can I find the model number of a product?,"Look for a model, SKU or product code in the item information.",product sku product code,product_model
+PRD510,products,How can I find the model number of a product?,"If no model number is displayed, contact support with the product link.",missing model number,product_model
+PRD511,products,How can I check the brand of a product?,"The brand is generally displayed in the product title or details section.",product brand name,product_brand
+PRD512,products,How can I check the brand of a product?,"Open the product page and look for the brand or manufacturer field.",product manufacturer brand,product_brand
+PRD513,products,How can I check the brand of a product?,"Review the seller-provided product information for the listed brand name.",seller brand information,product_brand
+PRD514,products,How can I check the brand of a product?,"Check the packaging or manufacturer details shown in the product photographs and description.",brand packaging details,product_brand
+PRD515,products,How can I check the brand of a product?,"If the brand is not identified, request clarification before purchasing.",unknown product brand,product_brand
+PRD516,products,Can I find the country of origin of a product?,"Check the product description or specifications for country-of-origin information.",product country of origin,product_origin
+PRD517,products,Can I find the country of origin of a product?,"The origin may be mentioned in the manufacturer or product information section.",manufacturer origin details,product_origin
+PRD518,products,Can I find the country of origin of a product?,"Review the product packaging details if an origin label is shown.",product packaging origin,product_origin
+PRD519,products,Can I find the country of origin of a product?,"Look for the country-of-origin field in the item specifications.",origin specification field,product_origin
+PRD520,products,Can I find the country of origin of a product?,"Contact the seller if the country of origin is not provided in the listing.",missing country origin,product_origin
+PRD521,products,How can I check the ingredients of a product?,"Review the ingredients list in the product description or label information.",product ingredients list,product_ingredients
+PRD522,products,How can I check the ingredients of a product?,"Look for the composition or ingredients section on the product page.",product composition details,product_ingredients
+PRD523,products,How can I check the ingredients of a product?,"Check the product label images for the listed ingredients when available.",product label ingredients,product_ingredients
+PRD524,products,How can I check the ingredients of a product?,"Review the manufacturer's ingredient information before choosing the item.",manufacturer ingredient details,product_ingredients
+PRD525,products,How can I check the ingredients of a product?,"If the ingredients are not listed, ask the seller for verified product information.",missing ingredient details,product_ingredients
+PRD526,products,How do I check the care instructions for a product?,"Look for the care or maintenance instructions in the product description.",product care instructions,product_care
+PRD527,products,How do I check the care instructions for a product?,"Review the product label information and any care guidance provided by the manufacturer.",manufacturer care guidance,product_care
+PRD528,products,How do I check the care instructions for a product?,"Check whether the listing includes washing, cleaning or storage instructions.",product washing cleaning storage,product_care
+PRD529,products,How do I check the care instructions for a product?,"The care instructions may be available in the specifications or product documentation.",product care documentation,product_care
+PRD530,products,How do I check the care instructions for a product?,"Contact support if you cannot locate the recommended care instructions.",missing care instructions,product_care
+PRD531,products,How can I check whether a product is rechargeable?,"Review the power or battery details in the product specifications.",product rechargeable battery,product_power
+PRD532,products,How can I check whether a product is rechargeable?,"Look for rechargeable battery information in the product description.",rechargeable product description,product_power
+PRD533,products,How can I check whether a product is rechargeable?,"Check the manufacturer's details for charging support and battery type.",charging support battery type,product_power
+PRD534,products,How can I check whether a product is rechargeable?,"Review the included accessories to see whether a charging cable or adapter is listed.",charging cable adapter,product_power
+PRD535,products,How can I check whether a product is rechargeable?,"If the power source is unclear, confirm it with the seller before ordering.",product power source,product_power
+PRD536,products,How can I find the battery capacity of a product?,"Check the battery specifications on the product details page.",product battery capacity,product_battery
+PRD537,products,How can I find the battery capacity of a product?,"Look for the battery information in the technical specification section.",battery technical details,product_battery
+PRD538,products,How can I find the battery capacity of a product?,"The capacity may be shown in mAh or another measurement unit.",battery capacity unit,product_battery
+PRD539,products,How can I find the battery capacity of a product?,"Review the manufacturer's product documentation for battery capacity details.",manufacturer battery capacity,product_battery
+PRD540,products,How can I find the battery capacity of a product?,"Contact the seller if the listing does not state the battery capacity.",missing battery capacity,product_battery
+PRD541,products,How do I check the connectivity options of a product?,"Review the connectivity section in the product specifications.",product connectivity options,product_connectivity
+PRD542,products,How do I check the connectivity options of a product?,"Look for supported connections such as Bluetooth, Wi-Fi, USB or wired connections.",bluetooth wifi usb,product_connectivity
+PRD543,products,How do I check the connectivity options of a product?,"The product description may list supported connection types and standards.",connection types standards,product_connectivity
+PRD544,products,How do I check the connectivity options of a product?,"Check the technical details for compatible ports and wireless features.",product ports wireless features,product_connectivity
+PRD545,products,How do I check the connectivity options of a product?,"Ask support to clarify connectivity if the product page does not provide enough information.",connectivity clarification,product_connectivity
+PRD546,products,How can I check the operating system requirements?,"Review the software or system requirements listed on the product page.",product operating system requirements,product_requirements
+PRD547,products,How can I check the operating system requirements?,"Look for supported operating systems in the technical specifications.",supported operating systems,product_requirements
+PRD548,products,How can I check the operating system requirements?,"Check the manufacturer's documentation for software compatibility details.",manufacturer software compatibility,product_requirements
+PRD549,products,How can I check the operating system requirements?,"Compare the listed requirements with the operating system installed on your device.",device operating system comparison,product_requirements
+PRD550,products,How can I check the operating system requirements?,"Contact the seller if the system requirements are missing or unclear.",missing system requirements,product_requirements
+PRD551,products,How can I check the installation requirements of a product?,"Review the installation instructions and requirements in the product information.",product installation requirements,product_installation
+PRD552,products,How can I check the installation requirements of a product?,"Look for setup details, required tools and compatibility notes in the listing.",product setup tools compatibility,product_installation
+PRD553,products,How can I check the installation requirements of a product?,"Check the manufacturer's installation guide if one is provided.",manufacturer installation guide,product_installation
+PRD554,products,How can I check the installation requirements of a product?,"Review whether professional installation or additional components are mentioned.",professional installation components,product_installation
+PRD555,products,How can I check the installation requirements of a product?,"Ask support for clarification before purchasing if installation details are unavailable.",installation information support,product_installation
+PRD556,products,Does the product require additional software?,"Check the product description for software or application requirements.",product software requirement,product_software
+PRD557,products,Does the product require additional software?,"Review the setup instructions to see whether an app or program is needed.",product app setup,product_software
+PRD558,products,Does the product require additional software?,"The technical specifications may identify required software and supported versions.",required software versions,product_software
+PRD559,products,Does the product require additional software?,"Check the manufacturer's documentation for any installation or download requirements.",software download requirements,product_software
+PRD560,products,Does the product require additional software?,"Contact the seller if the software requirements are not explained on the product page.",missing software requirements,product_software
+PRD561,products,How can I check the refresh rate of a monitor?,"Review the display specifications for the listed refresh rate.",monitor refresh rate,product_display
+PRD562,products,How can I check the refresh rate of a monitor?,"Look for the refresh rate value in the monitor's technical details.",monitor technical details,product_display
+PRD563,products,How can I check the refresh rate of a monitor?,"The refresh rate is usually displayed in hertz in the product specifications.",monitor hertz specification,product_display
+PRD564,products,How can I check the refresh rate of a monitor?,"Check the manufacturer's model information for supported refresh rates.",manufacturer refresh rate,product_display
+PRD565,products,How can I check the refresh rate of a monitor?,"If multiple refresh rates are mentioned, review the conditions associated with each one.",multiple refresh rates,product_display
+PRD566,products,How do I find the resolution of a display product?,"Check the resolution listed in the display specifications.",display resolution,product_resolution
+PRD567,products,How do I find the resolution of a display product?,"Review the product details for supported pixel dimensions and resolution formats.",pixel dimensions resolution,product_resolution
+PRD568,products,How do I find the resolution of a display product?,"Look in the technical information section for the screen resolution.",screen resolution details,product_resolution
+PRD569,products,How do I find the resolution of a display product?,"The manufacturer specifications may provide the native and supported resolutions.",native supported resolution,product_resolution
+PRD570,products,How do I find the resolution of a display product?,"Contact support if the display resolution is not clearly listed.",missing display resolution,product_resolution
+PRD571,products,How can I check the storage capacity of a device?,"Review the storage specifications on the product page.",device storage capacity,product_storage
+PRD572,products,How can I check the storage capacity of a device?,"Look for the internal storage or memory details in the technical information.",internal storage memory,product_storage
+PRD573,products,How can I check the storage capacity of a device?,"Check whether the listing specifies expandable storage or a fixed capacity.",expandable fixed storage,product_storage
+PRD574,products,How can I check the storage capacity of a device?,"The product description may state the available storage in GB or TB.",storage gb tb,product_storage
+PRD575,products,How can I check the storage capacity of a device?,"Compare the listed storage capacity with your intended usage requirements.",storage usage requirements,product_storage
+PRD576,products,How do I check whether memory can be upgraded?,"Review the product specifications for memory upgrade support.",memory upgrade support,product_memory
+PRD577,products,How do I check whether memory can be upgraded?,"Look for details about upgradeable RAM or memory slots in the listing.",upgradeable ram memory slots,product_memory
+PRD578,products,How do I check whether memory can be upgraded?,"Check the manufacturer's documentation for supported memory configurations.",memory configurations manufacturer,product_memory
+PRD579,products,How do I check whether memory can be upgraded?,"Review the maximum supported memory capacity and compatibility requirements.",maximum memory capacity,product_memory
+PRD580,products,How do I check whether memory can be upgraded?,"Contact the seller if the upgrade options are not included in the product details.",missing memory upgrade details,product_memory
+PRD581,products,How can I check the fabric type of clothing?,"Review the fabric or material composition listed in the clothing description.",clothing fabric type,product_fabric
+PRD582,products,How can I check the fabric type of clothing?,"Look for the fabric composition details on the product page.",fabric composition details,product_fabric
+PRD583,products,How can I check the fabric type of clothing?,"The listing may identify cotton, polyester, wool or blended materials.",cotton polyester wool,product_fabric
+PRD584,products,How can I check the fabric type of clothing?,"Check the product label information shown in the description or images.",clothing label information,product_fabric
+PRD585,products,How can I check the fabric type of clothing?,"Ask the seller for clarification if the fabric composition is not provided.",missing fabric composition,product_fabric
+PRD586,products,How do I find the fit information for clothing?,"Review the fit description and size guide on the product page.",clothing fit size guide,product_fit
+PRD587,products,How do I find the fit information for clothing?,"Check whether the item is described as regular, slim, relaxed or oversized fit.",regular slim relaxed fit,product_fit
+PRD588,products,How do I find the fit information for clothing?,"Review the measurements and model information provided in the listing.",clothing measurements model,product_fit
+PRD589,products,How do I find the fit information for clothing?,"Use the size chart to compare garment measurements with your preferred fit.",garment measurement fit,product_fit
+PRD590,products,How do I find the fit information for clothing?,"Contact support if the fit description does not provide enough information.",clothing fit clarification,product_fit
+PRD591,products,How can I check the expiry date of a product?,"Check the expiry or best-before information printed on the product packaging.",product expiry date,product_expiry
+PRD592,products,How can I check the expiry date of a product?,"Review the product label or batch information for the date details.",product label batch date,product_expiry
+PRD593,products,How can I check the expiry date of a product?,"If the listing does not show an expiry date, ask the seller for available information.",missing expiry information,product_expiry
+PRD594,products,How can I check the expiry date of a product?,"Look for the manufacturing and expiry details on the packaging when the item is received.",manufacturing expiry packaging,product_expiry
+PRD595,products,How can I check the expiry date of a product?,"Do not rely on an assumed date; confirm the printed information on the actual item.",verify printed expiry,product_expiry
+PRD596,products,How can I check whether a product is suitable for outdoor use?,"Review the product description for outdoor-use suitability and environmental ratings.",outdoor use product,product_usage
+PRD597,products,How can I check whether a product is suitable for outdoor use?,"Look for weather resistance, material and operating condition details.",weather resistance materials,product_usage
+PRD598,products,How can I check whether a product is suitable for outdoor use?,"Check the manufacturer's recommended usage conditions before using it outdoors.",manufacturer usage conditions,product_usage
+PRD599,products,How can I check whether a product is suitable for outdoor use?,"Review any stated limitations related to moisture, sunlight or temperature.",moisture sunlight temperature,product_usage
+PRD600,products,How can I check whether a product is suitable for outdoor use?,"Contact the seller if outdoor suitability is not specified in the listing.",outdoor suitability clarification,product_usage
+PRD601,products,How do I know whether a product is waterproof?,"Check the product specifications for waterproof or water-resistance information.",product waterproof rating,product_water_resistance
+PRD602,products,How do I know whether a product is waterproof?,"Look for an IP rating or other water-resistance details in the listing.",ip rating water resistance,product_water_resistance
+PRD603,products,How do I know whether a product is waterproof?,"Review the manufacturer's instructions for the conditions under which water protection applies.",manufacturer waterproof instructions,product_water_resistance
+PRD604,products,How do I know whether a product is waterproof?,"Do not assume water protection unless it is clearly stated in the product details.",waterproof claim verification,product_water_resistance
+PRD605,products,How do I know whether a product is waterproof?,"Ask support to clarify the stated water-resistance level if the information is unclear.",water resistance clarification,product_water_resistance
+PRD606,products,How can I check the noise level of a product?,"Review the product specifications for noise or sound-level information.",product noise level,product_noise
+PRD607,products,How can I check the noise level of a product?,"Look for the decibel rating if the manufacturer provides one.",decibel rating product,product_noise
+PRD608,products,How can I check the noise level of a product?,"The technical details may mention operating noise or sound output.",operating noise sound output,product_noise
+PRD609,products,How can I check the noise level of a product?,"Check product reviews for user observations about operating noise.",product noise reviews,product_noise
+PRD610,products,How can I check the noise level of a product?,"Contact the seller if no noise information is available in the listing.",missing noise information,product_noise
+PRD611,products,How do I check the power consumption of a product?,"Review the electrical specifications for power consumption details.",product power consumption,product_energy
+PRD612,products,How do I check the power consumption of a product?,"Look for wattage and voltage information in the product specifications.",product wattage voltage,product_energy
+PRD613,products,How do I check the power consumption of a product?,"The manufacturer's documentation may provide operating power requirements.",manufacturer power requirements,product_energy
+PRD614,products,How do I check the power consumption of a product?,"Check the energy information label if one is provided for the item.",energy information label,product_energy
+PRD615,products,How do I check the power consumption of a product?,"Compare the listed power requirements with your available electrical supply.",power requirements electrical supply,product_energy
+PRD616,products,How can I check whether a product supports fast charging?,"Review the charging specifications for fast-charging support.",fast charging support,product_charging
+PRD617,products,How can I check whether a product supports fast charging?,"Look for supported charging standards and power ratings in the product details.",charging standards power rating,product_charging
+PRD618,products,How can I check whether a product supports fast charging?,"Check whether the included adapter and cable support the stated charging feature.",adapter cable fast charging,product_charging
+PRD619,products,How can I check whether a product supports fast charging?,"Review the manufacturer's documentation for supported fast-charging conditions.",manufacturer charging conditions,product_charging
+PRD620,products,How can I check whether a product supports fast charging?,"If charging compatibility is unclear, verify it with the seller before purchase.",charging compatibility,product_charging
+PRD621,products,How can I check the lens details of a camera?,"Review the camera specifications for lens type and focal-length information.",camera lens details,product_camera
+PRD622,products,How can I check the lens details of a camera?,"Look for aperture, focal length and lens compatibility in the product description.",camera aperture focal length,product_camera
+PRD623,products,How can I check the lens details of a camera?,"Check the manufacturer's technical documentation for detailed lens specifications.",camera manufacturer specifications,product_camera
+PRD624,products,How can I check the lens details of a camera?,"Review the included accessories to determine whether a lens is supplied.",camera included lens,product_camera
+PRD625,products,How can I check the lens details of a camera?,"Contact support if the camera listing does not clearly explain its lens configuration.",camera lens clarification,product_camera
+PRD626,products,How can I check whether headphones have a microphone?,"Review the audio specifications for microphone details.",headphones microphone,product_audio
+PRD627,products,How can I check whether headphones have a microphone?,"Look for built-in microphone or detachable microphone information in the listing.",built in detachable microphone,product_audio
+PRD628,products,How can I check whether headphones have a microphone?,"Check the product images and description for microphone-related features.",headphone microphone features,product_audio
+PRD629,products,How can I check whether headphones have a microphone?,"Review the supported calling and voice-control features if listed.",headphone calling voice control,product_audio
+PRD630,products,How can I check whether headphones have a microphone?,"Ask the seller if the microphone configuration is not specified.",missing microphone details,product_audio
+PRD631,products,How do I check the supported audio formats of a device?,"Review the audio specifications for supported file formats and codecs.",audio supported formats,product_audio_formats
+PRD632,products,How do I check the supported audio formats of a device?,"Look in the technical details for listed audio format compatibility.",audio format compatibility,product_audio_formats
+PRD633,products,How do I check the supported audio formats of a device?,"Check the manufacturer's documentation for the full list of supported formats.",manufacturer audio formats,product_audio_formats
+PRD634,products,How do I check the supported audio formats of a device?,"Compare your audio files with the formats listed for the device.",audio file device compatibility,product_audio_formats
+PRD635,products,How do I check the supported audio formats of a device?,"Contact support if the product page does not identify its supported formats.",missing audio format details,product_audio_formats
+PRD636,products,How can I check the maximum load capacity of a product?,"Review the load or weight capacity stated in the product specifications.",product maximum load capacity,product_capacity
+PRD637,products,How can I check the maximum load capacity of a product?,"Look for the maximum supported weight in the technical details.",maximum supported weight,product_capacity
+PRD638,products,How can I check the maximum load capacity of a product?,"Check the manufacturer's instructions for capacity limits and usage conditions.",manufacturer capacity limits,product_capacity
+PRD639,products,How can I check the maximum load capacity of a product?,"Review the safety and operating information before using the item under load.",product load safety,product_capacity
+PRD640,products,How can I check the maximum load capacity of a product?,"Ask the seller to confirm the capacity if it is not listed.",missing load capacity,product_capacity
+PRD641,products,How can I find the product barcode?,"Check the product packaging for the printed barcode.",product barcode packaging,product_barcode
+PRD642,products,How can I find the product barcode?,"The barcode may be visible in the product label or packaging images.",barcode product label,product_barcode
+PRD643,products,How can I find the product barcode?,"Look for the UPC, EAN or other product identification code if provided.",upc ean product code,product_barcode
+PRD644,products,How can I find the product barcode?,"Review the product documentation for any listed identification numbers.",product identification number,product_barcode
+PRD645,products,How can I find the product barcode?,"Contact the seller if you need a barcode that is not shown in the listing.",missing product barcode,product_barcode
+PRD646,products,How do I check whether a product is a genuine branded item?,"Review the seller information and product details for authenticity-related information.",genuine branded product,product_authenticity
+PRD647,products,How do I check whether a product is a genuine branded item?,"Check whether the listing identifies the manufacturer and official model details.",manufacturer official model,product_authenticity
+PRD648,products,How do I check whether a product is a genuine branded item?,"Look for authenticity documentation or verification details provided with the item.",product authenticity documentation,product_authenticity
+PRD649,products,How do I check whether a product is a genuine branded item?,"Review the seller's information and available product documentation before ordering.",seller product documentation,product_authenticity
+PRD650,products,How do I check whether a product is a genuine branded item?,"If authenticity information is unclear, request confirmation from the seller or support team.",product authenticity confirmation,product_authenticity
+PRD651,products,How can I check whether a product is available?,"Visit the product page and review the current stock status before ordering.",product availability stock,product_availability
+PRD652,products,What should I consider before buying a laptop?,"Compare the processor, RAM, storage, display, battery and operating system with your requirements.",laptop buying processor ram,product_buying_guide
+PRD653,products,Can I see the product from different angles?,"Check the product gallery for additional photographs and available viewing angles.",product gallery images,product_images
+PRD654,products,How do I know if a product supports Bluetooth?,"Review the connectivity specifications for Bluetooth support and version details.",bluetooth connectivity version,product_connectivity
+PRD655,products,Where can I find the product price?,"The current listed price is displayed on the product details page.",product price details,product_price
+PRD656,products,How can I check the size of a storage container?,"Review the dimensions and capacity information provided in the product specifications.",storage container dimensions,product_dimensions
+PRD657,products,Does the product come with a user manual?,"Check the package contents and documentation information on the product page.",product manual documentation,product_accessories
+PRD658,products,How do I check the warranty coverage?,"Review the warranty terms and coverage information provided with the product listing.",warranty coverage terms,product_warranty
+PRD659,products,Can I find products made from cotton?,"Use the available product filters or search terms to find items with cotton material details.",cotton material products,product_material
+PRD660,products,How can I check the camera resolution?,"Review the camera specifications for the stated image resolution.",camera image resolution,product_camera
+PRD661,products,Why is a product showing a different price?,"Check the selected variant, quantity, applicable offers and current product listing.",different product price,product_price
+PRD662,products,How do I identify the correct charger for my phone?,"Compare the phone model, charging connector and supported power requirements with the charger specifications.",phone charger compatibility,product_compatibility
+PRD663,products,Where can I find product reviews?,"Open the product page and look for the customer ratings and reviews section.",product customer reviews,product_reviews
+PRD664,products,How can I check whether shoes are available in my size?,"Select the required size on the product page to view its availability.",shoes size availability,product_size
+PRD665,products,Does the product support wireless connectivity?,"Review the connectivity section to identify supported wireless technologies.",wireless connectivity support,product_connectivity
+PRD666,products,How can I find the ingredients of a cosmetic product?,"Review the ingredient list and product label information provided in the listing.",cosmetic ingredients label,product_ingredients
+PRD667,products,Can I check the product's manufacturing date?,"Look for manufacturing information on the product packaging or available listing details.",manufacturing date packaging,product_manufacturing
+PRD668,products,How do I check whether furniture requires assembly?,"Review the assembly instructions and package details in the product description.",furniture assembly instructions,product_installation
+PRD669,products,What does refurbished mean in a product listing?,"Refurbished generally describes an item that has been inspected or restored before resale. Review the listing for its specific condition details.",refurbished product condition,product_condition
+PRD670,products,How can I check the screen size of a television?,"Review the display specifications for the screen size, usually measured diagonally.",television screen size,product_display
+PRD671,products,Can I find products with a particular colour?,"Use the colour options or product filters to identify items matching your preferred colour.",product colour filter,product_colour
+PRD672,products,How do I check the battery backup of a device?,"Review the battery-life information provided by the manufacturer and check the stated testing conditions.",device battery backup,product_battery
+PRD673,products,How can I identify the correct product model?,"Compare the model number, brand and specifications shown in the product listing.",product model identification,product_model
+PRD674,products,Does a product include installation support?,"Check the service and installation information associated with the product.",product installation support,product_installation
+PRD675,products,How do I check whether a product is suitable for children?,"Review the recommended age range, safety information and manufacturer instructions.",children product safety,product_safety
+PRD676,products,Can I compare the features of two smartphones?,"Compare their processor, camera, display, battery, memory and connectivity specifications.",smartphone feature comparison,product_comparison
+PRD677,products,Where can I find the product weight?,"Check the technical specifications for the listed product weight.",product weight information,product_weight
+PRD678,products,How can I check whether headphones have noise cancellation?,"Review the audio features to see whether active or passive noise cancellation is specified.",headphone noise cancellation,product_audio
+PRD679,products,How do I find the compatible accessories for a product?,"Check the compatibility and recommended accessories information on the product page.",compatible product accessories,product_accessories
+PRD680,products,Why is a product not appearing in search results?,"Check the spelling, try alternative keywords or browse the relevant product category.",product search missing,product_search
+PRD681,products,How can I check whether a product is waterproof?,"Review the water-resistance rating and usage limitations stated in the specifications.",waterproof product rating,product_water_resistance
+PRD682,products,Can I find a product with expandable storage?,"Check the storage specifications for memory card support or other expansion options.",expandable product storage,product_storage
+PRD683,products,How can I check the fabric composition of a shirt?,"Review the material composition section for the listed fabric percentages.",shirt fabric composition,product_fabric
+PRD684,products,Does the product have a user-friendly interface?,"Review the product description, demonstrations and customer feedback for usability information.",product interface usability,product_features
+PRD685,products,How do I check whether a keyboard has backlighting?,"Look for backlit keyboard or RGB lighting information in the product features.",keyboard backlighting rgb,product_features
+PRD686,products,Where can I find the product dimensions?,"Open the specifications section and check the listed length, width and height.",product length width height,product_dimensions
+PRD687,products,Can I check the supported operating systems?,"Review the software compatibility details to identify supported operating systems.",operating system compatibility,product_compatibility
+PRD688,products,How can I find the expiry date of a packaged item?,"Check the expiry or best-before date printed on the actual product packaging.",packaged item expiry,product_expiry
+PRD689,products,How do I know whether a product is energy efficient?,"Review the energy rating and consumption information where available.",product energy efficiency,product_energy
+PRD690,products,Can I check the product's country of origin?,"Look for country-of-origin information in the product description or manufacturer details.",product origin country,product_origin
+PRD691,products,How can I find the available product variants?,"Open the product page and review the available size, colour or model selections.",product available variants,product_variants
+PRD692,products,Does a printer support wireless printing?,"Check the printer's connectivity specifications for Wi-Fi or wireless printing support.",printer wireless printing,product_connectivity
+PRD693,products,How can I check the maximum load capacity of a chair?,"Review the manufacturer's stated load capacity and usage instructions.",chair maximum load,product_capacity
+PRD694,products,Why are product photographs different from the actual item?,"Lighting, camera settings and screen display differences can affect how product colours appear.",product photo colour difference,product_images
+PRD695,products,How can I find the model number of a refrigerator?,"Check the model information in the product specifications or manufacturer documentation.",refrigerator model number,product_model
+PRD696,products,Can I check whether a product is compatible with my existing equipment?,"Compare the product's supported connections, dimensions and technical requirements with your equipment.",equipment compatibility,product_compatibility
+PRD697,products,How do I check the charging time of a device?,"Review the charging information provided by the manufacturer, including stated test conditions.",device charging time,product_charging
+PRD698,products,Are replacement parts available for a product?,"Check the product support or accessories information for compatible replacement parts.",replacement product parts,product_parts
+PRD699,products,How can I find the product's technical specifications?,"Open the detailed product information section and review the technical specifications.",technical specifications product,product_specifications
+PRD700,products,Can I find a product with a particular screen resolution?,"Review the display specifications or use available resolution-related search filters.",screen resolution filter,product_resolution
+PRD701,products,How do I check whether a product is original?,"Review the brand, seller details and available authenticity information before purchasing.",original product verification,product_authenticity
+PRD702,products,What should I check before buying a washing machine?,"Compare capacity, dimensions, wash programmes, energy information and installation requirements.",washing machine buying guide,product_buying_guide
+PRD703,products,How can I check whether a mobile phone supports 5G?,"Review the network connectivity specifications and supported 5G bands.",mobile 5g network,product_connectivity
+PRD704,products,Can I find the product's care instructions?,"Check the care and maintenance section in the product description or manufacturer documentation.",product maintenance care,product_care
+PRD705,products,How can I check the material of a kitchen utensil?,"Review the product material details to identify the listed construction materials.",kitchen utensil material,product_material
+PRD706,products,Where can I check whether a product is in stock?,"The availability or stock status is generally displayed on the product page.",product stock status,product_availability
+PRD707,products,How can I identify a product's manufacturer?,"Check the manufacturer or brand field in the product information.",product manufacturer,product_brand
+PRD708,products,Can I check whether a smartwatch supports GPS?,"Review the connectivity and location features listed in the smartwatch specifications.",smartwatch gps support,product_features
+PRD709,products,How do I know whether a product needs batteries?,"Check the power requirements and package contents in the product details.",product battery requirement,product_power
+PRD710,products,How can I check the capacity of a water bottle?,"Review the volume or capacity measurement provided in the product specifications.",water bottle capacity,product_capacity
+PRD711,products,Why does the product page show unavailable?,"The selected variant may be out of stock or temporarily unavailable. Check other available variants.",product unavailable variant,product_availability
+PRD712,products,How can I find the compatible laptop RAM?,"Compare the laptop's supported memory type, capacity, speed and form factor with the RAM specifications.",laptop ram compatibility,product_compatibility
+PRD713,products,Does a product come with a carrying case?,"Review the included-items section to see whether a carrying case is part of the package.",carrying case included,product_accessories
+PRD714,products,How can I check the product's warranty period?,"Review the warranty information for the stated duration and applicable conditions.",product warranty period,product_warranty
+PRD715,products,Can I find products suitable for office use?,"Search the relevant category and review product descriptions for office-use features.",office use products,product_search
+PRD716,products,How do I check the refresh rate of a gaming monitor?,"Review the monitor's display specifications for the supported refresh rate in hertz.",gaming monitor refresh rate,product_display
+PRD717,products,How can I check the maximum temperature supported by a product?,"Review the operating temperature range in the manufacturer's technical documentation.",maximum operating temperature,product_specifications
+PRD718,products,Can I check the product's noise level?,"Look for the operating noise or decibel rating in the specifications when provided.",product noise decibel,product_noise
+PRD719,products,How do I know if a product supports fast charging?,"Check the charging standards and supported power ratings in the product details.",fast charging standards,product_charging
+PRD720,products,Where can I find the package contents?,"Review the box contents or included items section on the product page.",product box contents,product_accessories
+PRD721,products,How can I check the thickness of a mattress?,"Review the mattress dimensions and thickness measurement in the product specifications.",mattress thickness,product_dimensions
+PRD722,products,Does the product support voice commands?,"Check the listed smart features and voice assistant compatibility information.",product voice commands,product_features
+PRD723,products,How can I find products from a particular brand?,"Search using the brand name or apply the brand filter if available.",brand product search,product_search
+PRD724,products,How can I check whether a product is suitable for outdoor use?,"Review the outdoor-use recommendations and weather-resistance details in the listing.",outdoor product suitability,product_usage
+PRD725,products,Can I check the number of ports on a laptop?,"Review the connectivity specifications for the number and types of available ports.",laptop ports connectivity,product_connectivity
+PRD726,products,How do I know if a product is lightweight?,"Check the listed product weight and compare it with your portability requirements.",lightweight product weight,product_weight
+PRD727,products,How can I find the compatible phone case for my device?,"Match the case's supported phone model with the exact model of your device.",phone case compatibility,product_compatibility
+PRD728,products,Does a product have a removable battery?,"Review the battery specifications and manufacturer instructions for battery removal support.",removable product battery,product_battery
+PRD729,products,How can I check the size chart for clothing?,"Open the clothing product page and look for its size guide or measurement chart.",clothing size chart,product_size
+PRD730,products,Can I check the product's installation method?,"Review the installation guide and setup requirements provided in the product information.",product installation method,product_installation
+PRD731,products,How do I check the storage capacity of a tablet?,"Review the tablet specifications for internal storage and any expansion support.",tablet storage capacity,product_storage
+PRD732,products,What should I consider when choosing a computer mouse?,"Compare sensor type, connectivity, button layout, size and compatibility with your device.",computer mouse buying guide,product_buying_guide
+PRD733,products,How can I check whether a product is scratch-resistant?,"Look for scratch-resistance claims and supporting specifications in the product details.",scratch resistant product,product_features
+PRD734,products,Can I find the product's barcode number?,"Check the product label or packaging for its barcode or identification number.",product barcode number,product_barcode
+PRD735,products,How do I check the lens compatibility of a camera?,"Compare the camera mount type with the lens compatibility information.",camera lens mount compatibility,product_camera
+PRD736,products,Why is my selected product variant unavailable?,"The selected size, colour or model may not currently be available. Check other variants.",selected product variant unavailable,product_availability
+PRD737,products,How can I check the product's power consumption?,"Review the electrical specifications for wattage and power requirements.",product electrical wattage,product_energy
+PRD738,products,Does a product include a charging cable?,"Check the package contents and included accessories section for cable information.",charging cable included,product_accessories
+PRD739,products,How do I check the product's supported audio formats?,"Review the audio specifications or manufacturer's documentation for supported formats.",supported audio formats,product_audio_formats
+PRD740,products,Can I check whether a product is suitable for travel?,"Review its dimensions, weight, portability features and usage requirements.",travel suitable product,product_usage
+PRD741,products,How can I find the material used in a backpack?,"Review the material and construction details in the backpack description.",backpack material,product_material
+PRD742,products,How do I check whether a television supports HDR?,"Look for HDR format support in the television's display specifications.",television hdr support,product_display
+PRD743,products,Can I find products with a particular capacity?,"Use the product filters or compare capacity details in individual listings.",product capacity search,product_search
+PRD744,products,How can I check the supported network bands of a phone?,"Review the network specifications for supported frequency bands and standards.",phone network bands,product_connectivity
+PRD745,products,Does the product come with a warranty card?,"Check the package contents and warranty documentation information in the listing.",warranty card included,product_warranty
+PRD746,products,How do I check whether a product is washable?,"Review the cleaning and care instructions provided by the manufacturer.",product washable care,product_care
+PRD747,products,How can I find the dimensions of a suitcase?,"Check the product specifications for external measurements and listed capacity.",suitcase dimensions,product_dimensions
+PRD748,products,Can I check whether a product has a touchscreen?,"Review the product features and display specifications for touchscreen support.",touchscreen product,product_display
+PRD749,products,How do I check the supported memory card type?,"Review the storage specifications for compatible memory card formats and capacities.",memory card compatibility,product_storage
+PRD750,products,How can I check the product's weight capacity?,"Look for the maximum supported load in the technical specifications.",product weight capacity,product_capacity
+PRD751,products,Can I find products with adjustable settings?,"Review the product features for adjustable modes, controls or configurations.",adjustable product features,product_features
+PRD752,products,How do I check the operating voltage of a device?,"Review the electrical specifications for the stated input voltage range.",device operating voltage,product_power
+PRD753,products,Does a product support automatic shut-off?,"Check the listed safety and operating features for automatic shut-off support.",automatic shut off product,product_safety
+PRD754,products,How can I find a product's serial number?,"Check the product label, packaging or manufacturer documentation for serial-number information.",product serial number,product_model
+PRD755,products,How do I know whether a product is suitable for beginners?,"Review the difficulty level, instructions and intended user information in the product description.",beginner friendly product,product_usage
+PRD756,products,Can I check the water resistance of a smartwatch?,"Review the water-resistance rating and manufacturer usage limitations.",smartwatch water resistance,product_water_resistance
+PRD757,products,How can I check whether a product has a digital display?,"Look through the product features and specifications for display information.",digital display product,product_features
+PRD758,products,What should I compare when buying a refrigerator?,"Compare storage capacity, dimensions, energy rating, cooling features and installation requirements.",refrigerator buying comparison,product_comparison
+PRD759,products,How can I check the compatible accessories for a camera?,"Review the camera model's supported accessories and compatibility information.",camera compatible accessories,product_accessories
+PRD760,products,Can I check the product's maximum supported resolution?,"Review the technical specifications for maximum supported output or display resolution.",maximum supported resolution,product_resolution
+PRD761,products,How do I check whether a product is foldable?,"Look for foldable design information in the product description and images.",foldable product design,product_features
+PRD762,products,How can I find the available sizes of a bedsheet?,"Review the size options and measurements listed on the bedsheet product page.",bedsheet available sizes,product_size
+PRD763,products,Does the product include a remote control?,"Check the package contents and feature description for remote-control information.",remote control included,product_accessories
+PRD764,products,How can I check the product's operating temperature?,"Review the operating conditions and temperature range in the technical specifications.",product operating temperature,product_specifications
+PRD765,products,How do I check the number of compartments in a bag?,"Review the product photographs and description for compartment details.",bag compartments,product_features
+PRD766,products,Can I find the product's official user guide?,"Check the product documentation or manufacturer support information for an available user guide.",official product user guide,product_documentation
+PRD767,products,How can I check the material of a water bottle?,"Review the material composition in the product specifications.",water bottle material,product_material
+PRD768,products,Does a product support multiple devices?,"Check the compatibility information for the number and types of supported devices.",multiple device support,product_compatibility
+PRD769,products,How do I check whether a product has an adjustable height?,"Review the product features and dimensions for height-adjustment information.",adjustable height product,product_features
+PRD770,products,Can I find the product's manufacturing details?,"Review the manufacturer information and available product documentation.",product manufacturing details,product_manufacturing
+PRD771,products,How can I check whether a speaker has a built-in battery?,"Review the power specifications for built-in battery information.",speaker built in battery,product_battery
+PRD772,products,How do I identify the correct size of a bicycle?,"Compare the frame size and recommended rider measurements with the size guide.",bicycle frame size,product_size
+PRD773,products,Can I check whether a product is compatible with USB-C?,"Review the connection specifications for USB-C support and any stated limitations.",usb c compatibility,product_connectivity
+PRD774,products,How can I find the product's maintenance requirements?,"Review the care and maintenance instructions provided in the product documentation.",product maintenance requirements,product_care
+PRD775,products,Does the product have a child safety lock?,"Check the safety features section for child-lock or similar protection details.",child safety lock,product_safety
+PRD776,products,How do I check whether a product supports dual SIM?,"Review the mobile network specifications for SIM configuration details.",dual sim support,product_connectivity
+PRD777,products,Can I find the dimensions of a dining table?,"Check the length, width and height measurements in the product specifications.",dining table dimensions,product_dimensions
+PRD778,products,How do I check whether a product is compatible with smart home systems?,"Review the supported platforms, connectivity standards and smart-home compatibility information.",smart home compatibility,product_compatibility
+PRD779,products,How can I check whether a product has an LED indicator?,"Review the listed design and operating features for LED indicator information.",product led indicator,product_features
+PRD780,products,Can I find the product's included software?,"Check the package contents and software information in the product description.",included product software,product_software
+PRD781,products,How do I check the available RAM options of a laptop?,"Review the memory configurations and available variants on the product page.",laptop ram options,product_memory
+PRD782,products,Can I check whether a product supports voice recording?,"Review the microphone and recording features listed in the specifications.",voice recording support,product_audio
+PRD783,products,How can I find the colour of a product accurately?,"Check the product's selected colour option and review all available images.",accurate product colour,product_colour
+PRD784,products,Does the product have a removable cover?,"Review the construction and maintenance details to identify removable components.",removable product cover,product_features
+PRD785,products,How do I check the maximum operating speed of a device?,"Review the performance specifications for the stated maximum operating speed.",maximum device speed,product_specifications
+PRD786,products,Can I find products with a particular screen size?,"Search by screen size or use available display-related product filters.",screen size product search,product_search
+PRD787,products,How can I check whether a product is corrosion-resistant?,"Review the material specifications and corrosion-resistance information provided by the manufacturer.",corrosion resistant product,product_material
+PRD788,products,Does the product come with a protective case?,"Review the included accessories and package contents for case information.",protective case included,product_accessories
+PRD789,products,How do I check the supported charging connector?,"Review the charging and port specifications to identify the connector type.",charging connector type,product_charging
+PRD790,products,Can I check the product's storage temperature requirements?,"Review the manufacturer's storage and handling instructions for temperature information.",product storage temperature,product_care
+PRD791,products,How can I check the product's compatibility with Windows?,"Review the software and operating system compatibility information for supported Windows versions.",windows compatibility,product_compatibility
+PRD792,products,Does a product support memory expansion?,"Check the specifications for expandable memory options and supported limits.",product memory expansion,product_memory
+PRD793,products,How do I check the capacity of a power bank?,"Review the battery capacity stated in the power bank's product specifications.",power bank capacity,product_battery
+PRD794,products,Can I find products with adjustable brightness?,"Look for brightness-control options in the product's features and specifications.",adjustable brightness,product_features
+PRD795,products,How can I check whether a product includes a stand?,"Review the package contents and product images for stand information.",product stand included,product_accessories
+PRD796,products,Does the product support multiple languages?,"Review the language settings and supported-language information in the product details.",product multiple languages,product_features
+PRD797,products,How can I check the compatibility of a gaming controller?,"Compare the controller's supported platforms and connection requirements with your gaming device.",gaming controller compatibility,product_compatibility
+PRD798,products,Can I check the product's maximum brightness?,"Review the display or lighting specifications for the maximum brightness value.",maximum product brightness,product_display
+PRD799,products,How do I check whether a product is dishwasher-safe?,"Review the manufacturer's cleaning instructions and dishwasher-safety information.",dishwasher safe product,product_care
+PRD800,products,Where can I find the product's warranty exclusions?,"Review the warranty terms for conditions, exclusions and limitations.",product warranty exclusions,product_warranty
+PRD801,products,How can I check the product's connectivity range?,"Review the wireless specifications for the stated operating range and test conditions.",product connectivity range,product_connectivity
+PRD802,products,Can I find a product with a specific processor?,"Search using the processor model or review the processor details in individual product listings.",specific processor search,product_search
+PRD803,products,How do I check whether a product has a detachable cable?,"Review the product design and included accessories information for cable details.",detachable product cable,product_features
+PRD804,products,Does the product include mounting hardware?,"Check the package contents and installation information for mounting components.",mounting hardware included,product_accessories
+PRD805,products,How can I check the product's colour options before ordering?,"Review the colour selector and available variants on the product details page.",colour options ordering,product_colour
+PRD806,products,Can I check whether a product is suitable for professional use?,"Review the product's intended applications, specifications and performance information.",professional use product,product_usage
+PRD807,products,How do I check the material of a phone screen protector?,"Review the material details and product description for the screen protector.",phone screen protector material,product_material
+PRD808,products,Can I find the product's supported file formats?,"Check the software or technical specifications for supported file formats.",supported product file formats,product_software
+PRD809,products,How do I check the size of a product package?,"Review the package dimensions separately from the product dimensions if both are provided.",product package dimensions,product_dimensions
+PRD810,products,Does the product have an automatic cleaning feature?,"Review the product features and operating instructions for automatic cleaning support.",automatic cleaning feature,product_features
+PRD811,products,How can I check whether a product is suitable for sensitive skin?,"Review the ingredients and material information, and consult the manufacturer's guidance where appropriate.",sensitive skin product,product_ingredients
+PRD812,products,Can I check the maximum supported weight of a shelf?,"Review the manufacturer's stated load capacity and installation instructions.",shelf maximum weight,product_capacity
+PRD813,products,How do I find the compatible ink cartridge for a printer?,"Match the printer model with the cartridge compatibility information.",printer ink cartridge compatibility,product_compatibility
+PRD814,products,Does the product support automatic updates?,"Review the software and device-management features for automatic update support.",automatic product updates,product_software
+PRD815,products,How can I check whether a product is suitable for wall mounting?,"Review the mounting specifications and installation instructions.",wall mounting product,product_installation
+PRD816,products,Can I check the number of speakers in a television?,"Review the audio specifications for speaker configuration details.",television speaker count,product_audio
+PRD817,products,How do I check the available sizes of a product?,"Review the size selector and listed measurements on the product page.",available product sizes,product_size
+PRD818,products,Does the product have a sleep timer?,"Check the operating features or user manual for sleep-timer functionality.",product sleep timer,product_features
+PRD819,products,How can I find the product's supported Bluetooth version?,"Review the connectivity specifications for the Bluetooth version.",supported bluetooth version,product_connectivity
+PRD820,products,Can I check whether a product is suitable for indoor use?,"Review the recommended usage conditions and product specifications.",indoor product use,product_usage
+PRD821,products,How do I check the product's maximum supported memory?,"Review the technical specifications for the maximum memory capacity.",maximum supported memory,product_memory
+PRD822,products,Does the product come with a power adapter?,"Check the package contents to confirm whether a power adapter is included.",power adapter included,product_accessories
+PRD823,products,How can I check whether a product has anti-glare protection?,"Review the display specifications for anti-glare or matte-screen features.",anti glare display,product_display
+PRD824,products,Can I find products with a particular warranty duration?,"Review warranty information in the product listings and compare the stated coverage periods.",warranty duration search,product_warranty
+PRD825,products,How do I check whether a product supports touch gestures?,"Review the input and control features for supported touch gestures.",touch gesture support,product_features
+PRD826,products,Does a product have a built-in speaker?,"Check the audio specifications and product feature description.",built in product speaker,product_audio
+PRD827,products,How can I check the maximum cable length supported?,"Review the connection specifications and manufacturer guidance for supported cable lengths.",maximum cable length,product_connectivity
+PRD828,products,Can I find the recommended age group for a toy?,"Review the recommended age range and safety information in the product listing.",toy recommended age,product_safety
+PRD829,products,How do I check whether a product has a timer function?,"Look for timer-related features in the product description or user manual.",product timer function,product_features
+PRD830,products,Does the product support external storage?,"Review the connectivity and storage specifications for external storage support.",external storage support,product_storage
+PRD831,products,How can I check the product's cleaning method?,"Review the care instructions for the recommended cleaning method.",product cleaning method,product_care
+PRD832,products,Can I find the dimensions of a computer desk?,"Review the desk's length, width and height measurements in the listing.",computer desk dimensions,product_dimensions
+PRD833,products,How do I check whether a product supports a memory card?,"Review the specifications for supported memory card types and capacities.",memory card support,product_storage
+PRD834,products,Does the product include a remote battery?,"Review the package contents to see whether remote batteries are included.",remote battery included,product_accessories
+PRD835,products,How can I check the product's supported voltage range?,"Review the electrical input specifications and manufacturer documentation.",supported voltage range,product_power
+PRD836,products,Can I check whether a product has an adjustable strap?,"Review the product images and design description for adjustable strap details.",adjustable product strap,product_features
+PRD837,products,How do I find the product's official model code?,"Check the model or identification code in the technical specifications.",official product model code,product_model
+PRD838,products,Does the product support automatic brightness adjustment?,"Review the display features for ambient-light sensing or automatic brightness support.",automatic brightness adjustment,product_display
+PRD839,products,How can I check whether a product is heat-resistant?,"Review the manufacturer's material and operating-temperature specifications.",heat resistant product,product_material
+PRD840,products,Can I check the available product designs?,"Browse the product variants and images to view the designs currently listed.",available product designs,product_variants
+PRD841,products,How do I check whether a product supports multiple charging methods?,"Review the charging specifications for wired, wireless or other supported methods.",multiple charging methods,product_charging
+PRD842,products,Does the product include a carrying handle?,"Review the product photographs and design specifications for handle information.",product carrying handle,product_features
+PRD843,products,How can I find the compatible replacement battery?,"Compare the product model and battery specifications with the replacement battery details.",replacement battery compatibility,product_compatibility
+PRD844,products,Can I check the product's operating system version?,"Review the software specifications or manufacturer documentation for the stated operating system version.",product operating system version,product_software
+PRD845,products,How do I check whether a product has a safety certification?,"Review the certification and compliance information provided in the product documentation.",product safety certification,product_safety
+PRD846,products,Does the product have a detachable filter?,"Check the product description and maintenance instructions for removable filter information.",detachable product filter,product_care
+PRD847,products,How can I check the available product packaging options?,"Review the product listing for information about available packaging or presentation options.",product packaging options,product_variants
+PRD848,products,Can I find the product's maximum supported operating distance?,"Review the technical specifications for the stated operating distance and conditions.",maximum operating distance,product_specifications
+PRD849,products,How do I check whether a product has a built-in microphone?,"Review the audio and hardware specifications for microphone information.",built in microphone,product_audio
+PRD850,products,Where can I find additional information about a product?,"Review the complete product description, specifications, images and manufacturer documentation for further details.",additional product information,product_information

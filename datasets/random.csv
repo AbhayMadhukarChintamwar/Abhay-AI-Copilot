@@ -1,0 +1,601 @@
+id,category,question,answer,keywords,intent
+RND001,accounts,How can I update my profile name?,Open your account profile settings and edit the name field if the option is available.,profile name update,profile_update
+RND002,products,How do I compare two products?,Review their specifications features prices and descriptions before selecting one.,compare products,product_comparison
+RND003,payments,Why is my payment pending?,The payment provider may still be processing the transaction. Check its status before retrying.,payment pending, payment_status
+RND004,shipping,Can I change my delivery address?,Check your order details to see whether address editing is available before dispatch.,change delivery address,address_change
+RND005,orders,Where can I find my order number?,Check your order confirmation message or order history for the reference number.,order number,order_reference
+RND006,returns,Can I return an item without its original packaging?,Review the applicable return conditions or contact support to confirm packaging requirements.,return packaging,return_conditions
+RND007,offers,Why is my coupon not working?,Check the coupon spelling validity conditions and eligible products before applying it again.,coupon not working,coupon_troubleshooting
+RND008,technical,Why does the website load slowly?,Check your internet connection and try refreshing the page or using another browser.,slow website,website_troubleshooting
+RND009,policies,How can I find the terms and conditions?,Visit the official website and open the Terms and Conditions section.,terms conditions,terms_policy
+RND010,complaints,How can I report a damaged parcel?,Contact customer support with your order reference and clear photographs of the parcel.,damaged parcel,damage_complaint
+RND011,accounts,Can I use my account on another device?,Sign in using your registered credentials on the other device and complete any requested verification.,multiple devices,account_login
+RND012,products,How do I check product dimensions?,Open the product description and look for the dimensions or size specifications.,product dimensions,product_specifications
+RND013,payments,What should I do if money is deducted twice?,Check both transaction references and contact your payment provider or support for investigation.,duplicate debit,duplicate_payment
+RND014,shipping,How can I track a shipment?,Open your order history and select the tracking option if shipment details are available.,shipment tracking,shipment_tracking
+RND015,orders,Can I cancel an order after placing it?,Open the order details and check whether cancellation is still available.,cancel order,order_cancellation
+RND016,returns,What should I do if the return option is missing?,Check the applicable return conditions and contact support with your order details.,return option missing,return_support
+RND017,offers,Can I use two coupons together?,Review the promotion terms to check whether multiple discounts can be combined.,multiple coupons,coupon_combination
+RND018,technical,Why am I unable to upload a file?,Check the file format size and internet connection against the upload requirements.,file upload error,file_upload
+RND019,policies,Where can I read the cancellation policy?,Open the official website policy section and review the published cancellation terms.,cancellation policy,cancellation_policy
+RND020,complaints,How do I complain about poor service?,Submit your experience through the official support channel with relevant order information.,poor service,service_complaint
+RND021,accounts,How do I change my registered email?,Visit account settings and follow the available email update and verification steps.,change email,email_update
+RND022,products,Is the product suitable for beginners?,Review the product description and usage instructions to determine whether it matches your experience level.,beginner product,product_suitability
+RND023,payments,Can I pay using a different payment method?,Return to the available payment options and select a supported method at checkout.,payment method,payment_options
+RND024,shipping,Why is my shipment delayed?,Delivery may be affected by carrier operations weather or address verification. Check the latest tracking update.,shipment delayed,delivery_delay
+RND025,orders,How can I download an invoice?,Open the relevant order and check whether an invoice download option is provided.,download invoice,invoice_download
+RND026,returns,Can I exchange a product instead of returning it?,Check the product's available exchange options and applicable conditions.,product exchange,exchange_request
+RND027,offers,Where can I find available discounts?,Check the promotions section product pages and checkout offers for current discounts.,available discounts,discount_discovery
+RND028,technical,Why does the login page keep refreshing?,Clear browser cookies and cache and retry using a supported browser.,login page refreshing,login_troubleshooting
+RND029,policies,How is customer information handled?,Review the published privacy policy for details about data collection and usage.,customer information,privacy_policy
+RND030,complaints,How can I follow up on a complaint?,Use your complaint reference when contacting the support team for an update.,complaint followup,complaint_status
+RND031,accounts,How can I change my phone number?,Open your account settings and follow the available phone number verification process.,phone number update,phone_update
+RND032,products,Why is a product description incomplete?,Product information may vary by listing. Contact support if essential details are missing.,incomplete description,product_information
+RND033,payments,Where can I find my transaction ID?,Check the payment confirmation or transaction history provided by your payment provider.,transaction id,transaction_reference
+RND034,shipping,What does shipment in transit mean?,It generally means the carrier is transporting the parcel between delivery locations.,in transit,shipment_status
+RND035,orders,Can I order multiple products together?,Add the required products to your cart and review their availability before checkout.,multiple products,multiple_item_order
+RND036,returns,What information is needed for a return request?,Keep your order reference product details and a description of the return reason available.,return information,return_request
+RND037,offers,Why did my discount disappear at checkout?,Recheck the promotion conditions and confirm that the selected items remain eligible.,discount disappeared,discount_issue
+RND038,technical,Why am I receiving an error message?,Read the displayed error and retry the operation after checking your connection and browser.,error message,error_troubleshooting
+RND039,policies,Can I access policies without signing in?,Check the official website because publicly published policy pages may be accessible without an account.,policy access,policy_access
+RND040,complaints,What should I do if support has not replied?,Review your previous support reference and send a follow-up through the official contact channel.,no support response,complaint_escalation
+RND041,accounts,How do I enable two-factor authentication?,Open your account security settings and follow the available setup instructions.,two factor authentication,account_security
+RND042,products,How can I identify the correct model?,Compare the model number and specifications shown in the product listing.,product model,model_identification
+RND043,payments,Why was my card payment declined?,Check your card status available balance and bank restrictions before contacting your bank.,card declined,card_payment_failure
+RND044,shipping,What does out for delivery mean?,It usually indicates that the parcel has been assigned for the final delivery process.,out for delivery,delivery_status
+RND045,orders,How do I check whether my order was confirmed?,Review your order history and confirmation notification for the latest order status.,order confirmed,order_confirmation
+RND046,returns,Can I return an incorrect item?,Review the return process and provide the order reference and details of the item received.,incorrect item,wrong_item_return
+RND047,offers,How do I check whether an offer is valid?,Review the offer terms and confirm its validity and eligibility conditions.,offer validity,offer_validation
+RND048,technical,Why is the search bar not responding?,Refresh the page and try entering a shorter search phrase in a supported browser.,search bar error,search_troubleshooting
+RND049,policies,How can I check the warranty policy?,Review the product warranty information and applicable official policy documentation.,warranty policy,warranty_information
+RND050,complaints,How do I report a missing item?,Provide the order reference and a description of the missing item to customer support.,missing item,missing_item_complaint
+RND051,accounts,What if I cannot access my registered email?,Use the available account recovery process or contact support for identity verification guidance.,email inaccessible,account_recovery
+RND052,products,Can I see customer reviews before buying?,Check the product page for available customer ratings and written reviews.,customer reviews,product_reviews
+RND053,payments,How do I verify whether a refund was credited?,Review your original payment account or transaction statement for the refund entry.,refund credit,refund_verification
+RND054,shipping,Why does tracking show no updates?,Tracking information may take time to refresh. Check again later or contact the carrier.,tracking no updates,tracking_issue
+RND055,orders,Can I change the quantity after ordering?,Check whether order editing is available in your order details before processing begins.,change order quantity,order_modification
+RND056,returns,What if the returned product is not collected?,Check the pickup status and contact the return service provider or support team.,return pickup missing,return_pickup
+RND057,offers,Does a coupon apply to every product?,Coupon eligibility depends on the conditions listed with the promotion.,coupon eligibility,offer_eligibility
+RND058,technical,Why does the payment page freeze?,Refresh the page after checking your connection and verify the transaction status before retrying.,payment page freeze,checkout_troubleshooting
+RND059,policies,How do I report a privacy concern?,Use the official privacy contact channel and describe your concern clearly.,privacy concern,privacy_complaint
+RND060,complaints,Can I attach evidence to a complaint?,Use the available attachment option to submit relevant screenshots photographs or documents.,complaint evidence,complaint_attachment
+RND061,accounts,How can I sign out from all devices?,Check your account security settings for an option to end active sessions.,sign out devices,session_management
+RND062,products,What does refurbished mean?,Refurbished generally describes a previously used or returned product that has undergone inspection or restoration.,refurbished product,product_condition
+RND063,payments,What happens if checkout times out?,Check whether the transaction was completed before attempting another payment.,checkout timeout,checkout_payment
+RND064,shipping,Can I collect my parcel from the carrier office?,Contact the carrier to check whether collection at its facility is supported.,carrier collection,delivery_collection
+RND065,orders,Why is my order showing processing?,The seller or fulfilment team may still be preparing the order for dispatch.,order processing,order_status
+RND066,returns,How do I check my return request status?,Open your return request details or use the reference provided when submitting it.,return status,return_tracking
+RND067,offers,Can I share a promotional code?,Check the promotion terms to see whether the code is transferable or restricted to an account.,share coupon,coupon_sharing
+RND068,technical,Why can I not open product images?,Refresh the listing and check your network connection or browser settings.,product images not opening,image_loading
+RND069,policies,Where can I find the shipping terms?,Check the official shipping policy page for delivery and fulfilment information.,shipping terms,shipping_policy
+RND070,complaints,What if the delivered parcel is empty?,Keep the packaging and contact support with the order details and available evidence.,empty parcel,empty_package_complaint
+RND071,accounts,How can I update my profile picture?,Open your profile settings and use the image update option if available.,profile picture,profile_photo_update
+RND072,products,How do I know whether a product is compatible?,Compare its compatibility information with the specifications of your existing device or equipment.,product compatibility,compatibility_check
+RND073,payments,Why is my wallet balance not updating?,Refresh the wallet page and review the latest transaction history for changes.,wallet balance,wallet_status
+RND074,shipping,What if the delivery address is incomplete?,Check whether the carrier or order system allows address correction and provide missing details.,incomplete address,address_correction
+RND075,orders,How do I reorder a previous purchase?,Open your order history and check for a reorder or add-to-cart option.,repeat purchase,reorder
+RND076,returns,Can I return a product with missing accessories?,Check the applicable return conditions and contact support before submitting the request.,missing accessories,return_accessories
+RND077,offers,Why does the offer show a different discount?,Review the promotion details and the final discount calculation displayed at checkout.,discount mismatch,discount_calculation
+RND078,technical,Why am I unable to download a document?,Check browser download permissions and verify that the document link is available.,download failure,document_download
+RND079,policies,How do I find the refund terms?,Read the official refund policy for the applicable conditions and process.,refund terms,refund_policy
+RND080,complaints,How can I escalate an unresolved issue?,Contact the official escalation channel and include the previous complaint reference.,unresolved issue,complaint_escalation
+RND081,accounts,Why is my account temporarily locked?,Multiple unsuccessful login attempts or security checks may restrict access. Follow the recovery instructions.,account locked,account_lock
+RND082,products,Can I check the material used in a product?,Review the materials section of the product description or contact the seller for clarification.,product material,material_information
+RND083,payments,Can I retry a failed payment?,First verify that no successful debit occurred, then retry using an available payment option.,retry payment,payment_retry
+RND084,shipping,What if the courier cannot find my address?,Provide clearer directions or additional location details through the available delivery support channel.,courier cannot find address,delivery_address_issue
+RND085,orders,Why is my order split into multiple shipments?,Some products may be fulfilled from different locations or processed separately.,split shipment,multiple_shipments
+RND086,returns,What should I do if my return is rejected?,Review the stated reason and contact support if you need clarification about the decision.,return rejected,return_rejection
+RND087,offers,Where do I enter a promo code?,Enter the code in the promotion field during checkout and review the applied discount.,promo code field,promo_code_application
+RND088,technical,Why is the website displaying a blank screen?,Try refreshing the page clearing browser cache and opening the website in another browser.,blank screen,website_error
+RND089,policies,Can policy terms change over time?,Refer to the latest version published on the official website for current policy information.,policy updates,policy_changes
+RND090,complaints,How do I report rude behaviour by a delivery person?,Contact customer support with the delivery details and a factual description of the incident.,delivery behaviour,delivery_complaint
+RND091,accounts,How do I change my account password?,Use the security or password settings and complete any required verification.,change password,password_change
+RND092,products,How do I find products by brand?,Use the brand filter or search for the brand name in the product catalogue.,brand search,product_brand_search
+RND093,payments,Why is my refund amount different?,Review the transaction details and applicable refund conditions to understand the calculation.,refund amount mismatch,refund_amount_query
+RND094,shipping,What should I do if tracking says delivered but I received nothing?,Check with household members or the delivery location and contact support with the tracking reference.,marked delivered not received,delivery_dispute
+RND095,orders,Can I download my order history?,Check account order history for available download or export options.,order history download,order_history
+RND096,returns,How do I package an item for return?,Follow the packaging instructions provided during the return process and include the required components.,return packaging instructions,return_packaging
+RND097,offers,Can I use a discount after placing an order?,Check whether the order can be modified and whether the promotion terms allow later application.,post order discount,discount_after_order
+RND098,technical,Why is the website not accepting my location?,Check location permissions and enter the address manually if that option is available.,location not accepted,location_troubleshooting
+RND099,policies,How can I check the data retention policy?,Review the official privacy documentation for information about data retention.,data retention,data_retention_policy
+RND100,complaints,How can I report a repeated delivery problem?,Provide the affected order references and explain the recurring issue through customer support.,repeated delivery problem,delivery_issue_complaint
+RND101,accounts,Can I change my username?,Check profile settings for an editable username field and follow any displayed restrictions.,change username,username_update
+RND102,products,Why is a product unavailable?,The item may be out of stock or temporarily unavailable in your selected location.,product unavailable,product_availability
+RND103,payments,What if my bank app shows payment successful but the order is missing?,Keep the bank transaction reference and check the order history before contacting support.,bank payment successful order missing,payment_order_mismatch
+RND104,shipping,Can I request delivery instructions?,Use the available delivery notes field or contact the carrier to ask about delivery instructions.,delivery instructions,delivery_preferences
+RND105,orders,How do I find cancelled orders?,Check the cancelled or previous orders section in your account history.,cancelled orders,cancelled_order_history
+RND106,returns,What if I received the wrong size?,Review the return or exchange options and provide the ordered and received size details.,wrong size,wrong_size_return
+RND107,offers,Why is my cashback not visible?,Check the offer terms and transaction status to understand when cashback information may appear.,cashback missing,cashback_status
+RND108,technical,Why am I unable to select a payment option?,Refresh checkout and check whether the selected product or location supports that payment method.,payment option unavailable,payment_method_troubleshooting
+RND109,policies,Where can I find the account deletion rules?,Review the account and privacy policy information published on the official website.,account deletion rules,account_deletion_policy
+RND110,complaints,What should I include in a product quality complaint?,Describe the observed issue and provide the product and order references with supporting evidence.,product quality complaint,quality_complaint
+RND111,accounts,How do I verify my email address?,Open the verification message and follow the instructions provided in it.,verify email,email_verification
+RND112,products,Can I save products for later?,Use the wishlist or saved items feature if it is available on the product page.,save products,wishlist
+RND113,payments,How can I check payment history?,Open the payment or transaction history section of your account if available.,payment history,transaction_history
+RND114,shipping,What happens when delivery is attempted unsuccessfully?,Check the tracking details for the next carrier action or available redelivery instructions.,failed delivery attempt,delivery_attempt
+RND115,orders,How do I confirm the items in my order?,Open the order details and compare the listed products quantities and variants.,confirm order items,order_details
+RND116,returns,What if I lost my return reference number?,Review your account return history or contact support using the original order reference.,lost return reference,return_reference
+RND117,offers,How can I find offers for a particular category?,Browse the relevant category and review any promotions displayed on eligible products.,category offers,category_discount
+RND118,technical,Why is the cart not updating?,Refresh the cart and check whether the product is still available in the selected variant.,cart not updating,cart_troubleshooting
+RND119,policies,Where can I find accessibility information?,Check the official website for its accessibility statement or support information.,accessibility information,accessibility_policy
+RND120,complaints,How do I report a payment-related complaint?,Provide the transaction reference amount and a description of the payment issue to support.,payment complaint,payment_complaint
+RND121,accounts,How can I delete my account?,Review account settings for a deletion option and read the consequences before proceeding.,delete account,account_deletion
+RND122,products,How can I check product weight?,Look for the weight information in the specifications or product description.,product weight,product_specifications
+RND123,payments,Why is my payment receipt missing?,Check your registered email and transaction history for the payment confirmation.,payment receipt missing,receipt_recovery
+RND124,shipping,Can I receive a delivery notification?,Check your account notification preferences and the carrier's available tracking alerts.,delivery notification,delivery_notification
+RND125,orders,What if I placed an order with the wrong variant?,Check whether editing or cancellation is available and contact support if necessary.,wrong variant,order_variant_error
+RND126,returns,How do I report a defective product?,Submit a return or support request with the order reference and a description of the defect.,defective product,defective_item
+RND127,offers,Does the displayed price include the discount?,Review the price breakdown at checkout to identify the applied promotional amount.,discounted price,discounted_price_check
+RND128,technical,Why does the website keep logging me out?,Check browser cookie settings and ensure that your browser allows the required session data.,automatic logout,session_troubleshooting
+RND129,policies,How do I check the replacement policy?,Read the official replacement terms for eligibility and request instructions.,replacement policy,replacement_policy
+RND130,complaints,What if the same issue happens again after resolution?,Reopen the issue through support and include the previous complaint reference and new details.,repeat complaint,repeat_issue
+RND131,accounts,Can I change my date of birth?,Check profile settings or contact support if the field is not editable.,date of birth update,profile_information
+RND132,products,How do I identify a product's colour?,Review the selected variant name and product images before ordering.,product colour,colour_selection
+RND133,payments,What if a payment is stuck on processing?,Check the transaction status with your payment provider and avoid repeated payment attempts.,payment processing stuck,payment_processing
+RND134,shipping,Why is my parcel being returned to the sender?,Check the tracking explanation and contact the carrier or support for clarification.,return to sender,shipment_return
+RND135,orders,Can I view the date an order was placed?,Open your order details to view the recorded purchase date.,order date,order_date
+RND136,returns,Can I request a return pickup at another address?,Check whether the return process supports a different pickup address and update it if permitted.,return pickup address,pickup_address_change
+RND137,offers,How do I know whether a product qualifies for an offer?,Check the offer description and eligibility information on the product or checkout page.,eligible product,offer_eligibility
+RND138,technical,Why is the contact form not submitting?,Check required fields and internet connectivity and try submitting the form again.,contact form error,contact_form
+RND139,policies,How can I find information about restricted products?,Review the relevant product and policy information available on the official website.,restricted products,product_restrictions
+RND140,complaints,How can I report an incorrect invoice?,Provide the order reference and explain which invoice details appear incorrect.,incorrect invoice,invoice_complaint
+RND141,accounts,What if I receive an unknown login alert?,Review your recent account activity and change your password if the activity is unfamiliar.,unknown login alert,security_alert
+RND142,products,How can I check whether a product is original?,Review seller information product details and any authenticity information provided in the listing.,product authenticity,authenticity_check
+RND143,payments,Can I use a payment method not listed at checkout?,Only payment options displayed as supported at checkout can be selected for that transaction.,unsupported payment method,payment_method_availability
+RND144,shipping,How do I contact the delivery carrier?,Use the carrier information or tracking link provided in your shipment details.,contact delivery carrier,carrier_contact
+RND145,orders,Why is my order not appearing in order history?,Confirm that you are signed into the correct account and check your order confirmation.,order missing,order_history_issue
+RND146,returns,What if the returned item is damaged during pickup?,Document the condition and contact support with the return reference and available evidence.,return pickup damage,return_damage
+RND147,offers,Can I apply a coupon to a sale item?,Check the coupon terms to confirm whether sale items are excluded or eligible.,coupon on sale item,sale_coupon
+RND148,technical,Why does the product filter return no results?,Remove some filters or broaden your search criteria to check for matching products.,product filter no results,filter_troubleshooting
+RND149,policies,How can I check the delivery liability terms?,Read the official shipping and delivery policy for relevant responsibilities and conditions.,delivery liability,delivery_terms
+RND150,complaints,How do I complain about a missing refund?,Provide the refund request and original transaction references so support can review the status.,refund complaint,refund_complaint
+RND151,accounts,How do I change notification preferences?,Open account settings and adjust the available email or message notification options.,notification preferences,notification_settings
+RND152,products,What should I check before buying electronics?,Review compatibility technical specifications included accessories and product conditions.,electronics buying checklist,electronics_product_check
+RND153,payments,Why does my payment show an unknown status?,Check your payment provider's transaction history and contact support if the status remains unclear.,unknown payment status,payment_status_check
+RND154,shipping,Can I request that the courier call before delivery?,Check whether delivery preferences or carrier instructions support a call before arrival.,courier call request,delivery_preference
+RND155,orders,How do I check whether an order was cancelled?,Open the relevant order and review its current status and any cancellation message.,order cancellation check,cancellation_status
+RND156,returns,Can I return a product purchased with a coupon?,Review the return conditions and refund calculation applicable to promotional purchases.,coupon purchase return,discounted_order_return
+RND157,offers,What should I do if a promotion expires while shopping?,Review the promotion validity and checkout display before completing your purchase.,expired promotion,offer_expiry
+RND158,technical,Why is the website not displaying the correct language?,Check the language selector and browser translation settings.,wrong website language,language_settings
+RND159,policies,How can I read the cookie policy?,Open the cookie policy link on the official website to review its details.,cookie policy,cookie_policy
+RND160,complaints,How do I report misleading product information?,Share the product listing reference and explain which details appear inaccurate.,misleading product details,misleading_listing
+RND161,accounts,How do I recover access after losing my phone?,Use another available verification method or contact support for account recovery guidance.,lost phone account recovery,account_recovery
+RND162,products,Can I see what accessories are included?,Check the product listing and packaging contents section for included accessories.,included accessories,accessory_information
+RND163,payments,How do I update my billing information?,Open the available payment or billing settings and edit the information where permitted.,billing information,billing_update
+RND164,shipping,What if the courier requests an additional address detail?,Provide the required delivery information through the verified carrier communication channel.,additional address details,address_verification
+RND165,orders,How do I check the seller of my order?,Open the order or product details and look for the seller information.,order seller,seller_information
+RND166,returns,What happens after my return is approved?,Follow the instructions shown in the return confirmation and monitor the return status.,approved return,return_approval
+RND167,offers,Why is a promotional banner not opening?,Refresh the page and try accessing the promotion through the relevant offers section.,offer banner not opening,promotion_link_error
+RND168,technical,Why am I unable to select a product variant?,Check whether the variant is available and reload the product listing.,variant selection error,variant_troubleshooting
+RND169,policies,Where can I find information about payment security?,Review the official payment and privacy documentation for security-related information.,payment security,payment_security_policy
+RND170,complaints,How can I report a damaged product received in a good parcel?,Provide the order reference and photographs showing the product condition to support.,product damage complaint,product_damage
+RND171,accounts,How can I link another sign-in method?,Check account security settings for supported options to connect another login method.,link sign in method,login_method_linking
+RND172,products,How can I search by product code?,Enter the product code into the website search field if code-based search is supported.,product code search,product_code_lookup
+RND173,payments,What if I paid using the wrong account?,Contact your payment provider and support with the transaction reference and relevant details.,wrong payment account,payment_account_issue
+RND174,shipping,Why is the estimated delivery date changing?,Carrier updates and fulfilment conditions can change the estimated delivery information.,delivery date changing,delivery_estimate
+RND175,orders,Can I view an order placed last month?,Use your account order history and search or filter for the relevant purchase period.,old order history,order_history_lookup
+RND176,returns,How do I correct a mistake in my return request?,Check whether editing is available or contact support with the return reference and correction.,return request correction,return_request_update
+RND177,offers,How can I check the terms of a free delivery offer?,Open the promotion details and review any minimum purchase or product eligibility conditions.,free delivery terms,free_shipping_offer
+RND178,technical,Why are buttons not responding on the website?,Refresh the page and try disabling conflicting browser extensions or using another browser.,buttons not responding,interface_troubleshooting
+RND179,policies,How do I find the seller's return conditions?,Review the product listing and official return policy for applicable seller conditions.,seller return conditions,seller_return_policy
+RND180,complaints,How can I report a website pricing error?,Share the product link and screenshots showing the displayed price and the issue.,pricing error,price_complaint
+RND181,accounts,Can I deactivate my account temporarily?,Check account settings or contact support to understand available account deactivation options.,temporary account deactivation,account_deactivation
+RND182,products,Why does the product image look different from the description?,Compare the selected variant and listing details and contact support if the information conflicts.,image description mismatch,product_listing_issue
+RND183,payments,How can I identify an unfamiliar transaction?,Review the transaction details with your payment provider and report any unrecognized activity.,unfamiliar transaction,unauthorized_payment
+RND184,shipping,Can I request delivery on a specific day?,Check the delivery scheduling options provided during checkout or by the carrier.,specific delivery day,scheduled_delivery
+RND185,orders,What if I ordered the same product twice by mistake?,Review both orders and check whether cancellation or modification is still available.,duplicate order,duplicate_order_issue
+RND186,returns,Why does my return status remain unchanged?,The return system may be awaiting an update. Check the pickup or inspection details and contact support if needed.,return status unchanged,return_status_delay
+RND187,offers,How do I find seasonal promotions?,Review the website promotions area and available category campaigns.,seasonal promotions,seasonal_offers
+RND188,technical,Why is my browser showing a security warning?,Check that you are using the official website and a supported updated browser.,browser security warning,browser_security
+RND189,policies,Where can I find information about service availability?,Review the official service information and location-related terms published by the provider.,service availability,service_policy
+RND190,complaints,What should I do if a complaint was closed without explanation?,Contact support with the complaint reference and request clarification of the closure reason.,complaint closed,complaint_closure
+RND191,accounts,How can I check my account registration date?,Review your account information or the earliest available registration confirmation message.,account registration date,registration_history
+RND192,products,How can I find similar products?,Use related product suggestions or search with matching specifications and features.,similar products,product_recommendation
+RND193,payments,What if the payment amount is incorrect?,Compare the checkout total with the transaction record and report any difference to support.,incorrect payment amount,payment_amount_issue
+RND194,shipping,What should I do if my parcel arrives at the wrong location?,Keep the tracking details and contact the carrier and support to report the delivery issue.,wrong delivery location,misdelivery
+RND195,orders,How do I check the status of an old order?,Search your account history using the order reference or purchase details.,old order status,order_status_lookup
+RND196,returns,Can I request help before returning a product?,Contact customer support with the product and order details to clarify the available options.,return assistance,return_support
+RND197,offers,Why is the offer not visible on my account?,Check whether the promotion is limited by account eligibility location or other conditions.,offer not visible,offer_visibility
+RND198,technical,How do I report a broken website feature?,Describe the feature issue and include screenshots or error messages when contacting technical support.,broken feature,feature_bug_report
+RND199,policies,How can I find the official support contact details?,Use the Contact Us section on the official company website.,support contact details,contact_information
+RND200,complaints,How can I provide feedback after my issue is resolved?,Use the available feedback channel and describe your experience with the support process.,resolved issue feedback,service_feedback
+RND201,accounts,How do I check my account details?,Open your profile section to review the personal information currently associated with your account.,account details,account_information
+RND202,products,Can I search products by price?,Use the price filter to narrow the catalogue according to your preferred budget.,search by price,price_filter
+RND203,payments,What should I do if my UPI payment fails?,Check your UPI application and transaction history before attempting another payment.,UPI payment failed,upi_failure
+RND204,shipping,Can I track my package without an account?,Check the tracking link or shipment reference provided in your dispatch notification.,track without account,guest_tracking
+RND205,orders,How can I check my order total?,Open the order summary to review the item prices and displayed charges.,order total,order_amount
+RND206,returns,Can I return a product if I changed my mind?,Review the applicable return conditions to confirm whether change-of-mind returns are accepted.,change of mind return,return_eligibility
+RND207,offers,How do I find bank offers?,Review the payment offers section and check the conditions associated with each bank promotion.,bank offers,bank_promotion
+RND208,technical,Why does the website show a connection error?,Check your internet connection and try accessing the website again.,connection error,internet_troubleshooting
+RND209,policies,Where can I find the exchange conditions?,Review the official exchange policy for product eligibility and instructions.,exchange conditions,exchange_policy
+RND210,complaints,How can I report an incorrect delivery status?,Share the tracking reference and explain the discrepancy to customer support.,incorrect delivery status,delivery_status_complaint
+RND211,accounts,Can I update my communication preferences?,Visit notification settings and adjust the available communication options.,communication preferences,communication_settings
+RND212,products,How do I find the latest products?,Browse the new arrivals section or sort the catalogue by recently added products.,latest products,new_arrivals
+RND213,payments,Why is my card being rejected online?,Check whether online transactions are enabled and whether your card supports the payment.,card rejected,card_payment_issue
+RND214,shipping,What does shipment information received mean?,It usually means shipment details have been registered before the carrier updates the parcel movement.,shipment information received,shipment_registration
+RND215,orders,How do I check the seller's name?,Open the product or order details and look for the seller information.,seller name,order_seller
+RND216,returns,What should I do if I selected the wrong return reason?,Check whether the request can be edited or contact support with the correct information.,wrong return reason,return_reason_update
+RND217,offers,Can I get a discount on bulk purchases?,Check the available bulk purchase promotions or contact the seller for applicable information.,bulk purchase discount,bulk_discount
+RND218,technical,Why is my screen layout appearing incorrectly?,Try resetting browser zoom and opening the page in a supported browser.,incorrect screen layout,display_troubleshooting
+RND219,policies,How do I check the product authenticity policy?,Review the official product and seller guidelines for available authenticity information.,authenticity policy,authenticity_policy
+RND220,complaints,How can I report an incorrect product listing?,Send the listing reference and describe the information that needs correction.,incorrect listing,listing_complaint
+RND221,accounts,What should I do if my verification code expires?,Request a fresh code and complete the verification process using the latest code received.,expired verification code,otp_expired
+RND222,products,How do I check the product's power requirements?,Review the technical specifications and compatibility details provided in the listing.,power requirements,technical_specifications
+RND223,payments,Can I pay through net banking?,Select net banking at checkout if it appears among the supported payment methods.,net banking,payment_options
+RND224,shipping,Why does my tracking link show an error?,Verify the tracking reference and try opening the link again after some time.,tracking link error,tracking_link_issue
+RND225,orders,Can I add a product to an existing order?,Check whether order modification is supported or place a separate order if required.,add product to order,order_addition
+RND226,returns,What if the return package contains the wrong product?,Contact support immediately and provide the return reference and package details.,wrong return package,return_package_error
+RND227,offers,How can I check the minimum purchase amount for an offer?,Open the promotion terms and review the minimum order value requirement.,minimum purchase amount,offer_minimum_value
+RND228,technical,Why is my browser unable to open the checkout page?,Clear browser cache and try accessing checkout in a different supported browser.,checkout page error,checkout_access
+RND229,policies,Where can I read the delivery damage policy?,Review the official delivery and damaged-item policy information.,delivery damage policy,delivery_damage_policy
+RND230,complaints,How do I report an issue with a customer support agent?,Provide the interaction details and explain your concern through the official complaint channel.,support agent complaint,agent_complaint
+RND231,accounts,How can I change my account language?,Check the account preferences or website language selector for available languages.,account language,language_update
+RND232,products,Can I view product installation instructions?,Check the product documentation or instructions included with the listing.,installation instructions,product_installation
+RND233,payments,What if my payment was made from another person's account?,Provide the transaction information to support and follow the payment provider's verification requirements.,third party payment,third_party_payment
+RND234,shipping,Can I update delivery instructions after dispatch?,Check whether the carrier provides an option to modify delivery instructions during transit.,delivery instruction update,delivery_instruction_update
+RND235,orders,How do I check the order's payment method?,Open the order payment details to review the method used for the transaction.,order payment method,payment_method_lookup
+RND236,returns,What if the return pickup person does not arrive?,Review the pickup status and contact the return support channel to report the missed collection.,missed return pickup,return_pickup_issue
+RND237,offers,Why is my referral code invalid?,Check the code spelling and review the referral programme requirements.,invalid referral code,referral_code_error
+RND238,technical,Why is the website search showing unrelated results?,Use more specific keywords and remove filters that may be affecting the search.,unrelated search results,search_accuracy
+RND239,policies,How can I find information about account security?,Review the official security guidance and account protection settings.,account security information,account_security_policy
+RND240,complaints,How do I report a product that stopped working?,Contact support with the product details and a description of the malfunction.,product stopped working,product_malfunction
+RND241,accounts,Can I change the email used for notifications?,Check your account communication settings and update the registered email if supported.,notification email,email_preferences
+RND242,products,How do I know whether a product is waterproof?,Check the product specifications for water resistance or waterproof ratings.,waterproof product,waterproof_specification
+RND243,payments,Why does my payment receipt show a different name?,Compare the receipt with the payment account details and contact the provider if the information is unexpected.,receipt name mismatch,receipt_mismatch
+RND244,shipping,What if my parcel is held at a sorting facility?,Check the latest carrier update and contact the carrier if the shipment remains unchanged.,parcel at sorting facility,shipment_hold
+RND245,orders,How can I check the order's delivery address?,Open the order details and review the address recorded for that purchase.,order delivery address,order_address
+RND246,returns,Can I return a product without an invoice?,Check the return requirements and use your order reference to ask support about available alternatives.,return without invoice,return_invoice
+RND247,offers,Where can I see the discount applied to my order?,Review the price breakdown in the checkout summary or completed order details.,applied discount,discount_details
+RND248,technical,Why does the website not remember my login?,Check browser cookie settings and whether private browsing is enabled.,login not remembered,login_session
+RND249,policies,Where can I find the payment cancellation terms?,Review the official payment and order cancellation policies for applicable conditions.,payment cancellation terms,payment_cancellation_policy
+RND250,complaints,How can I report a damaged outer box?,Keep the packaging and share photographs with support along with the shipment reference.,damaged outer box,packaging_damage
+RND251,accounts,How do I check whether my account is verified?,Review your profile or security settings for the current verification status.,account verification status,account_verification
+RND252,products,Can I check the country of manufacture?,Look for the country of origin information in the product specifications or packaging details.,country of manufacture,product_origin
+RND253,payments,What happens if I close the payment page during a transaction?,Check your payment history and bank account before deciding whether another attempt is needed.,closed payment page,interrupted_payment
+RND254,shipping,Why is the courier asking for an address landmark?,A landmark can help the delivery person identify the correct destination.,address landmark,delivery_landmark
+RND255,orders,Can I view the items in a previous order?,Select the order from your purchase history to view its product details.,previous order items,order_item_history
+RND256,returns,How can I check whether my return was received?,Review the return tracking information or confirmation from the return service provider.,return received,return_receipt_status
+RND257,offers,How can I use a loyalty reward?,Open the rewards section and follow the redemption instructions shown for your available points.,loyalty reward,reward_redemption
+RND258,technical,Why is the website not accepting special characters?,Check the field instructions and use only the characters permitted by the input requirements.,special characters rejected,input_validation
+RND259,policies,How do I check the terms for international orders?,Review the international shipping and purchase conditions published by the provider.,international order terms,international_order_policy
+RND260,complaints,How can I complain about a wrong product description?,Share the product reference and identify the incorrect description details.,wrong description,product_description_complaint
+RND261,accounts,How do I change my profile address?,Open profile settings and update the address if the account allows this change.,profile address,address_update
+RND262,products,Why does the product have different available colours?,Product variants and stock levels may differ depending on the selected model or location.,different product colours,colour_availability
+RND263,payments,How can I check whether a refund is still processing?,Review the refund status in your order or payment history.,refund processing,refund_status
+RND264,shipping,Can I receive a parcel at my workplace?,Enter your preferred delivery address during checkout if workplace delivery is supported.,workplace delivery,delivery_address_preference
+RND265,orders,What should I do if I accidentally ordered the wrong product?,Review the cancellation or modification options available in your order details.,wrong product ordered,order_error
+RND266,returns,Can I request an exchange for another colour?,Check whether the product supports colour exchanges and review the available variants.,colour exchange,product_colour_exchange
+RND267,offers,Why is my referral reward not appearing?,Review the referral terms and check whether the required conditions have been completed.,referral reward missing,referral_reward_status
+RND268,technical,Why is the page displaying outdated information?,Refresh the page and clear cached website data before checking again.,outdated page information,cache_refresh
+RND269,policies,Where can I find the policy for damaged returns?,Review the return policy and instructions for reporting damaged returned products.,damaged return policy,return_damage_policy
+RND270,complaints,How do I report an issue with product packaging?,Describe the packaging problem and provide the order reference and supporting photographs.,packaging issue,packaging_complaint
+RND271,accounts,Can I use different passwords for different devices?,Your account password is generally associated with the account rather than an individual device.,different device passwords,account_password
+RND272,products,How do I check whether a product requires assembly?,Review the product description and installation or assembly information.,assembly requirement,product_assembly
+RND273,payments,Why did my transaction get reversed?,Check the payment provider's transaction details for the reason and current status of the reversal.,transaction reversed,payment_reversal
+RND274,shipping,What if the delivery person cannot contact me?,Check the carrier tracking page for another delivery attempt or instructions.,courier cannot contact,delivery_contact_issue
+RND275,orders,How do I identify a replacement order?,Review the order history and compare the reference with the replacement communication received.,replacement order,replacement_order_lookup
+RND276,returns,What should I do if the return label is unreadable?,Contact support and request guidance on obtaining a usable return label.,unreadable return label,return_label_issue
+RND277,offers,Can I use rewards and coupons together?,Review the redemption terms to check whether rewards and promotional codes can be combined.,rewards and coupons,reward_coupon_combination
+RND278,technical,Why does the checkout page display incorrect quantities?,Return to your cart and verify the selected quantities before proceeding.,incorrect checkout quantity,checkout_quantity
+RND279,policies,Where can I read the product safety information?,Review the product documentation and safety information provided by the seller.,product safety information,product_safety_policy
+RND280,complaints,How can I report an incorrect product price?,Share the product listing and screenshots showing the price difference with support.,incorrect product price,pricing_complaint
+RND281,accounts,How do I update my security questions?,Check your account security settings for available recovery and verification options.,security questions,security_settings
+RND282,products,Can I find products based on customer ratings?,Use the rating filter or sort option if it is available in the catalogue.,products by rating,rating_filter
+RND283,payments,What if my payment app is not opening?,Restart the payment app and check whether an update or network connection is required.,payment app not opening,payment_app_issue
+RND284,shipping,How do I know which courier is delivering my order?,Check the shipment details for the carrier name and tracking information.,courier name,carrier_identification
+RND285,orders,Can I change the contact number for one order?,Check the order modification options or contact support before the parcel is dispatched.,order contact number,order_contact_update
+RND286,returns,Why is the return button disabled?,The return option may depend on the order status or applicable product conditions.,return button disabled,return_option_error
+RND287,offers,How do I check whether a bank discount was applied?,Review the checkout price breakdown and the transaction details.,bank discount applied,bank_discount_status
+RND288,technical,Why is the website showing a captcha repeatedly?,Enable cookies and avoid repeatedly refreshing the verification page.,captcha repeated,captcha_troubleshooting
+RND289,policies,How do I check the policy for incorrect deliveries?,Review the official delivery and order issue guidelines for the relevant process.,incorrect delivery policy,misdelivery_policy
+RND290,complaints,How do I report a missing accessory?,Provide the product and order details and describe which accessory was not included.,missing accessory complaint,accessory_complaint
+RND291,accounts,How can I review recent account activity?,Check the security or login activity section if your account provides one.,recent account activity,login_activity
+RND292,products,How do I check the supported operating system?,Review the compatibility specifications in the product listing or documentation.,supported operating system,operating_system_compatibility
+RND293,payments,Can I use a prepaid card?,Check whether prepaid cards are listed among the supported payment methods at checkout.,prepaid card payment,prepaid_payment
+RND294,shipping,Why is my package marked as delayed in transit?,Carrier processing or transportation disruptions may affect shipment movement.,delayed in transit,transit_delay
+RND295,orders,How do I check whether an order contains a free item?,Review the order summary and promotional details for any included complimentary item.,free item in order,order_promotion
+RND296,returns,What if my return request has incorrect product details?,Contact support with the return reference and provide the correct product information.,incorrect return product details,return_detail_correction
+RND297,offers,Where can I check the expiry date of a coupon?,Review the coupon details or promotion terms for its validity period.,coupon expiry,coupon_expiration
+RND298,technical,Why is my cart empty after signing in?,Confirm that you are using the same account and refresh the cart page.,cart empty after login,cart_account_sync
+RND299,policies,How can I find the policy about user reviews?,Review the website's published community or review guidelines.,user review policy,review_policy
+RND300,complaints,How do I report a delivery without a confirmation message?,Check your order and tracking history and contact support with the shipment reference.,delivery without confirmation,delivery_confirmation_complaint
+RND301,accounts,How can I update my preferred contact method?,Open your communication preferences and select an available contact method.,preferred contact method,contact_preference
+RND302,products,Can I check the product's manufacturing date?,Look for manufacturing details on the product packaging or documentation.,manufacturing date,product_manufacturing
+RND303,payments,Why is the payment gateway unavailable?,The payment service may be temporarily unavailable. Try again later after checking transaction status.,payment gateway unavailable,gateway_issue
+RND304,shipping,What if the delivery address is outside the service area?,Check the supported delivery locations before placing the order.,outside delivery area,serviceability_check
+RND305,orders,How can I check the order's discount breakdown?,Open the order summary and review the individual discount entries.,order discount breakdown,order_discount
+RND306,returns,Can I return a product after opening the box?,Check the applicable return terms because packaging and product condition requirements may vary.,opened box return,opened_product_return
+RND307,offers,How do I check the available reward points?,Open your rewards or loyalty section to review the displayed points balance.,reward points,reward_balance
+RND308,technical,Why is my uploaded image rotated?,Check the original image orientation and try uploading a corrected version.,rotated uploaded image,image_orientation
+RND309,policies,Where can I find information about seller responsibilities?,Review the seller terms and conditions or marketplace policy information.,seller responsibilities,seller_policy
+RND310,complaints,How do I report an incomplete order delivery?,List the missing products and share your order reference with customer support.,incomplete order delivery,incomplete_delivery
+RND311,accounts,Can I merge two customer accounts?,Contact support to check whether account merging is supported and what verification may be required.,merge customer accounts,account_merge
+RND312,products,How can I find products with free delivery?,Use the relevant delivery or offer filters if they are available in the product catalogue.,products free delivery,free_delivery_filter
+RND313,payments,What if the payment confirmation message is delayed?,Check your transaction history with the payment provider before attempting another payment.,delayed payment confirmation,payment_confirmation_delay
+RND314,shipping,Can I ask the carrier to hold my parcel?,Contact the carrier to check whether a temporary delivery hold is available.,hold parcel,shipment_hold_request
+RND315,orders,How can I check the order's seller invoice?,Open the invoice section within the order details if a seller invoice is available.,seller invoice,seller_invoice
+RND316,returns,What if the product is collected but return tracking is unavailable?,Contact support with the pickup confirmation and return request reference.,return tracking unavailable,return_tracking_issue
+RND317,offers,Why is the free gift missing from my cart?,Review the promotion conditions and confirm that the qualifying products are selected.,free gift missing,free_gift_issue
+RND318,technical,Why am I unable to paste text into a field?,Check browser permissions and whether the website field restricts pasted content.,paste not working,clipboard_issue
+RND319,policies,How can I check the policy for product substitutions?,Review the official order fulfilment and product substitution terms.,product substitution policy,substitution_policy
+RND320,complaints,How do I report an issue with a refund notification?,Share the refund reference and explain the incorrect or missing notification.,refund notification issue,refund_notification_complaint
+RND321,accounts,What should I do if my profile information is incorrect?,Open your profile settings and correct editable details or contact support for assistance.,incorrect profile information,profile_correction
+RND322,products,How do I check the product's warranty provider?,Review the warranty information in the listing or product documentation.,warranty provider,warranty_provider
+RND323,payments,Why does my bank show a different transaction reference?,Payment providers may use different references for the same transaction. Compare the transaction details before reporting a mismatch.,different transaction reference,transaction_reference_mismatch
+RND324,shipping,How can I report a courier tracking number that is incorrect?,Share your order reference and the tracking number shown in the shipment details with support.,incorrect tracking number,tracking_number_error
+RND325,orders,How do I check whether an order was placed as a guest?,Review the confirmation message and check whether the purchase appears in your signed-in order history.,guest order,guest_order_lookup
+RND326,returns,Can I change the pickup date for a return?,Check the return details for rescheduling options or contact the pickup provider.,change return pickup date,return_reschedule
+RND327,offers,How do I check the conditions for a first-order discount?,Open the promotion details and review the new-customer eligibility requirements.,first order discount,first_order_offer
+RND328,technical,Why is my website session expiring quickly?,Check browser cookie settings and review the account session behaviour.,session expiring,session_expiration
+RND329,policies,How do I find information about product recalls?,Check official product notices and contact support if you need clarification about a listed item.,product recall information,product_recall
+RND330,complaints,What should I do if a seller refuses to respond?,Document your communication and contact the platform's official support channel.,seller not responding,seller_complaint
+RND331,accounts,How can I remove a saved address?,Open saved addresses and use the remove or delete option if available.,remove saved address,address_removal
+RND332,products,Why is the product showing a different model number?,Compare the selected variant with the model information in the product description.,model number mismatch,model_mismatch
+RND333,payments,Can I pay using a QR code?,Use QR payment only if it is offered through an official checkout payment option.,QR code payment,qr_payment
+RND334,shipping,What should I do if the parcel is damaged during transit?,Record the parcel condition and contact support with photographs and tracking details.,transit parcel damage,transit_damage
+RND335,orders,How can I check whether an order was placed successfully?,Look for the order reference in your account history or confirmation message.,order placed successfully,order_success_check
+RND336,returns,Why has my return pickup been rescheduled?,Review the latest pickup update and contact the return service provider for clarification.,return pickup rescheduled,pickup_reschedule
+RND337,offers,Can a promotion be used for a replacement order?,Check the promotion conditions and whether replacement orders are eligible.,promotion on replacement order,replacement_offer
+RND338,technical,Why is my website session not synchronizing between tabs?,Refresh the relevant tabs and sign in again if the session information is inconsistent.,browser tab session sync,session_synchronization
+RND339,policies,Where can I find information about promotional conditions?,Review the terms displayed with the specific promotion or offer.,promotion conditions,promotion_policy
+RND340,complaints,How do I report a wrong refund destination?,Contact support with the refund reference and explain the destination mismatch.,wrong refund destination,refund_destination_complaint
+RND341,accounts,Can I update my profile from a mobile device?,Sign in through the supported mobile website or application and open profile settings.,mobile profile update,mobile_account_management
+RND342,products,How can I find the product's dimensions in centimetres?,Check the specifications and confirm the measurement unit before comparing dimensions.,dimensions in centimetres,dimension_conversion
+RND343,payments,What should I do if my payment is pending for a long time?,Review the provider's transaction status and contact support with the payment reference if it remains unresolved.,long pending payment,payment_pending_delay
+RND344,shipping,Can a family member receive my parcel?,Check the carrier's delivery verification requirements before arranging collection by another person.,family member parcel collection,alternate_recipient
+RND345,orders,How do I check whether an order includes installation?,Review the product and order details for installation service information.,order installation service,installation_service
+RND346,returns,What if the return pickup address is not recognised?,Verify the address details and contact support if the pickup location cannot be selected.,return address not recognised,pickup_address_error
+RND347,offers,Why is the coupon being applied to only one item?,Check whether the promotion applies to selected products or has a per-item restriction.,coupon applies one item,coupon_scope
+RND348,technical,Why does the application close unexpectedly?,Restart the application and check for available updates before trying again.,application closes,app_crash
+RND349,policies,How can I find the policy for account inactivity?,Review the account terms for any published conditions relating to inactive accounts.,account inactivity policy,inactive_account_policy
+RND350,complaints,How can I report a problem with a delivery photograph?,Share the tracking reference and explain why the proof-of-delivery image appears incorrect.,delivery photograph issue,proof_of_delivery_complaint
+RND351,accounts,How do I check whether my phone number is verified?,Open account verification settings and review the phone number status.,phone verification status,phone_verification
+RND352,products,Can I find a product using a barcode?,Try the catalogue search or supported barcode scanning feature if one is available.,barcode product search,barcode_lookup
+RND353,payments,Why does my refund show a completed status but no credit?,Check the receiving account statement and payment provider details for the refund reference.,completed refund not credited,refund_credit_issue
+RND354,shipping,What does delivery exception mean?,It indicates that an issue has interrupted the normal delivery process and requires further tracking information.,delivery exception,delivery_exception
+RND355,orders,Can I request a copy of an old order confirmation?,Check your email and order history or contact support with the purchase reference.,old order confirmation,order_confirmation_copy
+RND356,returns,How do I check the condition requirements for returns?,Read the product-specific return instructions and the official return policy.,return condition requirements,return_condition_check
+RND357,offers,Can I use a coupon on a gift purchase?,Review the coupon terms to confirm whether gift purchases qualify for the discount.,coupon gift purchase,gift_purchase_coupon
+RND358,technical,Why is my downloaded file corrupted?,Try downloading the file again and check whether your device has enough storage space.,corrupted download,file_download_error
+RND359,policies,Where can I find information about service interruptions?,Check the official service announcements or status information if available.,service interruptions,service_status_policy
+RND360,complaints,How can I report an account access problem?,Provide your account contact information through the official support channel and describe the access issue.,account access complaint,account_access_complaint
+RND361,accounts,How can I change my account display name?,Open profile settings and update the display name if editing is supported.,display name change,display_name_update
+RND362,products,How do I check the product's package contents?,Review the included-items section of the listing or product documentation.,package contents,package_information
+RND363,payments,What if I accidentally paid the wrong amount?,Keep the payment reference and contact your payment provider and support to review the transaction.,wrong amount paid,payment_amount_error
+RND364,shipping,How can I check whether my area has delivery service?,Enter your postal code or address in the availability checker if one is provided.,delivery area check,delivery_serviceability
+RND365,orders,Why does my order show an unknown seller?,Check the order details again or contact support for clarification about seller information.,unknown seller,order_seller_issue
+RND366,returns,Can I request a replacement instead of a refund?,Review the available return and replacement options for your product and order.,replacement instead of refund,replacement_request
+RND367,offers,How do I check whether a discount is account-specific?,Read the offer conditions and confirm whether the promotion is linked to a particular account.,account specific discount,personalized_offer
+RND368,technical,Why does the page not scroll properly?,Check browser extensions and try reloading the page or using another browser.,page scrolling issue,scroll_troubleshooting
+RND369,policies,How do I check the policy for digital products?,Review the official digital product terms and applicable usage or refund conditions.,digital product policy,digital_product_policy
+RND370,complaints,How can I report an incorrect seller contact detail?,Share the relevant listing and identify the contact information that appears incorrect.,seller contact error,seller_information_complaint
+RND371,accounts,What if my account recovery link does not work?,Request a new recovery link and follow the latest instructions sent to your registered contact method.,recovery link not working,account_recovery_link
+RND372,products,Can I compare the specifications of different models?,Open each product listing and compare the technical specification sections.,compare model specifications,model_comparison
+RND373,payments,Why does my payment confirmation show an incorrect date?,Compare the payment record with your provider's transaction details and report any discrepancy.,payment date incorrect,payment_date_issue
+RND374,shipping,What should I do if my parcel is delivered to a neighbour?,Check with the delivery provider and verify the proof-of-delivery information.,parcel delivered to neighbour,neighbour_delivery
+RND375,orders,How can I check whether my order is eligible for cancellation?,Open the order details and review the current status and available cancellation controls.,cancellation eligibility,order_cancellation_check
+RND376,returns,What if I received a damaged replacement product?,Document the damage and contact support with the original and replacement order references.,damaged replacement,damaged_replacement_complaint
+RND377,offers,Where can I find the conditions for referral discounts?,Review the referral programme details for eligibility and redemption instructions.,referral discount terms,referral_policy
+RND378,technical,Why is my keyboard input not working on the website?,Check whether the input field is active and try refreshing the page.,keyboard input not working,keyboard_troubleshooting
+RND379,policies,How can I check the policy for product descriptions?,Review the marketplace listing guidelines or product information policy.,product description policy,listing_policy
+RND380,complaints,How can I report a delayed complaint response?,Provide the existing complaint reference and ask support to review its current status.,complaint response delay,complaint_response_delay
+RND381,accounts,Can I change my account's preferred currency?,Check the account or regional settings for available currency preferences.,preferred currency,currency_preferences
+RND382,products,How do I find products with a specific feature?,Enter the feature name in search or use the available product filters.,search product feature,feature_search
+RND383,payments,What should I do if my payment account is blocked?,Contact your payment provider to understand the restriction before attempting another transaction.,payment account blocked,payment_account_block
+RND384,shipping,Why is my parcel showing a customs update?,International shipments may display customs processing information during transit.,customs update,customs_tracking
+RND385,orders,How can I check whether my order was modified?,Review the latest order details and compare them with the original confirmation.,order modification status,order_modification_check
+RND386,returns,Can I return only one item from a multiple-item order?,Check whether the return process allows individual item selection from the order.,partial order return,partial_return
+RND387,offers,Why did my promotional points not get added?,Review the reward eligibility conditions and check the transaction or order status.,promotional points missing,promotion_points
+RND388,technical,Why is the website rejecting my postal code?,Verify the postal code format and check whether the location is supported.,postal code rejected,postal_code_error
+RND389,policies,Where can I read the policy for marketplace sellers?,Open the official seller or marketplace terms section for the published rules.,marketplace seller policy,marketplace_policy
+RND390,complaints,How do I report a problem with order communication?,Provide the order reference and explain which notification or message was incorrect or missing.,order communication issue,order_notification_complaint
+RND391,accounts,How can I check my saved login methods?,Review the account security section for available linked sign-in methods.,saved login methods,login_methods
+RND392,products,What should I do if the product specification is unclear?,Contact the seller or support and ask for clarification before making a purchase.,unclear product specification,product_specification_query
+RND393,payments,How can I confirm that a payment was refunded to the original method?,Review your original payment account statement and compare it with the refund reference.,refund to original method,original_payment_refund
+RND394,shipping,What if the courier delivers the wrong package?,Keep the package and contact support with photographs and the shipment reference.,wrong package delivered,wrong_package
+RND395,orders,Can I view the tax details for my order?,Check the invoice or order price breakdown for available tax information.,order tax details,tax_details
+RND396,returns,How do I report a return package lost in transit?,Provide the return tracking reference and pickup details to the support team.,return package lost,return_transit_loss
+RND397,offers,How can I check whether an offer is still active?,Open the promotion details and review its validity period and availability.,active offer check,offer_status
+RND398,technical,Why is my browser blocking the website popup?,Review browser popup permissions and allow them only for the trusted official website if needed.,browser popup blocked,popup_permissions
+RND399,policies,How can I find the policy for customer complaints?,Review the official customer support or grievance policy for submission and escalation information.,customer complaint policy,complaint_policy
+RND400,complaints,How do I report a problem that affects several orders?,List the affected order references and describe the common issue when contacting support.,multiple order complaint,multiple_order_issue
+RND401,accounts,How can I check my account creation details?,Review your profile information and registration confirmation for available account details.,account creation details,account_registration
+RND402,products,How do I find products with high customer ratings?,Use the available rating filter or sort products by customer reviews.,high rated products,product_rating
+RND403,payments,What should I do if my UPI reference is missing?,Check your UPI application transaction history and payment confirmation details.,missing UPI reference,upi_reference
+RND404,shipping,Can I request a delivery address correction?,Check whether address correction is available for your shipment and contact support if necessary.,delivery address correction,shipping_address_update
+RND405,orders,How can I see the products in my shopping history?,Open your account order history and select the relevant purchase.,shopping history,order_history
+RND406,returns,What if I cannot find the return instructions?,Open your return request details or contact customer support for guidance.,missing return instructions,return_instructions
+RND407,offers,How do I check whether a coupon is applicable to my cart?,Review the promotion conditions and confirm that your selected products qualify.,coupon cart eligibility,coupon_validation
+RND408,technical,Why is my website text appearing too small?,Adjust your browser zoom settings or device display preferences.,small website text,display_settings
+RND409,policies,Where can I find information about delivery restrictions?,Review the official shipping policy for location and product restrictions.,delivery restrictions,delivery_restrictions
+RND410,complaints,How can I report an incorrect delivery attempt?,Share the tracking reference and explain why the delivery attempt information is incorrect.,incorrect delivery attempt,delivery_attempt_complaint
+RND411,accounts,Can I change the mobile number linked to OTP verification?,Check your security settings and follow the available number update verification process.,OTP mobile number,otp_number_update
+RND412,products,How do I check whether a product includes batteries?,Review the package contents and technical details in the product listing.,included batteries,battery_information
+RND413,payments,Why is my payment showing a reversed status?,Review the transaction details with your payment provider to understand the reversal.,payment reversed,payment_reversal_status
+RND414,shipping,What should I do if the tracking number is not recognised?,Verify the tracking number and check again using the carrier's official tracking page.,tracking number not recognised,tracking_number_validation
+RND415,orders,Can I change the product colour after ordering?,Check whether the order can still be modified and whether the requested colour is available.,change product colour,order_variant_change
+RND416,returns,How do I check whether a return is eligible?,Review the product-specific return conditions and the current order status.,return eligibility,return_eligibility_check
+RND417,offers,Where can I find student discounts?,Check the official promotions section for any student-specific offers and eligibility requirements.,student discount,student_offer
+RND418,technical,Why does the website not display images properly?,Refresh the page and check your connection and browser image permissions.,images not displaying,image_display_error
+RND419,policies,How do I find information about payment disputes?,Review the official payment policy and the support instructions for disputed transactions.,payment disputes,payment_dispute_policy
+RND420,complaints,How do I complain about an incorrect product variant?,Provide the order reference and explain the difference between the selected and received variant.,incorrect variant complaint,variant_complaint
+RND421,accounts,How can I update my account recovery information?,Open the security settings and review the available recovery contact options.,account recovery information,recovery_settings
+RND422,products,Can I find products based on size?,Use the size filter or select the required size from the product variants.,product size search,size_filter
+RND423,payments,What if my payment application crashes during checkout?,Restart the application and check the transaction history before retrying the payment.,payment app crash,payment_app_crash
+RND424,shipping,How can I check the expected delivery location?,Open the shipment details and review the destination address recorded for delivery.,expected delivery location,delivery_location
+RND425,orders,Why is my order showing an incorrect quantity?,Review the order summary and contact support if the recorded quantity differs from your purchase.,incorrect order quantity,order_quantity_issue
+RND426,returns,Can I return an item purchased during a promotion?,Check the return policy and any product-specific conditions attached to the promotional purchase.,promotional item return,promotion_return
+RND427,offers,Why is my discount code showing an expired message?,Verify the coupon validity period and check whether a newer promotion is available.,expired discount code,coupon_expiration
+RND428,technical,Why does the website keep asking me to verify again?,Check your browser cookies and complete the security verification steps shown on the page.,repeated verification,website_verification
+RND429,policies,Where can I find the policy about customer data correction?,Review the privacy policy for information about requesting changes to personal data.,data correction policy,data_correction_policy
+RND430,complaints,How can I report a missing delivery notification?,Provide your order reference and tracking details to customer support for investigation.,missing delivery notification,delivery_notification_complaint
+RND431,accounts,How can I remove an old phone number from my profile?,Open your account contact settings and check whether the old number can be removed.,remove old phone number,phone_number_removal
+RND432,products,How do I check whether a product is suitable for outdoor use?,Review the product specifications and manufacturer usage recommendations.,outdoor product suitability,outdoor_usage
+RND433,payments,Can I use a debit card for my purchase?,Select the debit card option at checkout if it is listed among supported payment methods.,debit card payment,debit_card
+RND434,shipping,What if my parcel is waiting for carrier pickup?,Check the shipment status for the next update or contact the seller for clarification.,waiting for carrier pickup,carrier_pickup
+RND435,orders,How can I check whether my order has been packed?,Review the latest order status in your account or dispatch notifications.,order packed,packing_status
+RND436,returns,What if I selected the wrong item for return?,Contact support with the return reference and correct product details before further processing.,wrong item selected for return,return_item_correction
+RND437,offers,Can I use a coupon with a loyalty reward?,Review the promotion and loyalty programme terms to check whether both benefits can be combined.,coupon loyalty reward,reward_coupon_eligibility
+RND438,technical,Why does the website show a session error?,Refresh the page and sign in again using your registered account details.,website session error,session_error
+RND439,policies,How do I check the policy for order modifications?,Review the official order management terms for available changes and restrictions.,order modification policy,order_modification_policy
+RND440,complaints,How can I report a missing product manual?,Contact support with the product reference and explain which documentation was missing.,missing product manual,manual_complaint
+RND441,accounts,Can I update my account profile using an email link?,Use only the official account management link and complete any required verification.,profile update email link,profile_email_update
+RND442,products,How can I check product availability by location?,Enter your delivery postal code on the product page if a location availability checker is provided.,location based product availability,location_availability
+RND443,payments,What if my payment is successful but the receipt is unavailable?,Review the payment history and contact support with your transaction reference.,payment receipt unavailable,receipt_issue
+RND444,shipping,How do I check whether my parcel is being delivered internationally?,Review the shipment origin destination and carrier tracking details.,international shipment,international_tracking
+RND445,orders,How can I check whether my order contains multiple sellers?,Review the seller information shown against each item in the order details.,multiple sellers,multi_seller_order
+RND446,returns,Can I request a return for a product with a missing part?,Describe the missing component and review the available return or replacement process.,missing product part,missing_part_return
+RND447,offers,How do I check the available cashback percentage?,Review the cashback promotion details and its applicable terms.,cashback percentage,cashback_offer
+RND448,technical,Why is the checkout button disabled?,Check whether all required checkout fields are completed and eligible items remain in your cart.,checkout button disabled,checkout_validation
+RND449,policies,Where can I find the policy for guest purchases?,Review the official guest checkout and order management information.,guest purchase policy,guest_checkout_policy
+RND450,complaints,How can I report a misleading promotional message?,Share the promotional content and explain which information appears inaccurate.,misleading promotion,promotion_complaint
+RND451,accounts,What should I do if my account email is already registered?,Try signing in with the existing account or use the account recovery option.,email already registered,duplicate_email
+RND452,products,How can I check whether a product supports Bluetooth?,Review the connectivity specifications listed on the product page.,Bluetooth support,bluetooth_compatibility
+RND453,payments,Why is my payment amount different from the cart total?,Compare the final checkout breakdown with the payment transaction and report any unexplained difference.,payment amount mismatch,checkout_amount_mismatch
+RND454,shipping,Can I request delivery without a signature?,Check the carrier's delivery requirements and available recipient options.,delivery without signature,signature_requirement
+RND455,orders,How can I check the order placement time?,Open your order confirmation or order details to view the recorded purchase information.,order placement time,order_timestamp
+RND456,returns,Why is the return request asking for photographs?,Photographs may help document the product condition or the reason for the return.,return photographs,return_evidence
+RND457,offers,Can I use a welcome coupon on every purchase?,Check the welcome offer terms because it may have restrictions on usage and eligibility.,welcome coupon,welcome_offer
+RND458,technical,Why does my browser display a certificate warning?,Verify that you are visiting the official website and check your browser and device date settings.,certificate warning,browser_certificate
+RND459,policies,How can I check the rules for promotional emails?,Review the privacy and communication preferences information published by the service.,promotional email rules,marketing_communication_policy
+RND460,complaints,How do I report an incorrect account notification?,Share the notification details and explain the discrepancy through the support channel.,incorrect account notification,account_notification_complaint
+RND461,accounts,How can I change my preferred login method?,Check account security settings for available sign-in methods and update them where supported.,preferred login method,login_preference
+RND462,products,How do I check the product's screen size?,Review the display specifications and confirm the measurement shown in the listing.,screen size,display_specification
+RND463,payments,What if my bank blocks an online transaction?,Contact your bank to understand the restriction and check whether online payments can be enabled.,bank blocks transaction,bank_payment_block
+RND464,shipping,Why does my parcel show a delivery hold?,Check the carrier tracking details for information about the hold and any required action.,delivery hold,shipment_delivery_hold
+RND465,orders,Can I request a separate invoice for each item?,Check the invoice options available in the order details or contact support for clarification.,separate item invoice,separate_invoice
+RND466,returns,How do I cancel a return request?,Open your return details and check whether a cancellation option is available.,cancel return request,return_cancellation
+RND467,offers,Why is the promotional price not visible in the product listing?,Review the promotion terms and check the final price during checkout.,promotional price missing,promotional_price
+RND468,technical,Why is my uploaded document not opening?,Check the document format and try opening it with a compatible application.,uploaded document not opening,document_open_error
+RND469,policies,Where can I find information about order confirmation requirements?,Review the official ordering and payment terms for confirmation details.,order confirmation policy,order_confirmation_policy
+RND470,complaints,How can I report a product that arrived without a seal?,Keep the packaging and contact support with photographs and order information.,missing product seal,product_seal_complaint
+RND471,accounts,How can I check whether my account is active?,Sign in to your account or review any account status message provided by the service.,account active status,account_status
+RND472,products,Can I check the product's release year?,Look for release or model information in the product specifications or manufacturer documentation.,product release year,release_year
+RND473,payments,What should I do if my payment provider asks for additional verification?,Complete the verification through the official payment provider interface before continuing.,payment additional verification,payment_verification
+RND474,shipping,Can I change the recipient name after dispatch?,Check with the carrier whether recipient detail changes are supported during transit.,recipient name change,recipient_update
+RND475,orders,How do I check whether my order was placed using a gift card?,Review the payment breakdown in your order details or transaction history.,gift card order payment,gift_card_payment
+RND476,returns,What if I cannot print the return label?,Contact support to check whether another return label format or method is available.,cannot print return label,return_label_printing
+RND477,offers,How can I check whether an offer applies to new customers only?,Review the promotion's eligibility terms and account requirements.,new customer offer,new_customer_offer
+RND478,technical,Why does the website freeze when I search?,Try a shorter search phrase and refresh the browser after checking your internet connection.,website freezes during search,search_freeze
+RND479,policies,How do I find the policy for damaged packaging?,Review the official packaging and delivery issue guidelines for reporting damage.,damaged packaging policy,packaging_damage_policy
+RND480,complaints,How can I report a seller who sent an incomplete product?,Provide the seller and order details and identify the missing components.,incomplete product complaint,incomplete_product
+RND481,accounts,Can I use my account without saving a password in the browser?,You can sign in manually without asking the browser to save your password.,browser password saving,login_password_preferences
+RND482,products,How do I check whether a product is lightweight?,Review the listed weight and compare it with your usage requirements.,lightweight product,product_weight
+RND483,payments,Why does my payment provider show an unfamiliar merchant name?,Compare the transaction amount and reference with your order and contact your provider if uncertain.,unfamiliar merchant name,merchant_name_mismatch
+RND484,shipping,What if the delivery person asks for an OTP?,Verify that the request is part of the official delivery process before sharing any delivery verification code.,delivery OTP,delivery_verification
+RND485,orders,How can I check whether my order has been dispatched?,Review the order status and shipment notification for dispatch information.,order dispatched,dispatch_status
+RND486,returns,How can I check the return pickup person's details?,Review the pickup notification or carrier information supplied for the return.,return pickup person,pickup_person_details
+RND487,offers,Why did my reward points decrease?,Review your reward transaction history for redemptions or adjustments.,reward points decreased,reward_adjustment
+RND488,technical,Why is my microphone permission not working on the website?,Check your browser site permissions and device microphone settings.,microphone permission,microphone_access
+RND489,policies,How can I find information about product replacement timelines?,Review the official replacement terms and any timelines stated in your order communication.,replacement timelines,replacement_timeline_policy
+RND490,complaints,How do I report an incorrect pickup status?,Share the return reference and explain why the recorded pickup status is incorrect.,incorrect pickup status,pickup_status_complaint
+RND491,accounts,How can I remove a linked social login?,Review the connected sign-in settings and check whether unlinking is available.,remove social login,social_login_removal
+RND492,products,Can I check whether the product is compatible with my phone?,Compare the product's compatibility specifications with your phone model.,phone compatibility,phone_product_compatibility
+RND493,payments,How can I download my payment statement?,Check the payment provider's transaction history for available statement download options.,payment statement,payment_statement
+RND494,shipping,Why is my delivery marked as attempted when I was home?,Check the carrier's delivery record and contact support to report the discrepancy.,incorrect attempted delivery,delivery_attempt_dispute
+RND495,orders,Can I check the original price of an ordered product?,Review the order price breakdown or the invoice for the recorded purchase amount.,original product price,order_price_history
+RND496,returns,What should I do if the return parcel is not accepted by the carrier?,Check the return instructions and contact support with the pickup or tracking details.,return parcel rejected,return_carrier_issue
+RND497,offers,Can I get a discount by referring a friend?,Check whether a referral promotion is available and review its participation conditions.,refer friend discount,referral_discount
+RND498,technical,Why does the website show a date format I do not understand?,Check your regional or language settings and review the displayed date format.,date format issue,date_format
+RND499,policies,Where can I find the policy about account verification?,Review the official account security and verification instructions.,account verification policy,verification_policy
+RND500,complaints,How can I report an order that was delivered to the wrong person?,Provide the order and tracking references and describe the delivery discrepancy.,wrong person delivery,recipient_delivery_complaint
+RND501,accounts,How do I change the password after a security alert?,Open account security settings and follow the password update instructions.,security alert password,password_security_update
+RND502,products,How can I find products with a particular brand warranty?,Review the warranty details in the listing and compare the available product options.,brand warranty,brand_warranty
+RND503,payments,What if my card payment is pending but the order is cancelled?,Check the card transaction status and contact support with the payment and order references.,pending card payment cancelled order,cancelled_order_payment
+RND504,shipping,How do I check whether my parcel requires customs documents?,Review the carrier's international shipment instructions and contact the carrier if details are unclear.,customs documents,customs_documentation
+RND505,orders,How can I check whether my order contains a replacement item?,Review the order details and any replacement confirmation message.,replacement item order,replacement_order_details
+RND506,returns,Can I return a product with a damaged instruction booklet?,Review the return conditions and provide details of the damaged documentation when contacting support.,damaged instruction booklet,documentation_damage
+RND507,offers,How do I check the validity of a gift voucher?,Review the voucher details for its expiry information and usage conditions.,gift voucher validity,gift_voucher
+RND508,technical,Why is the website not recognising my keyboard shortcuts?,Check whether the browser or website supports the shortcut you are trying to use.,keyboard shortcuts not working,keyboard_shortcuts
+RND509,policies,How can I check whether delivery fees are refundable?,Review the official shipping and refund policy for the applicable conditions.,delivery fee refund,delivery_fee_policy
+RND510,complaints,How can I report an incorrect product warranty detail?,Share the product listing and explain which warranty information appears incorrect.,wrong warranty information,warranty_complaint
+RND511,accounts,How can I update my registered contact address?,Open account profile settings and edit the contact address if the option is available.,registered contact address,contact_address_update
+RND512,products,How can I find products suitable for travel?,Use product category filters and review portability and travel-related specifications.,travel products,travel_product_search
+RND513,payments,Why does my payment show two different statuses?,Compare the payment application and bank transaction records and contact the provider if they conflict.,different payment statuses,payment_status_mismatch
+RND514,shipping,What if my parcel is delivered to a reception desk?,Check the proof-of-delivery information and contact the receiving location if necessary.,parcel reception desk,reception_delivery
+RND515,orders,How can I check the order's product variant code?,Open the item details and review the model or variant information displayed.,product variant code,variant_code_lookup
+RND516,returns,What if the return request is submitted twice?,Check your return history and contact support if duplicate requests appear.,duplicate return request,duplicate_return
+RND517,offers,Can I use a promotional code on a subscription?,Review the promotion terms to confirm whether subscription purchases are eligible.,subscription promo code,subscription_offer
+RND518,technical,Why is the website not accepting my date of birth?,Check the required date format and whether the field has valid date restrictions.,date of birth rejected,date_input_error
+RND519,policies,Where can I read the policy for subscription cancellation?,Review the official subscription terms for cancellation instructions and conditions.,subscription cancellation policy,subscription_policy
+RND520,complaints,How can I report a subscription billing problem?,Share the billing reference and describe the unexpected charge or account issue.,subscription billing complaint,subscription_complaint
+RND521,accounts,What if my account is linked to an old email address?,Use account settings to check available email update options or contact support for recovery guidance.,old linked email,old_email_recovery
+RND522,products,How can I check the product's charging time?,Review the manufacturer's technical specifications and product documentation.,product charging time,charging_specification
+RND523,payments,Can I pay with a virtual card?,Check whether virtual cards are supported by the payment options displayed at checkout.,virtual card payment,virtual_card
+RND524,shipping,How can I report an incorrect shipment weight?,Provide the shipment reference and explain the weight discrepancy to the carrier or support team.,shipment weight mismatch,shipment_weight_issue
+RND525,orders,Why is the order confirmation showing an incorrect address?,Review the order details and contact support if the recorded destination is wrong.,wrong confirmation address,order_address_error
+RND526,returns,Can I return a product if its serial number is missing?,Check the product-specific return conditions and contact support before sending the item.,missing serial number,serial_number_return
+RND527,offers,Why is my loyalty membership discount missing?,Review your membership status and promotion eligibility before contacting support.,membership discount missing,membership_discount
+RND528,technical,Why is my browser not allowing file selection?,Check file access permissions and whether the selected file type is supported.,file selection blocked,file_selection_error
+RND529,policies,How do I find the policy for seller cancellations?,Review the marketplace or seller terms for cancellation-related conditions.,seller cancellation policy,seller_cancellation_policy
+RND530,complaints,How can I report an incorrect tax calculation?,Provide the order invoice and identify the tax amount that appears incorrect.,tax calculation complaint,tax_complaint
+RND531,accounts,How do I update my profile photo from a computer?,Open your profile page and use the available photo upload or edit option.,desktop profile photo,profile_photo_update
+RND532,products,Can I check whether a product supports fast charging?,Review the product's charging specifications and supported power standards.,fast charging support,fast_charging
+RND533,payments,What should I do if the payment page redirects to an unknown site?,Stop the transaction and verify that you are using the official checkout and payment provider.,unknown payment redirect,payment_redirect_security
+RND534,shipping,Can I ask for delivery to a different entrance?,Use delivery notes if supported and provide clear instructions to the carrier.,different delivery entrance,delivery_instructions
+RND535,orders,How do I check the number of items shipped?,Review the shipment details and compare the item quantities with your order.,items shipped,shipment_item_count
+RND536,returns,Why does my return request show an incomplete status?,Review the request for missing information or actions that still need to be completed.,incomplete return request,return_request_incomplete
+RND537,offers,How can I check whether a promotion is available in my region?,Review the offer terms and any location-specific eligibility conditions.,regional promotion,regional_offer
+RND538,technical,Why is the application not synchronising my cart?,Confirm that you are signed into the same account and refresh the application.,cart not synchronising,cart_sync
+RND539,policies,Where can I find the policy about product installation services?,Review the official service and product information for installation conditions.,installation service policy,installation_policy
+RND540,complaints,How do I report a failed installation service?,Provide the order reference and describe the installation issue through customer support.,installation failure,installation_complaint
+RND541,accounts,Can I access my account if I forget my username?,Try signing in with your registered email or phone number if supported.,forgot username,username_recovery
+RND542,products,How can I check whether a product has a removable battery?,Review the product specifications and manufacturer instructions.,removable battery,product_battery
+RND543,payments,Why is my payment confirmation sent to the wrong email?,Review your registered contact details and contact support if the notification was misdirected.,payment email incorrect,payment_notification_email
+RND544,shipping,How do I report a parcel that has no tracking movement?,Provide the tracking reference and request an update from the carrier or support team.,no tracking movement,shipment_tracking_delay
+RND545,orders,Can I check the product's seller rating after purchase?,Open the seller profile or product listing to review available seller ratings.,seller rating,seller_rating_lookup
+RND546,returns,What should I do if the return collection is incomplete?,Contact support with the pickup reference and details of the items collected.,incomplete return collection,partial_return_pickup
+RND547,offers,How do I check whether a coupon is reusable?,Review the coupon terms for usage limits and account restrictions.,reusable coupon,coupon_usage_limit
+RND548,technical,Why is my website page opening in another language?,Check browser translation settings and the website's language selector.,wrong page language,page_language
+RND549,policies,How can I find the policy for damaged electronic items?,Review the product-specific warranty and return policy for damage-related conditions.,electronic damage policy,electronics_damage_policy
+RND550,complaints,How do I report an incorrect shipping charge?,Share your order price breakdown and explain the unexpected shipping fee.,incorrect shipping charge,shipping_charge_complaint
+RND551,accounts,How can I check the devices connected to my account?,Review the account security settings for any available device or session list.,connected devices,account_device_management
+RND552,products,How do I find a product's user manual online?,Check the product documentation section or manufacturer support resources.,product user manual,manual_lookup
+RND553,payments,What if I receive a payment request after completing checkout?,Verify the order and transaction status before responding to any additional payment request.,unexpected payment request,payment_request_verification
+RND554,shipping,Why is my parcel showing a failed sorting update?,Check the carrier tracking information and contact the carrier if the status does not change.,sorting update failed,sorting_status
+RND555,orders,How can I see whether my order has been split by quantity?,Review the shipment records associated with the order reference.,order split by quantity,split_order_tracking
+RND556,returns,How can I request clarification about a rejected return?,Review the rejection reason and contact support with the return reference.,rejected return clarification,return_rejection_query
+RND557,offers,Can I use a gift voucher and bank discount together?,Check the individual promotion conditions for rules about combining payment offers.,gift voucher bank discount,voucher_bank_offer
+RND558,technical,Why is my browser showing an unsupported version message?,Update your browser to a supported version and reload the website.,unsupported browser version,browser_update
+RND559,policies,Where can I find the policy for order data access?,Review the privacy policy and account data access instructions.,order data access,data_access_policy
+RND560,complaints,How can I report an order that was charged but never created?,Provide your payment reference and checkout details so support can investigate the missing order.,charged no order created,missing_order_complaint
+RND561,accounts,Can I update my account details after registration?,Open profile settings to edit any personal details that are available for modification.,update registered details,account_profile_update
+RND562,products,How do I check whether a product is suitable for children?,Review the manufacturer's age guidance and product safety information.,children product suitability,age_suitability
+RND563,payments,Why does my payment show an incorrect currency?,Check the payment provider's transaction details and the currency selected during checkout.,incorrect payment currency,payment_currency_issue
+RND564,shipping,Can I receive tracking updates through email?,Check your account notification settings and available shipment communication options.,email tracking updates,tracking_notifications
+RND565,orders,How can I check the number of packages in my order?,Review the shipment details and dispatch notifications for package information.,number of packages,package_count
+RND566,returns,What if the return pickup address changes unexpectedly?,Verify the pickup details and contact support to confirm the correct collection location.,pickup address changed,pickup_address_issue
+RND567,offers,Why is the discount not showing on the invoice?,Compare the invoice with the order summary and review how the promotion was applied.,discount missing invoice,invoice_discount
+RND568,technical,Why does the website show a loading symbol continuously?,Refresh the page and check your network connection and browser performance.,continuous loading,loading_error
+RND569,policies,How can I check the policy for order data privacy?,Review the published privacy policy and its section about purchase information.,order data privacy,order_privacy_policy
+RND570,complaints,How do I report a problem with a return refund calculation?,Provide the return and transaction references and explain the amount difference.,return refund calculation,return_refund_complaint
+RND571,accounts,What should I do if my account shows an unfamiliar profile picture?,Secure your account by changing the password and contact support about the unexpected profile change.,unfamiliar profile picture,account_security_issue
+RND572,products,Can I check whether a product comes with a carrying case?,Review the included accessories and package contents information.,carrying case included,accessory_check
+RND573,payments,How can I check whether a transaction was made using a wallet?,Review the transaction breakdown in your payment history or order details.,wallet transaction,wallet_payment_lookup
+RND574,shipping,What if the delivery vehicle cannot access my street?,Contact the carrier and provide alternative directions or a suitable delivery arrangement.,delivery vehicle access,delivery_access_issue
+RND575,orders,Why does my order show different item prices?,Review the item-level price breakdown and any applied promotions or adjustments.,different item prices,order_price_difference
+RND576,returns,Can I request a return for an item received as a gift?,Check the return policy and whether the order reference or purchaser details are required.,gift item return,gift_return
+RND577,offers,How do I check whether an offer has a usage limit?,Read the promotion terms for restrictions on the number of redemptions.,offer usage limit,offer_redemption_limit
+RND578,technical,Why does the website not allow me to copy an order number?,Try selecting the text manually or using the order details copy option if available.,cannot copy order number,copy_text_issue
+RND579,policies,Where can I read the policy about promotional refunds?,Review the refund and promotional terms for how discounts are handled during returns.,promotional refund policy,promotion_refund_policy
+RND580,complaints,How can I report an order confirmation sent to another person?,Contact support with your order reference and explain the incorrect notification recipient.,wrong confirmation recipient,order_email_complaint
+RND581,accounts,How can I check my account notification history?,Review the notification centre or account activity section if your service provides one.,notification history,account_notifications
+RND582,products,How do I find products with low power consumption?,Compare the energy and power specifications listed for the available products.,low power consumption,energy_efficiency
+RND583,payments,What should I do if a transaction is missing from my bank statement?,Contact your bank and check the payment provider's transaction record using the reference available.,transaction missing statement,bank_statement_issue
+RND584,shipping,How can I check the delivery partner's contact details?,Open the shipment tracking information and look for the carrier contact section.,delivery partner contact,carrier_contact_details
+RND585,orders,Can I view the order's original delivery estimate?,Check the order confirmation or previous shipment notifications for the initial estimate.,original delivery estimate,delivery_estimate_history
+RND586,returns,What should I do if my return parcel is sent to the wrong location?,Contact the return carrier and support immediately with the tracking reference.,return parcel wrong location,return_misdirection
+RND587,offers,Can I use a promotion on a product bundle?,Check the offer terms to confirm whether bundles are included or excluded.,bundle promotion,product_bundle_offer
+RND588,technical,Why is the application not sending notifications?,Check notification permissions on your device and the application's notification settings.,application notifications missing,app_notification_issue
+RND589,policies,How can I find information about the policy for gift purchases?,Review the official gift purchase and return terms before completing the transaction.,gift purchase policy,gift_purchase_policy
+RND590,complaints,How do I report a product that does not match its advertised features?,Provide the product listing and explain which advertised features are missing or different.,advertised feature mismatch,product_feature_complaint
+RND591,accounts,How can I check whether my account has two-factor protection enabled?,Open security settings and review the current two-factor authentication status.,two factor protection status,two_factor_status
+RND592,products,Why does the product listing show unavailable specifications?,The listing may not include every technical detail. Contact the seller or support for clarification.,missing specifications,product_specification_missing
+RND593,payments,Can I make a payment using a different bank account?,Select a supported payment method associated with the preferred account during checkout.,different bank account,payment_account_selection
+RND594,shipping,What if the shipment is delivered to an incorrect postal code?,Keep the tracking details and contact the carrier and support to report the destination error.,incorrect postal code delivery,postal_code_delivery_error
+RND595,orders,How can I check whether an order includes a service charge?,Review the order price breakdown and invoice for any listed service charges.,order service charge,service_charge_lookup
+RND596,returns,How do I report a product returned with missing accessories?,Document the package contents and contact support with the return reference.,missing accessories after return,return_accessory_issue
+RND597,offers,Why is my coupon not visible in the offers section?,Check whether the coupon is active and whether it is associated with your account.,coupon not visible,coupon_visibility
+RND598,technical,Why is the website showing an unexpected pop-up?,Check the website address and avoid interacting with suspicious pop-ups.,unexpected website popup,popup_security
+RND599,policies,Where can I find information about grievance escalation?,Review the official grievance or customer support policy for escalation instructions.,grievance escalation,grievance_policy
+RND600,complaints,How can I report repeated incorrect notifications?,Provide examples of the notifications and your account reference through the official support channel.,repeated incorrect notifications,notification_complaint
