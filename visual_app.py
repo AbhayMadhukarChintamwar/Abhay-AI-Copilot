@@ -1,10 +1,12 @@
+import os
 import time
 import requests
 import streamlit as st
+from datetime import datetime
 
-# =====================================================
+# =========================================================
 # 1. PAGE CONFIGURATION
-# =====================================================
+# =========================================================
 
 st.set_page_config(
     page_title="AI Customer Support Copilot",
@@ -13,459 +15,380 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# =====================================================
+# =========================================================
 # 2. API CONFIGURATION
-# =====================================================
+# =========================================================
 
-API_URL = "http://127.0.0.1:8000"
+
+def get_api_url():
+
+    # Priority 1: Streamlit Cloud Secrets
+    try:
+        if "API_URL" in st.secrets:
+            return str(st.secrets["API_URL"]).rstrip("/")
+    except Exception:
+        pass
+
+    # Priority 2: Environment variable
+    api_url = os.getenv("API_URL")
+
+    if api_url:
+        return api_url.rstrip("/")
+
+    # Priority 3: Local FastAPI server
+    return "http://127.0.0.1:8000"
+
+
+API_URL = get_api_url()
 
 HEALTH_URL = f"{API_URL}/health"
 ASK_URL = f"{API_URL}/ask"
 REBUILD_URL = f"{API_URL}/rebuild"
 
-# =====================================================
-# 3. COMPLETE PURPLE AI DESIGN
-# =====================================================
+REQUEST_TIMEOUT = 60
+
+# =========================================================
+# 3. CUSTOM CSS
+# =========================================================
 
 st.markdown(
     """
-    <style>
+<style>
 
-    /* MAIN BACKGROUND */
+.stApp {
+    background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+    color: white;
+}
 
-    .stApp {
-        background:
-            linear-gradient(
-                135deg,
-                #171033 0%,
-                #32145e 48%,
-                #7026a8 100%
-            );
-        color: white;
-    }
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #111827, #1e1b4b);
+}
 
-    [data-testid="stAppViewContainer"] {
-        background: transparent;
-    }
+.main-title {
+    font-size: 38px;
+    font-weight: 800;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
 
-    [data-testid="stHeader"] {
-        background: transparent;
-    }
+.subtitle {
+    text-align: center;
+    color: #c4b5fd;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
 
-    /* SIDEBAR */
+.metric-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
 
-    [data-testid="stSidebar"] {
-        background: #160d30;
-        border-right: 1px solid rgba(190,130,255,0.3);
-    }
+.metric-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #c4b5fd;
+}
 
-    [data-testid="stSidebar"] * {
-        color: #eee2ff;
-    }
+.metric-label {
+    color: #ddd6fe;
+    font-size: 14px;
+}
 
-    /* GENERAL TEXT */
+.stButton > button {
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 600;
+}
 
-    h1, h2, h3, p, label {
-        color: white !important;
-    }
+.stButton > button:hover {
+    background: linear-gradient(90deg, #6d28d9, #4338ca);
+    color: white;
+    border: none;
+}
 
-    /* PREMIUM HERO HEADER */
+[data-testid="stChatMessage"] {
+    background: rgba(255,255,255,0.07);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
 
-    .hero {
-        position: relative;
-        overflow: hidden;
-        padding: 45px 40px;
-        border-radius: 24px;
+div[data-testid="stChatInput"] {
+    border-radius: 12px;
+}
 
-        background:
-            radial-gradient(
-                circle at 85% 20%,
-                rgba(190, 100, 255, 0.30),
-                transparent 30%
-            ),
-            linear-gradient(
-                120deg,
-                rgba(36, 15, 75, 0.95),
-                rgba(91, 37, 145, 0.85),
-                rgba(42, 20, 95, 0.95)
-            );
-
-        border: 1px solid rgba(205,160,255,0.35);
-
-        box-shadow:
-            0 15px 50px rgba(0,0,0,0.25),
-            inset 0 0 35px rgba(180,100,255,0.08);
-
-        margin-bottom: 30px;
-    }
-
-    .hero-badge {
-        display: inline-block;
-        padding: 7px 15px;
-        border-radius: 30px;
-
-        background: rgba(190,120,255,0.16);
-        border: 1px solid rgba(220,180,255,0.35);
-
-        color: #e7caff;
-        font-size: 12px;
-        font-weight: 700;
-        letter-spacing: 1.5px;
-
-        margin-bottom: 18px;
-    }
-
-    .hero-title {
-        font-size: 43px;
-        font-weight: 800;
-        letter-spacing: -1.5px;
-        line-height: 1.2;
-
-        background: linear-gradient(
-            90deg,
-            #ffffff,
-            #e6c5ff,
-            #bd7aff
-        );
-
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-
-        margin-bottom: 15px;
-    }
-
-    .hero-description {
-        color: #e5d8fa !important;
-        font-size: 17px;
-        line-height: 1.7;
-        max-width: 750px;
-    }
-
-    .hero-highlight {
-        color: #ffffff;
-        font-weight: 700;
-    }
-
-    .hero-footer {
-        margin-top: 25px;
-        padding-top: 18px;
-
-        border-top: 1px solid rgba(255,255,255,0.15);
-
-        color: #d8c0f7;
-        font-size: 13px;
-    }
-
-    /* METRIC CARDS */
-
-    [data-testid="stMetric"] {
-        background: rgba(255,255,255,0.09);
-        padding: 18px;
-        border-radius: 15px;
-        border: 1px solid rgba(255,255,255,0.16);
-    }
-
-    [data-testid="stMetricLabel"] {
-        color: #d8c5ff !important;
-    }
-
-    [data-testid="stMetricValue"] {
-        color: white !important;
-    }
-
-    /* BUTTONS */
-
-    .stButton button {
-        background: linear-gradient(
-            90deg,
-            #8739d5,
-            #b45cf0
-        );
-
-        color: white;
-        border: 1px solid rgba(255,255,255,0.12);
-        border-radius: 10px;
-        font-weight: 600;
-        padding: 8px 16px;
-        transition: 0.2s ease;
-    }
-
-    .stButton button:hover {
-        background: linear-gradient(
-            90deg,
-            #a14be9,
-            #ca7aff
-        );
-
-        color: white;
-        border: 1px solid white;
-    }
-
-    /* CHAT MESSAGES */
-
-    [data-testid="stChatMessage"] {
-        background: rgba(255,255,255,0.08);
-        border: 1px solid rgba(255,255,255,0.12);
-        border-radius: 15px; 
-        padding: 15px;
-        margin-bottom: 12px;
-    }
-
-    /* CHAT INPUT */
-
-    [data-testid = "stBottomBlockContainer]{
-        background : red
-    }
-     
-    [data-testid="stChatInput"] {
-        background: white;
-        border-radius: 12px;
-    }
-
-    [data-testid="stChatInput"] textarea {
-        background: rgba(255,255,255,0.08);
-        color: white !important;
-    }
-
-    /* EXPANDER */
-
-    [data-testid="stExpander"] {
-        background: rgba(255,255,255,0.07);
-        border-radius: 12px;
-        border: 1px solid rgba(255,255,255,0.15);
-    }
-
-    /* WELCOME CARD */
-
-    .welcome-card {
-        background: rgba(255,255,255,0.09);
-        padding: 25px;
-        border-radius: 16px;
-        border: 1px solid rgba(255,255,255,0.15);
-        margin-bottom: 20px;
-    }
-
-    /* SOURCE CARD */
-
-    .source-card {
-        background: rgba(255,255,255,0.08);
-        border-left: 4px solid #bd79ff;
-        padding: 12px;
-        border-radius: 8px;
-        margin: 8px 0;
-        color: white;
-    }
-
-    /* FOOTER */
-
-    .footer {
-        text-align: center;
-        color: #d5c2f5;
-        padding: 25px;
-        font-size: 12px;
-    }
-
-    /* MOBILE RESPONSIVENESS */
-
-    @media (max-width: 768px) {
-
-        .hero {
-            padding: 28px 22px;
-        }
-
-        .hero-title {
-            font-size: 29px;
-        }
-
-        .hero-description {
-            font-size: 14px;
-        }
-
-    }
-
-    </style>
-    """,
+</style>
+""",
     unsafe_allow_html=True,
 )
 
-
-# =====================================================
+# =========================================================
 # 4. SESSION STATE
-# =====================================================
+# =========================================================
 
 DEFAULTS = {
     "messages": [],
     "total_questions": 0,
     "total_latency": 0.0,
     "last_latency": 0.0,
-    "pending_question": None,
+    "pending_question": "",
+    "api_status": False,
+    "api_error": "",
+    "records_loaded": 0,
+    "last_checked": None,
 }
 
 for key, value in DEFAULTS.items():
-
     if key not in st.session_state:
         st.session_state[key] = value
 
-
-# =====================================================
-# 5. BACKEND HEALTH CHECK
-# =====================================================
+# =========================================================
+# 5. API HEALTH CHECK
+# =========================================================
 
 
 def check_api():
 
     try:
-
-        response = requests.get(HEALTH_URL, timeout=5)
-
-        response.raise_for_status()
-
-        return response.json()
-
-    except (requests.RequestException, ValueError):
-
-        return None
-
-
-# =====================================================
-# 6. ASK QUESTION API
-# =====================================================
-
-
-def ask_question(question, top_k=3):
-
-    start = time.perf_counter()
-
-    try:
-
-        response = requests.post(
-            ASK_URL, json={"question": question, "top_k": top_k}, timeout=120
-        )
+        response = requests.get(HEALTH_URL, timeout=10)
 
         response.raise_for_status()
 
         data = response.json()
 
-        elapsed = (time.perf_counter() - start) * 1000
+        st.session_state.api_status = True
+        st.session_state.api_error = ""
+        st.session_state.records_loaded = data.get("records_loaded", 0)
+        st.session_state.last_checked = datetime.now()
 
-        latency = data.get("latency_ms", elapsed)
-
-        return True, data, float(latency), None
-
-    except requests.exceptions.Timeout:
-
-        return False, None, 0, "Backend request timed out."
+        return data
 
     except requests.exceptions.ConnectionError:
+        st.session_state.api_status = False
+        st.session_state.api_error = (
+            "Cannot connect to FastAPI. " "Please start your backend server."
+        )
 
-        return False, None, 0, "Cannot connect to the backend."
+    except requests.exceptions.Timeout:
+        st.session_state.api_status = False
+        st.session_state.api_error = "API request timed out."
 
-    except requests.exceptions.HTTPError as error:
+    except Exception as e:
+        st.session_state.api_status = False
+        st.session_state.api_error = str(e)
+
+    return None
+
+
+# =========================================================
+# 6. ASK QUESTION FUNCTION
+# =========================================================
+
+
+def ask_question(question, top_k=3):
+
+    payload = {"question": question, "top_k": top_k}
+
+    try:
+
+        start_time = time.time()
+
+        response = requests.post(ASK_URL, json=payload, timeout=REQUEST_TIMEOUT)
+
+        response.raise_for_status()
+
+        data = response.json()
+
+        latency = time.time() - start_time
+
+        # Support common FastAPI response field names
+        answer = (
+            data.get("answer")
+            or data.get("response")
+            or data.get("result")
+            or data.get("message")
+        )
+
+        if isinstance(answer, dict):
+            answer = answer.get("answer", str(answer))
+
+        if not answer:
+            answer = "The API returned an empty answer."
+
+        sources = data.get("sources") or data.get("documents") or []
+
+        st.session_state.total_questions += 1
+        st.session_state.total_latency += latency
+        st.session_state.last_latency = latency
+
+        return {
+            "answer": str(answer),
+            "sources": sources,
+            "latency": latency,
+            "success": True,
+        }
+
+    except requests.exceptions.ConnectionError:
+        return {
+            "answer": "Cannot connect to the FastAPI backend. Please check whether the backend is running.",
+            "sources": [],
+            "latency": 0,
+            "success": False,
+        }
+
+    except requests.exceptions.Timeout:
+        return {
+            "answer": "The backend took too long to respond. Please try again.",
+            "sources": [],
+            "latency": 0,
+            "success": False,
+        }
+
+    except requests.exceptions.HTTPError as e:
+        error_message = "The backend returned an error."
 
         try:
-            detail = response.json().get("detail", str(error))
-        except ValueError:
-            detail = str(error)
+            error_message = response.json().get("detail", error_message)
+        except Exception:
+            pass
 
-        return False, None, 0, detail
+        return {
+            "answer": str(error_message),
+            "sources": [],
+            "latency": 0,
+            "success": False,
+        }
 
-    except (requests.RequestException, ValueError) as error:
+    except Exception as e:
+        return {
+            "answer": f"Unexpected error: {str(e)}",
+            "sources": [],
+            "latency": 0,
+            "success": False,
+        }
 
-        return False, None, 0, str(error)
 
-
-# =====================================================
+# =========================================================
 # 7. REBUILD KNOWLEDGE BASE
-# =====================================================
+# =========================================================
 
 
 def rebuild_knowledge_base():
 
-    response = requests.post(REBUILD_URL, timeout=300)
+    try:
 
-    response.raise_for_status()
+        response = requests.post(REBUILD_URL, timeout=REQUEST_TIMEOUT)
 
-    return response.json()
+        response.raise_for_status()
 
+        return True, response.json()
 
-# =====================================================
-# 8. SOURCE DISPLAY
-# =====================================================
+    except requests.exceptions.ConnectionError:
+        return False, "Cannot connect to FastAPI backend."
 
+    except requests.exceptions.Timeout:
+        return False, "Rebuild request timed out."
 
-def display_sources(sources):
-
-    if not sources:
-
-        st.caption("No source information returned.")
-
-        return
-
-    if isinstance(sources, dict):
-
-        sources = [sources]
-
-    if isinstance(sources, str):
-
-        st.write(sources)
-
-        return
-
-    if not isinstance(sources, list):
-
-        st.write(sources)
-
-        return
-
-    with st.expander(f"📚 View Sources ({len(sources)})"):
-
-        for index, source in enumerate(sources, 1):
-
-            if isinstance(source, dict):
-
-                source_id = source.get("id", "N/A")
-
-                filename = source.get("source", "N/A")
-
-                category = source.get("category", "N/A")
-
-                score = source.get("score", "N/A")
-
-                st.markdown(
-                    f"""
-                    <div class="source-card">
-
-                        <b>Source {index}</b><br>
-
-                        ID: {source_id}<br>
-
-                        File: {filename}<br>
-
-                        Category: {category}<br>
-
-                        Score: {score}
-
-                    </div>
-                    """,
-                    unsafe_allow_html=True,
-                )
-
-            else:
-
-                st.write(source)
+    except Exception as e:
+        return False, str(e)
 
 
-# =====================================================
-# 9. GET BACKEND STATUS
-# =====================================================
+# =========================================================
+# 8. HEADER
+# =========================================================
 
-health = check_api()
+st.markdown(
+    '<div class="main-title">🤖 AI Customer Support Copilot</div>',
+    unsafe_allow_html=True,
+)
 
-api_online = health is not None
+st.markdown(
+    '<div class="subtitle">Grounded AI-powered customer support assistant</div>',
+    unsafe_allow_html=True,
+)
 
-records_loaded = health.get("records_loaded", 0) if health else 0
+# =========================================================
+# 9. SIDEBAR
+# =========================================================
 
-dense_enabled = health.get("dense_retrieval_enabled", False) if health else False
+with st.sidebar:
+
+    st.title("⚙️ Control Panel")
+
+    st.markdown("---")
+
+    st.subheader("🔌 Backend Status")
+
+    if st.button("Check API Connection", use_container_width=True):
+        check_api()
+
+    if st.session_state.api_status:
+        st.success("Backend Connected")
+    else:
+        st.error("Backend Disconnected")
+
+        if st.session_state.api_error:
+            st.caption(st.session_state.api_error)
+
+    st.caption(f"API URL: {API_URL}")
+
+    st.markdown("---")
+
+    st.subheader("🔍 Retrieval Settings")
+
+    top_k = st.slider(
+        "Number of retrieved documents", min_value=1, max_value=10, value=3
+    )
+
+    st.markdown("---")
+
+    st.subheader("📚 Knowledge Base")
+
+    st.metric("Loaded Records", st.session_state.records_loaded)
+
+    if st.button("🔄 Reload Knowledge Base", use_container_width=True):
+
+        with st.spinner("Rebuilding knowledge base..."):
+
+            success, result = rebuild_knowledge_base()
+
+        if success:
+            st.success("Knowledge base rebuilt successfully!")
+            check_api()
+            st.rerun()
+        else:
+            st.error(str(result))
+
+    st.markdown("---")
+
+    st.subheader("💬 Conversation")
+
+    if st.button("🗑️ Clear Conversation", use_container_width=True):
+
+        st.session_state.messages = []
+        st.rerun()
+
+    st.markdown("---")
+
+    st.caption("AI Customer Support Copilot")
+    st.caption("Streamlit + FastAPI + TF-IDF")
+
+# =========================================================
+# 10. INITIAL API CHECK
+# =========================================================
+
+if not st.session_state.last_checked:
+    check_api()
+
+# =========================================================
+# 11. DASHBOARD METRICS
+# =========================================================
 
 average_latency = (
     st.session_state.total_latency / st.session_state.total_questions
@@ -473,229 +396,82 @@ average_latency = (
     else 0
 )
 
-
-# =====================================================
-# 10. SIDEBAR
-# =====================================================
-
-with st.sidebar:
-
-    st.title("🤖 Abhay AI Copilot")
-
-    st.caption("Customer Support Intelligence")
-
-    st.divider()
-
-    if api_online:
-
-        st.success("🟢 Backend Connected")
-
-    else:
-
-        st.error("🔴 Backend Disconnected")
-
-    st.write(
-        "Retrieval Mode:", "Dense Retrieval" if dense_enabled else "Standard Retrieval"
-    )
-
-    st.divider()
-
-    st.subheader("📊 Session Analytics")
-
-    st.metric("Total Questions", st.session_state.total_questions)
-
-    st.metric("Average Response", f"{average_latency:.0f} ms")
-
-    st.metric("Last Response", f"{st.session_state.last_latency:.0f} ms")
-
-    st.divider()
-
-    if st.button("🔄 Reload Knowledge Base", use_container_width=True):
-
-        if not api_online:
-
-            st.error("Backend is not connected.")
-
-        else:
-
-            try:
-
-                with st.spinner("Reloading datasets..."):
-
-                    result = rebuild_knowledge_base()
-
-                st.success(
-                    "Knowledge base reloaded! "
-                    f"Records: {result.get('records_loaded', 'Updated')}"
-                )
-
-                st.rerun()
-
-            except requests.RequestException as error:
-
-                st.error(f"Reload failed: {error}")
-
-    if st.button("🗑️ Clear Conversation", use_container_width=True):
-
-        st.session_state.messages = []
-        st.session_state.total_questions = 0
-        st.session_state.total_latency = 0.0
-        st.session_state.last_latency = 0.0
-        st.session_state.pending_question = None
-
-        st.rerun()
-
-    if st.button("🔍 Check API Status", use_container_width=True):
-
-        st.rerun()
-
-
-# =====================================================
-# 11. PREMIUM AI HERO HEADER
-# =====================================================
-
-st.markdown(
-    """
-    <div class="hero">
-
-    <div class="hero-badge">
-        ✦ INTELLIGENT AI SUPPORT PLATFORM
-    </div>
-
-    <div class="hero-title">
-        🤖 AI Customer Support Copilot with Abhay
-    </div>
-
-    <div class="hero-description">
-        Your intelligent support assistant, powered by
-    <span class="hero-highlight">
-        Retrieval-Augmented Generation (RAG)
-    </span>,
-        designed to deliver relevant, knowledge-grounded answers.
-    <br><br>
-        Get assistance with
-    <span class="hero-highlight">
-            Products · Orders · Payments · Shipping · Refunds · Policies
-    </span>
-        — all in one place.
-    </div>
-
-    <div class="hero-footer">
-        ✨ AI-Powered &nbsp; | &nbsp;
-        📚 Knowledge-Based &nbsp; | &nbsp;
-        ⚡ Real-Time Responses
-    </div>
-
-    </div>
-        """,
-    unsafe_allow_html=True,
-)
-
-
-# =====================================================
-# 12. DASHBOARD OVERVIEW
-# =====================================================
-
-st.subheader("📊 Dashboard Overview")
-
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
-
-    st.metric("Questions Asked", st.session_state.total_questions)
-
-with col2:
-
-    st.metric("Knowledge Records", records_loaded)
-
-with col3:
-
-    st.metric("Average Latency", f"{average_latency:.0f} ms")
-
-with col4:
-
-    st.metric("API Status", "Online" if api_online else "Offline")
-
-st.divider()
-
-
-# =====================================================
-# 13. CHAT SECTION
-# =====================================================
-
-st.subheader("💬 Customer Support Chat")
-
-
-# =====================================================
-# 14. WELCOME SCREEN
-# =====================================================
-
-if not st.session_state.messages:
-
     st.markdown(
-        """
-        <div class="welcome-card">
-
-        <h3>👋 Welcome to your AI Copilot!</h3>
-
-        <p>
-            I can help you find answers from your
-            customer support knowledge base.
-        </p>
-
-        <p>
-            Select a suggested question below or
-            type your own question.
-        </p>
-
-         </div>
+        f"""
+        <div class="metric-card">
+            <div class="metric-value">{st.session_state.total_questions}</div>
+            <div class="metric-label">Questions Asked</div>
+        </div>
         """,
         unsafe_allow_html=True,
     )
 
-    st.subheader("✨ Suggested Questions")
+with col2:
+    st.markdown(
+        f"""
+        <div class="metric-card">
+            <div class="metric-value">{st.session_state.records_loaded}</div>
+            <div class="metric-label">Knowledge Records</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
-    suggestions = [
-        "How can I track my order?",
-        "What is the refund policy?",
-        "How can I check product availability?",
-        "How do I apply a coupon?",
-        "What payment methods are supported?",
-        "How can I return a product?",
-    ]
+with col3:
+    st.markdown(
+        f"""
+        <div class="metric-card">
+            <div class="metric-value">{st.session_state.last_latency:.2f}s</div>
+            <div class="metric-label">Last Response Time</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
-    for i in range(0, len(suggestions), 2):
+with col4:
+    st.markdown(
+        f"""
+        <div class="metric-card">
+            <div class="metric-value">{average_latency:.2f}s</div>
+            <div class="metric-label">Average Response Time</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
-        col1, col2 = st.columns(2)
+st.markdown("---")
 
-        with col1:
+# =========================================================
+# 12. SUGGESTED QUESTIONS
+# =========================================================
 
-            question = suggestions[i]
+st.subheader("💡 Suggested Questions")
 
-            if st.button(question, key=f"suggestion_{i}", use_container_width=True):
+suggestions = [
+    "How can I reset my password?",
+    "How long is the password reset link valid?",
+    "What is your refund policy?",
+    "I have an issue with my payment.",
+    "How can I contact customer support?",
+]
 
-                st.session_state.pending_question = question
+suggestion_columns = st.columns(3)
 
-                st.rerun()
+for index, question in enumerate(suggestions):
 
-        if i + 1 < len(suggestions):
+    with suggestion_columns[index % 3]:
 
-            with col2:
+        if st.button(question, key=f"suggestion_{index}", use_container_width=True):
+            st.session_state.pending_question = question
 
-                question = suggestions[i + 1]
+# =========================================================
+# 13. DISPLAY CHAT HISTORY
+# =========================================================
 
-                if st.button(
-                    question, key=f"suggestion_{i+1}", use_container_width=True
-                ):
-
-                    st.session_state.pending_question = question
-
-                    st.rerun()
-
-
-# =====================================================
-# 15. CHAT HISTORY
-# =====================================================
+st.subheader("💬 Customer Support Chat")
 
 for message in st.session_state.messages:
 
@@ -706,32 +482,44 @@ for message in st.session_state.messages:
         if message["role"] == "assistant":
 
             if message.get("latency") is not None:
+                st.caption(f"Response time: {message['latency']:.2f} seconds")
 
-                st.caption(f"⏱️ Response time: " f"{message['latency']:.0f} ms")
+            sources = message.get("sources", [])
 
-            if message.get("sources"):
+            if sources:
 
-                display_sources(message["sources"])
+                with st.expander("📚 View Sources"):
 
+                    for index, source in enumerate(sources, start=1):
 
-# =====================================================
-# 16. CHAT INPUT
-# =====================================================
+                        if isinstance(source, dict):
+                            st.markdown(f"**Source {index}**")
+                            st.write(
+                                source.get("content") or source.get("text") or source
+                            )
+                        else:
+                            st.write(source)
 
-typed_question = st.chat_input("Ask your customer support question...")
+# =========================================================
+# 14. CHAT INPUT
+# =========================================================
 
-question = typed_question
+chat_question = st.chat_input("Ask your customer support question...")
+
+question = None
 
 if st.session_state.pending_question:
 
     question = st.session_state.pending_question
+    st.session_state.pending_question = ""
 
-    st.session_state.pending_question = None
+elif chat_question:
 
+    question = chat_question
 
-# =====================================================
-# 17. PROCESS USER QUESTION
-# =====================================================
+# =========================================================
+# 15. PROCESS QUESTION
+# =========================================================
 
 if question:
 
@@ -739,100 +527,68 @@ if question:
 
     if len(question) < 3:
 
-        st.warning("Please enter a meaningful question.")
+        st.warning("Please enter at least 3 characters.")
 
-    elif len(question) > 500:
+    elif len(question) > 1000:
 
-        st.warning("Question must not exceed 500 characters.")
-
-    elif not api_online:
-
-        st.error(
-            "Backend is disconnected. Start your FastAPI server " "and refresh the app."
-        )
+        st.warning("Question cannot exceed 1000 characters.")
 
     else:
 
         st.session_state.messages.append({"role": "user", "content": question})
 
         with st.chat_message("user"):
-
             st.markdown(question)
 
         with st.chat_message("assistant"):
 
-            with st.spinner("🤖 Copilot is searching for an answer..."):
+            with st.spinner("Searching knowledge base and generating answer..."):
 
-                success, data, latency, error = ask_question(question, top_k=3)
+                result = ask_question(question, top_k)
 
-            if success:
+            st.markdown(result["answer"])
 
-                answer = data.get("answer", "No answer was returned by the backend.")
+            if result["success"]:
 
-                sources = data.get("sources", [])
+                st.caption(f"Response time: {result['latency']:.2f} seconds")
 
-                status = data.get("status", "success")
+            if result["sources"]:
 
-                st.markdown(answer)
+                with st.expander("📚 View Sources"):
 
-                st.caption(f"⏱️ Response time: {latency:.0f} ms")
+                    for index, source in enumerate(result["sources"], start=1):
 
-                if sources:
+                        if isinstance(source, dict):
+                            st.markdown(f"**Source {index}**")
+                            st.write(
+                                source.get("content") or source.get("text") or source
+                            )
+                        else:
+                            st.write(source)
 
-                    display_sources(sources)
+        st.session_state.messages.append(
+            {
+                "role": "assistant",
+                "content": result["answer"],
+                "sources": result["sources"],
+                "latency": result["latency"],
+            }
+        )
 
-                # UPDATE ANALYTICS
+        st.rerun()
 
-                st.session_state.total_questions += 1
+# =========================================================
+# 16. FOOTER
+# =========================================================
 
-                st.session_state.total_latency += latency
-
-                st.session_state.last_latency = latency
-
-                # SAVE ASSISTANT RESPONSE
-
-                st.session_state.messages.append(
-                    {
-                        "role": "assistant",
-                        "content": answer,
-                        "sources": sources,
-                        "latency": latency,
-                        "status": status,
-                    }
-                )
-
-            else:
-
-                error_message = (
-                    "Sorry, I could not process your question. " f"Details: {error}"
-                )
-
-                st.error(error_message)
-
-                st.session_state.messages.append(
-                    {
-                        "role": "assistant",
-                        "content": error_message,
-                        "sources": [],
-                        "latency": None,
-                    }
-                )
-
-
-# =====================================================
-# 18. FOOTER
-# =====================================================
+st.markdown("---")
 
 st.markdown(
     """
-    <div class="footer">
-
-    AI Customer Support Copilot
-
-    <br>
-
-    Powered by FastAPI | Python | Streamlit | RAG | Build by ❤️ with Abhay
-
+    <div style="text-align:center; color:#c4b5fd;">
+        Built with Streamlit, FastAPI, Python and TF-IDF
+        <br>
+        AI Customer Support Copilot
     </div>
     """,
     unsafe_allow_html=True,
