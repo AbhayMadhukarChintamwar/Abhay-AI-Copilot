@@ -1,309 +1,11 @@
-# import json
-# import time
-# import uuid
-# import re
-# from pathlib import Path
-
-# from fastapi import FastAPI, HTTPException
-# from fastapi.middleware.cors import CORSMiddleware
-# from pydantic import BaseModel, Field
-
-# from TF_IDF_retriever import retriver
-# from Build_Prompt import llm, answer_question
-
-# # ==========================================
-# # 1. CONFIGURATION
-# # ==========================================
-
-# LOG_DIR = Path("logs")
-# LOG_DIR.mkdir(exist_ok=True)
-
-# LOG_FILE = LOG_DIR / "support_logs.jsonl"
-
-# logs = []
-
-
-# # ==========================================
-# # 2. PII REDACTION
-# # ==========================================
-
-# PII_PATTERNS = {
-#     "EMAIL": r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+",
-#     "PHONE": r"(?<!\d)(?:\+91[- ]?)?[6-9]\d{9}(?!\d)",
-#     "CARD": r"(?<!\d)\d(?:[ -]?\d){12,15}(?!\d)",
-# }
-
-
-# def redact(text):
-
-#     for label, pattern in PII_PATTERNS.items():
-
-#         text = re.sub(pattern, f"[{label}]", text)
-
-#     return text
-
-
-# # ==========================================
-# # 3. REQUEST MODEL
-# # ==========================================
-
-
-# class AskRequest(BaseModel):
-
-#     question: str = Field(min_length=3, max_length=500)
-
-
-# # ==========================================
-# # 4. CREATE FASTAPI APPLICATION
-# # ==========================================
-
-
-# def create_support_app(retriver, llm, log_sink):
-
-#     app = FastAPI(
-#         title="AI Customer Support Copilot",
-#         description="AI-powered customer support API",
-#         version="1.0.0",
-#     )
-
-#     # CORS configuration
-#     app.add_middleware(
-#         CORSMiddleware,
-#         allow_origins=["*"],
-#         allow_credentials=False,
-#         allow_methods=["*"],
-#         allow_headers=["*"],
-#     )
-
-#     # ======================================
-#     # HEALTH CHECK
-#     # ======================================
-
-#     @app.get("/health")
-#     def health():
-
-#         return {"status": "healthy", "message": "AI Support API is running"}
-
-#     # ======================================
-#     # ASK API
-#     # ======================================
-
-#     @app.post("/ask")
-#     def ask(req: AskRequest):
-
-#         start = time.perf_counter()
-
-#         request_id = str(uuid.uuid4())
-
-#         # Redact sensitive information
-#         question = redact(req.question)
-
-#         try:
-
-#             # Generate answer
-#             result = answer_question(question, retriver, llm)
-
-#             latency = round((time.perf_counter() - start) * 1000, 2)
-
-#             response = {
-#                 "request_id": request_id,
-#                 "status": result["status"],
-#                 "answer": result["answer"],
-#                 "sources": result["sources"],
-#                 "latency_ms": latency,
-#             }
-
-#             # Log request
-#             log_entry = {
-#                 "request_id": request_id,
-#                 "question": question,
-#                 "status": result["status"],
-#                 "sources": result["sources"],
-#                 "reason": result.get("reason"),
-#                 "latency_ms": latency,
-#             }
-
-#             log_sink.append(log_entry)
-
-#             with open(LOG_FILE, "a", encoding="utf-8") as file:
-
-#                 file.write(json.dumps(log_entry) + "\n")
-
-#             return response
-
-#         except Exception as e:
-
-#             latency = round((time.perf_counter() - start) * 1000, 2)
-
-#             error_log = {
-#                 "request_id": request_id,
-#                 "question": question,
-#                 "status": "error",
-#                 "reason": str(e),
-#                 "latency_ms": latency,
-#             }
-
-#             log_sink.append(error_log)
-
-#             with open(LOG_FILE, "a", encoding="utf-8") as file:
-
-#                 file.write(json.dumps(error_log) + "\n")
-
-#             raise HTTPException(
-#                 status_code=500, detail="Unable to process your question."
-#             )
-
-#     return app
-
-
-# # ==========================================
-# # 5. APPLICATION INSTANCE
-# # ==========================================
-
-# app = create_support_app(retriver, llm, logs)
-
-
-# # ==========================================
-# # 6. RUN APPLICATION
-# # ==========================================
-
-# if __name__ == "__main__":
-
-#     import uvicorn
-
-#     uvicorn.run("API_Serve:app", host="127.0.0.1", port=8000, reload=True)
-
-
-# import json
-# import re
-# import time
-# import uuid
-# from pathlib import Path
-
-# from fastapi import FastAPI, HTTPException
-# from fastapi.middleware.cors import CORSMiddleware
-# from pydantic import BaseModel, Field
-
-# from TF_IDF_retriever import retriver, build_retriever
-# from Build_Prompt import llm, answer_question
-
-# BASE_DIR = Path(__file__).resolve().parent
-# LOG_DIR = BASE_DIR / "logs"
-# LOG_DIR.mkdir(exist_ok=True)
-# LOG_FILE = LOG_DIR / "support_logs.jsonl"
-
-# PII_PATTERNS = {
-#     "EMAIL": r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+",
-#     "PHONE": r"(?<!\d)(?:\+91[- ]?)?[6-9]\d{9}(?!\d)",
-#     "CARD": r"(?<!\d)\d(?:[ -]?\d){12,15}(?!\d)",
-# }
-
-
-# def redact(text):
-#     for label, pattern in PII_PATTERNS.items():
-#         text = re.sub(pattern, f"[{label}]", text)
-#     return text
-
-
-# class AskRequest(BaseModel):
-#     question: str = Field(min_length=3, max_length=1000)
-#     top_k: int = Field(default=3, ge=1, le=10)
-
-
-# app = FastAPI(
-#     title="AI Customer Support Copilot",
-#     description="Multi-domain support assistant backed by the supplied CSV datasets.",
-#     version="2.0.0",
-# )
-# app.add_middleware(
-#     CORSMiddleware,
-#     allow_origins=["http://localhost:8501", "http://127.0.0.1:8501"],
-#     allow_credentials=False,
-#     allow_methods=["GET", "POST"],
-#     allow_headers=["*"],
-# )
-
-
-# @app.get("/health")
-# def health():
-#     return {
-#         "status": "healthy",
-#         "message": "AI Support API is running",
-#         "records_loaded": len(retriver.chunks),
-#         "dense_retrieval_enabled": retriver.dense_enabled,
-#     }
-
-
-# @app.post("/ask")
-# def ask(req: AskRequest):
-#     start = time.perf_counter()
-#     request_id = str(uuid.uuid4())
-#     question = redact(req.question)
-#     try:
-#         result = answer_question(question, retriver, llm, k=req.top_k)
-#         latency = round((time.perf_counter() - start) * 1000, 2)
-#         log_entry = {
-#             "request_id": request_id,
-#             "question": question,
-#             "status": result.get("status"),
-#             "sources": result.get("sources", []),
-#             "reason": result.get("reason"),
-#             "latency_ms": latency,
-#         }
-#         with LOG_FILE.open("a", encoding="utf-8") as file:
-#             file.write(json.dumps(log_entry, ensure_ascii=False) + "\n")
-#         return {
-#             "request_id": request_id,
-#             "status": result["status"],
-#             "answer": result["answer"],
-#             "sources": result["sources"],
-#             "latency_ms": latency,
-#         }
-#     except Exception as exc:
-#         latency = round((time.perf_counter() - start) * 1000, 2)
-#         with LOG_FILE.open("a", encoding="utf-8") as file:
-#             file.write(
-#                 json.dumps(
-#                     {
-#                         "request_id": request_id,
-#                         "question": question,
-#                         "status": "error",
-#                         "reason": str(exc),
-#                         "latency_ms": latency,
-#                     },
-#                     ensure_ascii=False,
-#                 )
-#                 + "\n"
-#             )
-#         raise HTTPException(status_code=500, detail="Unable to process your question.")
-
-
-# @app.post("/rebuild")
-# def rebuild():
-#     global retriver
-#     try:
-#         retriver = build_retriever()
-#         return {
-#             "status": "success",
-#             "records_loaded": len(retriver.chunks),
-#             "dense_retrieval_enabled": retriver.dense_enabled,
-#         }
-#     except Exception as exc:
-#         raise HTTPException(status_code=500, detail=str(exc))
-
-
-# if __name__ == "__main__":
-#     import uvicorn
-
-#     uvicorn.run("API_Serve:app", host="127.0.0.1", port=8000, reload=True)
-
-
 import json
 import re
 import time
 import uuid
 import inspect
 import logging
+import os
+
 
 from pathlib import Path
 
@@ -318,6 +20,7 @@ from Build_Prompt import llm, answer_question
 # ============================================================
 # 1. CONFIGURATION
 # ============================================================
+
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -434,14 +137,19 @@ app = FastAPI(
 )
 
 
+FRONTEND_URL = os.getenv("FRONTEND_URL", "")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:8501", "http://127.0.0.1:8501"],
+    allow_origins=(
+        ["http://localhost:8501", "http://127.0.0.1:8501", FRONTEND_URL]
+        if FRONTEND_URL
+        else ["http://localhost:8501", "http://127.0.0.1:8501"]
+    ),
     allow_credentials=False,
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
-
 
 # ============================================================
 # 7. HEALTH CHECK
@@ -563,9 +271,8 @@ def rebuild():
 # ============================================================
 # 10. RUN APPLICATION
 # ============================================================
-
 if __name__ == "__main__":
-
     import uvicorn
+    import os
 
-    uvicorn.run("API_Serve:app", host="127.0.0.1", port=8000, reload=True)
+    uvicorn.run("API_Serve:app", host="0.0.0.0", port=int(os.environ.get("PORT", 8000)))
