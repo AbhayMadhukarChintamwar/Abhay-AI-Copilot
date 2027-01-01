@@ -309,7 +309,7 @@ st.markdown(
 )
 
 st.markdown(
-    '<div class="subtitle">Grounded AI-powered customer support assistant</div>',
+    '<div class="subtitle"> Grounded AI, Powered by Abhay, Driven by Care.</div>',
     unsafe_allow_html=True,
 )
 
@@ -336,15 +336,9 @@ with st.sidebar:
         if st.session_state.api_error:
             st.caption(st.session_state.api_error)
 
-    st.caption(f"API URL: {API_URL}")
-
     st.markdown("---")
 
-    st.subheader("🔍 Retrieval Settings")
-
-    top_k = st.slider(
-        "Number of retrieved documents", min_value=1, max_value=10, value=3
-    )
+    top_k = 4
 
     st.markdown("---")
 
@@ -376,8 +370,7 @@ with st.sidebar:
 
     st.markdown("---")
 
-    st.caption("AI Customer Support Copilot")
-    st.caption("Streamlit + FastAPI + TF-IDF")
+    st.caption(" AI Customer Support Copilot ")
 
 # =========================================================
 # 10. INITIAL API CHECK
@@ -447,26 +440,126 @@ st.markdown("---")
 # =========================================================
 # 12. SUGGESTED QUESTIONS
 # =========================================================
+# =========================================================
+# 12. RANDOM QUESTIONS FROM ALL DATASET CSV FILES
+# =========================================================
+
+import pandas as pd
+import random
+from pathlib import Path
 
 st.subheader("💡 Suggested Questions")
 
-suggestions = [
-    "How can I reset my password?",
-    "How long is the password reset link valid?",
-    "What is your refund policy?",
-    "I have an issue with my payment.",
-    "How can I contact customer support?",
-]
+# Get dataset folder relative to app.py
+DATASET_DIR = Path(__file__).resolve().parent / "datasets"
 
-suggestion_columns = st.columns(3)
 
-for index, question in enumerate(suggestions):
+@st.cache_data
+def load_suggested_questions():
 
-    with suggestion_columns[index % 3]:
+    all_questions = []
+    loaded_files = []
+    skipped_files = []
 
-        if st.button(question, key=f"suggestion_{index}", use_container_width=True):
-            st.session_state.pending_question = question
+    # Find all CSV files, including subfolders
+    csv_files = list(DATASET_DIR.rglob("*.csv"))
 
+    for csv_file in csv_files:
+
+        try:
+            df = pd.read_csv(
+                csv_file, encoding="utf-8-sig", engine="python", on_bad_lines="skip"
+            )
+
+            # Normalize column names
+            df.columns = df.columns.astype(str).str.strip().str.lower()
+
+            # Extract question column
+            if "question" in df.columns:
+
+                questions = df["question"].dropna().astype(str).str.strip()
+
+                valid_questions = [
+                    q
+                    for q in questions
+                    if len(q) >= 3 and q.lower() not in ["nan", "none"]
+                ]
+
+                all_questions.extend(valid_questions)
+
+                loaded_files.append(
+                    f"{csv_file.name}: {len(valid_questions)} questions"
+                )
+
+            else:
+                skipped_files.append(f"{csv_file.name}: No question column")
+
+        except Exception as e:
+
+            skipped_files.append(f"{csv_file.name}: {str(e)}")
+
+    # Remove duplicate questions
+    all_questions = list(dict.fromkeys(all_questions))
+
+    return all_questions, loaded_files, skipped_files
+
+
+try:
+
+    if not DATASET_DIR.exists():
+        st.error(f"Dataset folder not found: {DATASET_DIR}")
+
+    else:
+
+        all_questions, loaded_files, skipped_files = load_suggested_questions()
+
+        if all_questions:
+
+            # Initialize suggestions
+            if "suggestions" not in st.session_state:
+
+                st.session_state.suggestions = random.sample(
+                    all_questions, min(6, len(all_questions))
+                )
+
+            col1, col2 = st.columns([6, 1])
+
+            # with col1:
+            #     st.caption(f"Random questions from {len(loaded_files)} CSV files")
+
+            with col2:
+
+                if st.button("🔄 Refresh"):
+
+                    st.session_state.suggestions = random.sample(
+                        all_questions, min(5, len(all_questions))
+                    )
+
+                    st.rerun()
+
+            suggestion_columns = st.columns(3)
+
+            for index, question in enumerate(st.session_state.suggestions):
+
+                with suggestion_columns[index % 3]:
+
+                    if st.button(
+                        question, key=f"suggestion_{index}", use_container_width=True
+                    ):
+
+                        st.session_state.pending_question = question
+                        st.rerun()
+
+        else:
+
+            st.warning("No questions found in your CSV files.")
+
+        # Dataset debugging information
+
+
+except Exception as e:
+
+    st.error(f"Error loading suggested questions: {e}")
 # =========================================================
 # 13. DISPLAY CHAT HISTORY
 # =========================================================
@@ -586,9 +679,10 @@ st.markdown("---")
 st.markdown(
     """
     <div style="text-align:center; color:#c4b5fd;">
-        Built with Streamlit, FastAPI, Python and TF-IDF
+       Crafted with ❤️ by Abhay
         <br>
-        AI Customer Support Copilot
+        AI Customer Support Copilot  |
+        Intelligent Support. Genuine Care.
     </div>
     """,
     unsafe_allow_html=True,
