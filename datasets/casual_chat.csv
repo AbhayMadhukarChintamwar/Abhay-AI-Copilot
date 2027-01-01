@@ -1,13 +1,12 @@
-
 id,category,question,answer,keywords,intent
 CPB001,greeting,Hello,"Hello! How can I help you today?",hello hi greeting,greeting
-CPB002,greeting,Hi,"Hi! Nice to hear from you. What can I do for you?",hi hello,greeting
+CPB002,greeting,Hi | Hii | Hello | Hiii | hii ,"Hi! Nice to hear from you. What can I do for you?",hi hello,greeting
 CPB003,greeting,Hey,"Hey! How's your day going?",hey casual greeting,greeting
 CPB004,greeting,Good morning,"Good morning! I hope you have a wonderful day. How can I assist you?",good morning,greeting
 CPB005,greeting,Good afternoon,"Good afternoon! What can I help you with today?",good afternoon,greeting
 CPB006,greeting,Good evening,"Good evening! How can I make your day easier?",good evening,greeting
 CPB007,greeting,Good night,"Good night! Have a peaceful and restful sleep.",good night farewell,greeting
-CPB008,greeting,How are you?,"I'm doing great, thank you for asking! How are you?",how are you wellbeing,greeting
+CPB008,greeting,How are you? | how are you,"I'm doing great, thank you for asking! How are you?",how are you wellbeing,greeting
 CPB009,greeting,How are you doing?,"I'm doing well and ready to help. How about you?",how are you doing,greeting
 CPB010,greeting,How is your day?,"My day is going well! I'm enjoying our conversation.",how is your day,greeting
 CPB011,greeting,What's up?,"Not much! I'm here and ready to chat or help you with something.",whats up casual,greeting

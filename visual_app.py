@@ -678,7 +678,7 @@ st.markdown("---")
 
 st.markdown(
     """
-    <div style="text-align:center; color:#c4b5fd;">
+    <div style="text-align:center; color:#c4b5fd;"> 
        Crafted with ❤️ by Abhay
         <br>
         AI Customer Support Copilot  |
