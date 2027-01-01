@@ -4,10 +4,6 @@ import requests
 import streamlit as st
 from datetime import datetime
 
-# =========================================================
-# 1. PAGE CONFIGURATION
-# =========================================================
-
 st.set_page_config(
     page_title="AI Customer Support Copilot",
     page_icon="🤖",
@@ -15,27 +11,20 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# =========================================================
-# 2. API CONFIGURATION
-# =========================================================
-
 
 def get_api_url():
 
-    # Priority 1: Streamlit Cloud Secrets
     try:
         if "API_URL" in st.secrets:
             return str(st.secrets["API_URL"]).rstrip("/")
     except Exception:
         pass
 
-    # Priority 2: Environment variable
     api_url = os.getenv("API_URL")
 
     if api_url:
         return api_url.rstrip("/")
 
-    # Priority 3: Local FastAPI server
     return "http://127.0.0.1:8000"
 
 
@@ -47,9 +36,6 @@ REBUILD_URL = f"{API_URL}/rebuild"
 
 REQUEST_TIMEOUT = 60
 
-# =========================================================
-# 3. CUSTOM CSS
-# =========================================================
 
 st.markdown(
     """
@@ -128,9 +114,6 @@ div[data-testid="stChatInput"] {
     unsafe_allow_html=True,
 )
 
-# =========================================================
-# 4. SESSION STATE
-# =========================================================
 
 DEFAULTS = {
     "messages": [],
@@ -147,10 +130,6 @@ DEFAULTS = {
 for key, value in DEFAULTS.items():
     if key not in st.session_state:
         st.session_state[key] = value
-
-# =========================================================
-# 5. API HEALTH CHECK
-# =========================================================
 
 
 def check_api():
@@ -184,11 +163,6 @@ def check_api():
         st.session_state.api_error = str(e)
 
     return None
-
-
-# =========================================================
-# 6. ASK QUESTION FUNCTION
-# =========================================================
 
 
 def ask_question(question, top_k=3):
@@ -274,11 +248,6 @@ def ask_question(question, top_k=3):
         }
 
 
-# =========================================================
-# 7. REBUILD KNOWLEDGE BASE
-# =========================================================
-
-
 def rebuild_knowledge_base():
 
     try:
@@ -299,10 +268,6 @@ def rebuild_knowledge_base():
         return False, str(e)
 
 
-# =========================================================
-# 8. HEADER
-# =========================================================
-
 st.markdown(
     '<div class="main-title">🤖 AI Customer Support Copilot</div>',
     unsafe_allow_html=True,
@@ -313,9 +278,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# =========================================================
-# 9. SIDEBAR
-# =========================================================
 
 with st.sidebar:
 
@@ -372,16 +334,10 @@ with st.sidebar:
 
     st.caption(" AI Customer Support Copilot ")
 
-# =========================================================
-# 10. INITIAL API CHECK
-# =========================================================
 
 if not st.session_state.last_checked:
     check_api()
 
-# =========================================================
-# 11. DASHBOARD METRICS
-# =========================================================
 
 average_latency = (
     st.session_state.total_latency / st.session_state.total_questions
@@ -437,12 +393,6 @@ with col4:
 
 st.markdown("---")
 
-# =========================================================
-# 12. SUGGESTED QUESTIONS
-# =========================================================
-# =========================================================
-# 12. RANDOM QUESTIONS FROM ALL DATASET CSV FILES
-# =========================================================
 
 import pandas as pd
 import random
@@ -451,7 +401,7 @@ from pathlib import Path
 st.subheader("💡 Suggested Questions")
 
 # Get dataset folder relative to app.py
-DATASET_DIR = Path(__file__).resolve().parent / "datasets"
+DATASET_DIR = Path(__file__).resolve().parent / "../backend/datasets"
 
 
 @st.cache_data
@@ -524,15 +474,12 @@ try:
 
             col1, col2 = st.columns([6, 1])
 
-            # with col1:
-            #     st.caption(f"Random questions from {len(loaded_files)} CSV files")
-
             with col2:
 
                 if st.button("🔄 Refresh"):
 
                     st.session_state.suggestions = random.sample(
-                        all_questions, min(5, len(all_questions))
+                        all_questions, min(6, len(all_questions))
                     )
 
                     st.rerun()
@@ -560,9 +507,7 @@ try:
 except Exception as e:
 
     st.error(f"Error loading suggested questions: {e}")
-# =========================================================
-# 13. DISPLAY CHAT HISTORY
-# =========================================================
+
 
 st.subheader("💬 Customer Support Chat")
 
@@ -593,13 +538,11 @@ for message in st.session_state.messages:
                         else:
                             st.write(source)
 
-# =========================================================
-# 14. CHAT INPUT
-# =========================================================
 
 chat_question = st.chat_input("Ask your customer support question...")
 
 question = None
+
 
 if st.session_state.pending_question:
 
@@ -609,10 +552,6 @@ if st.session_state.pending_question:
 elif chat_question:
 
     question = chat_question
-
-# =========================================================
-# 15. PROCESS QUESTION
-# =========================================================
 
 if question:
 
@@ -670,9 +609,6 @@ if question:
 
         st.rerun()
 
-# =========================================================
-# 16. FOOTER
-# =========================================================
 
 st.markdown("---")
 
