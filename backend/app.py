@@ -4,13 +4,13 @@ import time
 import uuid
 from pydantic import BaseModel, Field
 from fastapi import FastAPI
-from backend.Retriever.TF_IDF_retriever import retriver
 from backend.Config.API_config import logger
 from backend.Retriever.TF_IDF_retriever import build_retriever
 from fastapi import HTTPException
 from fastapi import HTTPException
 from backend.Build_prompt.Generate_answer import generate_answer
 from backend.Config.Log_File import save_log
+from backend.Retriever.TF_IDF_retriever import retriver
 
 PII_PATTERNS = {
     "EMAIL": r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+",
@@ -149,3 +149,6 @@ if __name__ == "__main__":
     import os
 
     uvicorn.run("app:app", host="0.0.0.0", port=int(os.environ.get("PORT", 8000)))
+
+
+#  run in terminal : uvicorn app:app --host 0.0.0.0 --port 8000 --reload
