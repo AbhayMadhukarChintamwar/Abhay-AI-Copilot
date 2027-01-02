@@ -382,20 +382,6 @@ def rebuild_knowledge_base():
         return False, str(e)
 
 
-# ============================================================
-# 8. LOAD CSV DATASET
-# ============================================================
-
-# Expected repository structure:
-#
-# A_Grounded_Support_Copilot/
-# |
-# |-- backend/
-# |   |-- datasets/
-# |
-# |-- frontend/
-#     |-- visual_app.py
-
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 DATASET_DIR = PROJECT_ROOT / "backend" / "datasets"
@@ -497,14 +483,6 @@ with st.sidebar:
 
         if st.session_state.api_error:
             st.caption(st.session_state.api_error)
-
-    st.caption(f"API URL: {API_URL}")
-
-    if st.session_state.last_checked:
-
-        st.caption(
-            "Last checked: " + st.session_state.last_checked.strftime("%H:%M:%S")
-        )
 
     st.markdown("---")
 
